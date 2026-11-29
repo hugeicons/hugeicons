@@ -22,7 +22,14 @@ final class Plugin
      * @since 1.0.0
      * @var string The addon version.
      */
-    const VERSION = '1.0.0';
+    const VERSION = '1.2.0';
+
+    /**
+     * Raw icon SVGs from the Hugeicons release system. Pro styles are served only with an active
+     * license (Authorization: Bearer <license>), so the browser never calls it directly: the
+     * editor asks this site's REST route, which adds the saved license server-side.
+     */
+    const ICON_SVG_URL = 'https://hugeicons.com/api/icon-svg';
 
     /**
      * Minimum Elementor Version
@@ -84,6 +91,7 @@ final class Plugin
 
         if ($this->is_compatible()) {
             add_action('elementor/init', [$this, 'init']);
+            add_action('rest_api_init', [$this, 'register_rest_routes']);
         }
 
     }
@@ -228,6 +236,72 @@ final class Plugin
 
         // Hook to handle license deactivation
         add_action('admin_init', [$this, 'handle_license_deactivation']);
+    }
+
+    /**
+     * Register REST routes
+     *
+     * GET /wp-json/hugeicons-elementor/v1/icon-svg?uuid=<name>-<style>-<type>
+     * Only editors can call it, and the license key stays on the server.
+     */
+    public function register_rest_routes()
+    {
+        register_rest_route('hugeicons-elementor/v1', '/icon-svg', [
+            'methods' => 'GET',
+            'callback' => [$this, 'rest_icon_svg'],
+            'permission_callback' => function () {
+                return current_user_can('edit_posts');
+            },
+            'args' => [
+                'uuid' => [
+                    'required' => true,
+                    'type' => 'string',
+                    'sanitize_callback' => 'sanitize_text_field',
+                ],
+            ],
+        ]);
+    }
+
+    /**
+     * Fetch one icon's SVG for the icon browser.
+     *
+     * @param \WP_REST_Request $request The REST request.
+     * @return \WP_REST_Response
+     */
+    public function rest_icon_svg($request)
+    {
+        $uuid = strtolower((string) $request->get_param('uuid'));
+        if (!preg_match('/^[a-z0-9]+(?:-[a-z0-9]+)*$/', $uuid)) {
+            return new \WP_REST_Response(['error' => 'Invalid icon.'], 400);
+        }
+
+        $headers = ['Accept' => 'image/svg+xml'];
+        $license_key = get_option('hugeicons-license', '');
+        if (!empty($license_key)) {
+            $headers['Authorization'] = 'Bearer ' . $license_key;
+        }
+
+        $response = wp_remote_get(
+            add_query_arg('uuid', rawurlencode($uuid), self::ICON_SVG_URL),
+            [
+                'timeout' => 15,
+                'headers' => $headers,
+            ]
+        );
+
+        if (is_wp_error($response)) {
+            return new \WP_REST_Response(['error' => 'Could not reach Hugeicons. Please try again.'], 502);
+        }
+
+        $code = (int) wp_remote_retrieve_response_code($response);
+        if (401 === $code || 403 === $code) {
+            return new \WP_REST_Response(['error' => 'This icon needs an active Hugeicons Pro license. Check your license under Settings > Hugeicons Pro.'], 403);
+        }
+        if (200 !== $code) {
+            return new \WP_REST_Response(['error' => 'Could not load the icon. Please try again.'], 502);
+        }
+
+        return new \WP_REST_Response(['svg' => wp_remote_retrieve_body($response)], 200);
     }
 
     /**

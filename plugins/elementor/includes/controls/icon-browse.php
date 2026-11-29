@@ -51,6 +51,14 @@ class Hugeicons_Icon_Browse_Control extends \Elementor\Base_Data_Control {
 
         // embed icon-browser react app [icon-browser/js/main.a3e05bfe.js, 787.1ee16706.chunk.js]
         wp_enqueue_script( 'hugeicons-pro-icon-browser', HUGEICONS_PRO_URL . 'icon-browser/main.js', [ 'jquery' ], HUGEICONS_PRO_VERSION, true );
+
+        // Where the browser gets icons: thumbnails are public images, SVGs come through this
+        // site's REST route (which adds the license server-side) and need a REST nonce.
+        wp_localize_script( 'hugeicons-pro-icon-browser', 'HugeiconsElementor', [
+            'svgUrl'   => esc_url_raw( rest_url( 'hugeicons-elementor/v1/icon-svg' ) ),
+            'nonce'    => wp_create_nonce( 'wp_rest' ),
+            'thumbUrl' => 'https://media.hugeicons.com/previews/icons/',
+        ] );
     }
 
     /**

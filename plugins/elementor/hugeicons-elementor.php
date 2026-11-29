@@ -3,7 +3,7 @@
  * Plugin Name: Hugeicons Pro
  * Description: Elementor widgets for Hugeicons, providing an extensive icon library.
  * Plugin URI:  https://hugeicons.com
- * Version:     1.0.0
+ * Version:     1.2.0
  * Author:      Hugeicons Team
  * Author URI:  https://halallab.co
  * Text Domain: hugeicons-elementor
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants
-const HUGEICONS_PRO_VERSION = '1.0.0';
+const HUGEICONS_PRO_VERSION = '1.2.0';
 define( 'HUGEICONS_PRO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HUGEICONS_PRO_URL', plugin_dir_url( __FILE__ ) );
 
