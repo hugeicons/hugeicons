@@ -4,7 +4,7 @@ Tags: icons, elementor, widget, design, custom icons, icon button, icon box, ico
 Requires at least: 5.0
 Tested up to: 6.4
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -64,6 +64,10 @@ We offer 10 styles across three categories: Rounded (Stroke, Solid, Duotone, Two
 
 == Changelog ==
 
+= 1.2.0 =
+* Icon browser thumbnails now load from media.hugeicons.com.
+* Icons are fetched through your site (Settings > Hugeicons Pro license is sent server-side); Pro icons need an active license.
+
 = 1.1.0 =
 * Added Icon Button widget
 * Added Icon Box widget
@@ -76,6 +80,9 @@ We offer 10 styles across three categories: Rounded (Stroke, Solid, Duotone, Two
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+Required update: icons now load from the Hugeicons release system. Older versions stop loading icons once the old CDN is retired.
 
 = 1.1.0 =
 Major update! 4 new widgets added and icon library expanded to 46,000+ icons across 10 styles.
