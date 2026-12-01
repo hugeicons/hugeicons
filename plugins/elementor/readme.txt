@@ -67,6 +67,8 @@ We offer 10 styles across three categories: Rounded (Stroke, Solid, Duotone, Two
 = 1.2.0 =
 * Icon browser thumbnails now load from media.hugeicons.com.
 * Icons are fetched through your site (Settings > Hugeicons Pro license is sent server-side); Pro icons need an active license.
+* License check only accepts an explicit confirmation from Hugeicons (a timeout or server error no longer counts as valid), and the key is URL-encoded.
+* Only administrators can deactivate the license.
 
 = 1.1.0 =
 * Added Icon Button widget

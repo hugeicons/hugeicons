@@ -332,7 +332,10 @@ final class Plugin
     public function handle_license_deactivation()
     {
         if (isset($_POST['hugeicons-deactivate-license'])) {
-            // Security check
+            // Security check: only administrators, with a valid form nonce.
+            if (!current_user_can('manage_options')) {
+                wp_die(esc_html__('You are not allowed to change the Hugeicons license.', 'hugeicons-elementor'), 403);
+            }
             check_admin_referer('hugeicons-settings-group-options');
 
             // Clear the option
@@ -355,21 +358,18 @@ final class Plugin
      * @return bool True if the license is valid, false otherwise.
      */
     public function validate_license($license) {
-        $api_url = 'https://hugeicons.com/api/validate-license'; // Your API URL
+        $api_url = add_query_arg('license', rawurlencode($license), 'https://hugeicons.com/api/validate-license');
 
-        // Make the GET request
-        $response = wp_remote_get($api_url . "?license=$license");
-
-        $body = wp_remote_retrieve_body( $response );
-        $body_content = json_decode( $body, true );
-
-        // Handle errors
-        if (isset($body_content['message']) and $body_content['message'] == "Invalid license") {
+        $response = wp_remote_get($api_url, ['timeout' => 15]);
+        if (is_wp_error($response)) {
             return false;
         }
 
-        // License is valid
-        return true;
+        // Only an explicit "activated" answer counts: a timeout or server error never unlocks Pro.
+        $body_content = json_decode(wp_remote_retrieve_body($response), true);
+        return 200 === (int) wp_remote_retrieve_response_code($response)
+            && isset($body_content['message'])
+            && 'License activated' === $body_content['message'];
     }
 
     /**
@@ -603,7 +603,7 @@ final class Plugin
                                             type="text"
                                             name="hugeicons-license"
                                             value="<?php echo esc_attr($license_key); ?>"
-                                            placeholder="81F507EC-95324D86-8EEDEDED-06201942"
+                                            placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX"
                                     />
 
                                     <div>Your Gumroad account and e-mail contains the License key</div>
