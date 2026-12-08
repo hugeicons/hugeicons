@@ -13,7 +13,7 @@ export const MAX_LIST_LIMIT = 500;
 /**
  * Sent to clients on initialize, so the model knows how the tools fit together
  */
-export const SERVER_INSTRUCTIONS = `Hugeicons is an icon library with 6,000+ icons in 10 styles. Only stroke-rounded is free; the other styles need a Hugeicons Pro license.
+export const SERVER_INSTRUCTIONS = `Hugeicons is an icon library with 6,000+ icons in 11 styles. Only stroke-rounded is free; the other styles need a Hugeicons Pro license.
 
 To add an icon to code:
 1. Find it with search_icons. Search for every icon the task needs in ONE call, separating the terms with commas, and lower the limit when you know what you want — one call per icon is the most common way to waste context here. Each result has the icon name and its JavaScript export name (component).

@@ -111,6 +111,7 @@ the icon name is the same in every one.
 | `solid` | `standard` | `@hugeicons-pro/core-solid-standard` |
 | `solid` | `sharp` | `@hugeicons-pro/core-solid-sharp` |
 | `bulk` | `rounded` | `@hugeicons-pro/core-bulk-rounded` |
+| `bulk` | `standard` | `@hugeicons-pro/core-bulk-standard` |
 | `duotone` | `rounded` | `@hugeicons-pro/core-duotone-rounded` |
 | `duotone` | `standard` | `@hugeicons-pro/core-duotone-standard` |
 | `twotone` | `rounded` | `@hugeicons-pro/core-twotone-rounded` |

@@ -27,6 +27,7 @@ const PRO_PACKAGES = [
   '@hugeicons-pro/core-solid-sharp',
   '@hugeicons-pro/core-solid-standard',
   '@hugeicons-pro/core-bulk-rounded',
+  '@hugeicons-pro/core-bulk-standard',
   '@hugeicons-pro/core-duotone-rounded',
   '@hugeicons-pro/core-duotone-standard',
   '@hugeicons-pro/core-twotone-rounded'

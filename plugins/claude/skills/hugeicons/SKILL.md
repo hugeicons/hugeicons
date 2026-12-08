@@ -350,10 +350,10 @@ Free and Pro are **styles**, not separate icon sets. The same icon name works in
 
 - **Free** — Stroke Rounded, via `@hugeicons/core-free-icons` (web font: `hgi-stroke`). This is
   the **complete** set, so a free user never needs Pro to get a particular icon.
-- **Pro** (license required, authenticated install) — the other nine styles:
+- **Pro** (license required, authenticated install) — the other ten styles:
   `@hugeicons-pro/core-stroke-sharp`, `-stroke-standard`, `-solid-rounded`, `-solid-sharp`,
-  `-solid-standard`, `-bulk-rounded`, `-duotone-rounded`, `-duotone-standard`,
-  `-twotone-rounded`, plus `-stroke-rounded`.
+  `-solid-standard`, `-bulk-rounded`, `-bulk-standard`, `-duotone-rounded`,
+  `-duotone-standard`, `-twotone-rounded`, plus `-stroke-rounded`.
 
 **Not every Pro style is complete.** Stroke Rounded, Stroke Sharp, Solid Rounded, Solid Sharp,
 Duotone Rounded and Twotone Rounded cover the whole set; Bulk Rounded, Solid Standard, Stroke

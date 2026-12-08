@@ -47,6 +47,7 @@ export interface SearchApiResponse {
  */
 export const ICON_STYLES = [
     'bulk-rounded',
+    'bulk-standard',
     'duotone-rounded',
     'duotone-standard',
     'solid-rounded',

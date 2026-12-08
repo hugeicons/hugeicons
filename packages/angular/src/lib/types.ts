@@ -31,6 +31,7 @@ export type IconStyle =
   | 'solid-sharp'
   | 'solid-standard'
   | 'bulk-rounded'
+  | 'bulk-standard'
   | 'duotone-rounded'
   | 'duotone-standard'
   | 'twotone-rounded';

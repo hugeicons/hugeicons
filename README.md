@@ -7,7 +7,7 @@
 
 ### Beautiful, consistent, pixel-perfect icons for every framework you build with.
 
-**60,000+ icons** · **10 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 700,000+ developers.
+**60,000+ icons** · **11 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 700,000+ developers.
 
 <br/>
 
@@ -32,7 +32,7 @@
 
 Every icon is hand-crafted for consistency, clarity, and balance, so your interface looks sharp at any size, in any style. One design language, available natively wherever you work.
 
-- **10 styles:** Stroke, Solid, Bulk, Duotone and Twotone across rounded, sharp, and standard families
+- **11 styles:** Stroke, Solid, Bulk, Duotone and Twotone across rounded, sharp, and standard families
 - **Pixel-perfect:** built on a 24×24 grid for crisp rendering at any scale
 - **Tree-shakeable:** ship only the icons you use
 - **Native everywhere:** first-class libraries for React, Vue, Svelte, SolidJS, Angular, React Native and Flutter
@@ -163,7 +163,7 @@ function App() {
 The framework libraries are renderers. The icons themselves come from:
 
 - **Free:** [`@hugeicons/core-free-icons`](https://www.npmjs.com/package/@hugeicons/core-free-icons) (6,000+ icons)
-- **Pro:** `@hugeicons-pro/core-*` (60,000+ icons across 10 styles)
+- **Pro:** `@hugeicons-pro/core-*` (60,000+ icons across 11 styles)
 
 <br/>
 
@@ -172,7 +172,7 @@ The framework libraries are renderers. The icons themselves come from:
 |  | Free | Pro |
 | --- | --- | --- |
 | Icons | 6,000+ | 60,000+ |
-| Styles | Stroke Rounded | 10 styles (Stroke, Solid, Bulk, Duotone, Twotone × variants) |
+| Styles | Stroke Rounded | 11 styles (Stroke, Solid, Bulk, Duotone, Twotone × variants) |
 | Use | Personal & commercial | Personal & commercial |
 | License | [MIT](LICENSE.md) | [Pro License](https://hugeicons.com/license-agreement) |
 

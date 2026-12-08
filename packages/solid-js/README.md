@@ -6,7 +6,7 @@
 
 ## What is Hugeicons?
 
-Hugeicons is a beautiful [icon library](https://hugeicons.com/icons) for modern web and mobile apps. The free package includes 6,000+ Stroke Rounded SolidJS icons. The Pro package provides 60,000+ SolidJS icons across 10 styles, including multicolor support for Bulk, Duotone, and Twotone styles.
+Hugeicons is a beautiful [icon library](https://hugeicons.com/icons) for modern web and mobile apps. The free package includes 6,000+ Stroke Rounded SolidJS icons. The Pro package provides 60,000+ SolidJS icons across 11 styles, including multicolor support for Bulk, Duotone, and Twotone styles.
 
 ## How It Works
 
@@ -17,7 +17,7 @@ This package (`@hugeicons/solid-js`) is a **rendering library** - it provides th
 
 ### Key Highlights
 - **6,000+ Free Icons**: Stroke Rounded set for unlimited personal and commercial projects
-- **60,000+ Pro Icons, 10 Styles**: Stroke, Solid, Bulk, Duotone, and Twotone families for sharp, rounded, and standard needs with richer variants
+- **60,000+ Pro Icons, 11 Styles**: Stroke, Solid, Bulk, Duotone, and Twotone families for sharp, rounded, and standard needs with richer variants
 - **Pixel Perfect Grid**: Built on a 24x24 grid for crisp rendering at any size
 - **Customizable**: Easily adjust colors, sizes, and styles to match your design needs
 - **Multicolor Support**: Full multicolor customization for Bulk, Duotone, and Twotone styles in the Pro version
@@ -170,7 +170,7 @@ The library supports all modern browsers.
 
 ## Pro Version
 
-> **Want access to 60,000+ icons and 10 unique styles?**
+> **Want access to 60,000+ icons and 11 unique styles?**
 > Check out our [Pro Version](https://hugeicons.com/pricing) and visit our [docs](https://hugeicons.com/docs) for detailed documentation.
 
 ### Available Pro Styles
@@ -184,6 +184,7 @@ The library supports all modern browsers.
   - Solid Standard (`@hugeicons-pro/core-solid-standard`)
 - **Special Styles**
   - Bulk Rounded (`@hugeicons-pro/core-bulk-rounded`)
+  - Bulk Standard (`@hugeicons-pro/core-bulk-standard`)
   - Duotone Rounded (`@hugeicons-pro/core-duotone-rounded`)
   - Duotone Standard (`@hugeicons-pro/core-duotone-standard`)
   - Twotone Rounded (`@hugeicons-pro/core-twotone-rounded`)

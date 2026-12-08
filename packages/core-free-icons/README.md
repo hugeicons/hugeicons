@@ -6,7 +6,7 @@
 
 ## What is Hugeicons?
 
-Hugeicons is a comprehensive icon library designed for modern web and mobile applications. The free package includes 6,000+ carefully crafted icons in the Stroke Rounded style, while the pro version offers over 60,000+ icons across 10 unique styles.
+Hugeicons is a comprehensive icon library designed for modern web and mobile applications. The free package includes 6,000+ carefully crafted icons in the Stroke Rounded style, while the pro version offers over 60,000+ icons across 11 unique styles.
 
 ### Key Highlights
 - **6,000+ Free Icons**: Extensive collection of Stroke Rounded icons covering essential UI elements, actions, and concepts
