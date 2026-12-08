@@ -6,18 +6,18 @@
 
 ## What is Hugeicons?
 
-Hugeicons is a large icon set for modern web and mobile apps. The free package includes 6,000+ Stroke Rounded icons. The Pro package provides 60,000+ icons across 11 styles.
+Hugeicons is a large icon set for modern web and mobile apps. The free package includes 6,000+ Stroke Rounded icons. The Pro package provides 66,000+ icons across 11 styles.
 
 ## How It Works
 
 This package (`@hugeicons/vue`) is a **rendering library** - it provides the `HugeiconsIcon` component that displays icons in your Vue app. The icons themselves come from separate icon packages:
 
 - **Free icons**: `@hugeicons/core-free-icons` (6,000+ icons)
-- **Pro icons**: `@hugeicons-pro/core-*` packages (60,000+ icons, requires license)
+- **Pro icons**: `@hugeicons-pro/core-*` packages (66,000+ icons, requires license)
 
 ### Key Highlights
 - **6,000+ Free Icons**: Stroke Rounded set for unlimited personal and commercial projects
-- **60,000+ Pro Icons, 11 Styles**: Stroke, Solid, Bulk, Duotone, and Twotone families for sharp, rounded, and standard needs with richer variants
+- **66,000+ Pro Icons, 11 Styles**: Stroke, Solid, Bulk, Duotone, and Twotone families for sharp, rounded, and standard needs with richer variants
 - **Pixel Perfect Grid**: Built on a 24x24 grid for crisp rendering at any size
 - **Customizable**: Easily adjust colors, sizes, and styles to match your design needs
 - **Tree Shaking Ready**: Named exports keep bundles lean in modern bundlers
@@ -172,7 +172,7 @@ The library supports all modern browsers.
 
 ## Pro Version
 
-> **Want access to 60,000+ icons and 11 unique styles?**
+> **Want access to 66,000+ icons and 11 unique styles?**
 > Check out our [Pro Version](https://hugeicons.com/pricing) and visit our [docs](https://hugeicons.com/docs) for detailed documentation.
 
 ### Available Pro Styles

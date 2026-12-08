@@ -7,7 +7,7 @@
 
 ### Beautiful, consistent, pixel-perfect icons for every framework you build with.
 
-**60,000+ icons** · **11 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 700,000+ developers.
+**66,000+ icons** · **11 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 700,000+ developers.
 
 <br/>
 
@@ -163,7 +163,7 @@ function App() {
 The framework libraries are renderers. The icons themselves come from:
 
 - **Free:** [`@hugeicons/core-free-icons`](https://www.npmjs.com/package/@hugeicons/core-free-icons) (6,000+ icons)
-- **Pro:** `@hugeicons-pro/core-*` (60,000+ icons across 11 styles)
+- **Pro:** `@hugeicons-pro/core-*` (66,000+ icons across 11 styles)
 
 <br/>
 
@@ -171,7 +171,7 @@ The framework libraries are renderers. The icons themselves come from:
 
 |  | Free | Pro |
 | --- | --- | --- |
-| Icons | 6,000+ | 60,000+ |
+| Icons | 6,000+ | 66,000+ |
 | Styles | Stroke Rounded | 11 styles (Stroke, Solid, Bulk, Duotone, Twotone × variants) |
 | Use | Personal & commercial | Personal & commercial |
 | License | [MIT](LICENSE.md) | [Pro License](https://hugeicons.com/license-agreement) |
