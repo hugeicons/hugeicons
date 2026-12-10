@@ -295,6 +295,13 @@ const verifyDistPlugin = () => ({
         if (!esm.has(spec)) failures.push(`dist/esm/${entry} imports './${spec}' but dist/esm has no such file (case-exact)`);
       }
     }
+    // dist/esm/index.js must stay a re-export barrel over the per-icon modules (hugeicons/hugeicons#34;
+    // 4.2.3 shipped it with every icon inlined). Named and deep imports then share one module per
+    // icon instead of bundling it twice, and Next's optimizePackageImports can rewrite named imports.
+    const indexFile = path.join(outputDir, 'esm', 'index.js');
+    const notReExports = (fs.existsSync(indexFile) ? fs.readFileSync(indexFile, 'utf8').split('\n') : [])
+      .filter(line => line.trim() && !/^export \{[^}]*\} from '\.\/[^']+\.js';$/.test(line) && !line.startsWith('//# sourceMappingURL='));
+    if (notReExports.length) failures.push(`dist/esm/index.js is not a pure re-export barrel (${notReExports.length} other lines, first: ${notReExports[0].slice(0, 80)})`);
     for (const name of iconFiles) {
       if (!esm.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/esm/${name}.js`);
       if (!cjs.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/cjs/${name}.js`);

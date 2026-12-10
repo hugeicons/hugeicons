@@ -1,7 +1,7 @@
 import type { IconSvgObject } from './types';
 
 /**
- * Dynamic Icon Loader - free-icons (6059 icons)
+ * Dynamic Icon Loader - free-icons (6073 icons)
  * 
  * Load icons dynamically by name without importing all icons upfront.
  * Uses static import maps for maximum bundler compatibility.
@@ -1073,9 +1073,14 @@ const paths: Record<string, string> = {
   Car04Icon: './Car04Icon.js',
   Car05Icon: './Car05Icon.js',
   CarAlertIcon: './CarAlertIcon.js',
+  CarCardSearchIcon: './CarCardSearchIcon.js',
   CarFrontIcon: './CarFrontIcon.js',
+  CarLocationIcon: './CarLocationIcon.js',
   CarParking01Icon: './CarParking01Icon.js',
   CarParking02Icon: './CarParking02Icon.js',
+  CarSearch01Icon: './CarSearch01Icon.js',
+  CarSearch02Icon: './CarSearch02Icon.js',
+  CarSearchIcon: './CarSearchIcon.js',
   CarSignalIcon: './CarSignalIcon.js',
   CarTaxiFrontIcon: './CarTaxiFrontIcon.js',
   CarTimeIcon: './CarTimeIcon.js',
@@ -2812,6 +2817,7 @@ const paths: Record<string, string> = {
   InfinityCircleIcon: './InfinityCircleIcon.js',
   InfinitySquareIcon: './InfinitySquareIcon.js',
   InfoIcon: './InfoIcon.js',
+  InfographicIcon: './InfographicIcon.js',
   InformationCircleIcon: './InformationCircleIcon.js',
   InformationDiamondIcon: './InformationDiamondIcon.js',
   InformationSquareIcon: './InformationSquareIcon.js',
@@ -3063,6 +3069,7 @@ const paths: Record<string, string> = {
   LicensePinIcon: './LicensePinIcon.js',
   LicenseIcon: './LicenseIcon.js',
   LicenseThirdPartyIcon: './LicenseThirdPartyIcon.js',
+  Lifebuoy01Icon: './Lifebuoy01Icon.js',
   LifebuoyIcon: './LifebuoyIcon.js',
   LiftTruckIcon: './LiftTruckIcon.js',
   LigatureIcon: './LigatureIcon.js',
@@ -3075,6 +3082,8 @@ const paths: Record<string, string> = {
   LineSquiggleIcon: './LineSquiggleIcon.js',
   LineIcon: './LineIcon.js',
   LineStyleIcon: './LineStyleIcon.js',
+  LineWrapDisableIcon: './LineWrapDisableIcon.js',
+  LineWrapIcon: './LineWrapIcon.js',
   LinerIcon: './LinerIcon.js',
   Link01Icon: './Link01Icon.js',
   Link02Icon: './Link02Icon.js',
@@ -3126,6 +3135,7 @@ const paths: Record<string, string> = {
   Loading02Icon: './Loading02Icon.js',
   Loading03Icon: './Loading03Icon.js',
   Loading04Icon: './Loading04Icon.js',
+  LoadsTruckSearchIcon: './LoadsTruckSearchIcon.js',
   LocateFixedIcon: './LocateFixedIcon.js',
   LocateOffIcon: './LocateOffIcon.js',
   LocateIcon: './LocateIcon.js',
@@ -4570,6 +4580,7 @@ const paths: Record<string, string> = {
   SearchAddIcon: './SearchAddIcon.js',
   SearchAlertIcon: './SearchAlertIcon.js',
   SearchAreaIcon: './SearchAreaIcon.js',
+  SearchCarLocationIcon: './SearchCarLocationIcon.js',
   SearchCheckIcon: './SearchCheckIcon.js',
   SearchCircleIcon: './SearchCircleIcon.js',
   SearchCodeIcon: './SearchCodeIcon.js',
@@ -4577,11 +4588,13 @@ const paths: Record<string, string> = {
   SearchFocusIcon: './SearchFocusIcon.js',
   SearchList01Icon: './SearchList01Icon.js',
   SearchList02Icon: './SearchList02Icon.js',
+  SearchLoadsIcon: './SearchLoadsIcon.js',
   SearchMinusIcon: './SearchMinusIcon.js',
   SearchRemoveIcon: './SearchRemoveIcon.js',
   SearchReplaceIcon: './SearchReplaceIcon.js',
   SearchSlashIcon: './SearchSlashIcon.js',
   SearchSquareIcon: './SearchSquareIcon.js',
+  SearchTruckIcon: './SearchTruckIcon.js',
   SearchVisualIcon: './SearchVisualIcon.js',
   SearchXIcon: './SearchXIcon.js',
   SearchingIcon: './SearchingIcon.js',
@@ -5597,6 +5610,7 @@ const paths: Record<string, string> = {
   TruckElectricIcon: './TruckElectricIcon.js',
   TruckMonsterIcon: './TruckMonsterIcon.js',
   TruckReturnIcon: './TruckReturnIcon.js',
+  TruckSearchIcon: './TruckSearchIcon.js',
   TruckIcon: './TruckIcon.js',
   TrulliIcon: './TrulliIcon.js',
   TsunamiIcon: './TsunamiIcon.js',

@@ -1,7 +1,7 @@
 import type { IconSvgObject } from './types';
 
 /**
- * Dynamic Icon Loader - free-icons (6059 icons)
+ * Dynamic Icon Loader - free-icons (6073 icons)
  * 
  * Load icons dynamically by name without importing all icons upfront.
  * Uses static import maps for maximum bundler compatibility.
@@ -1074,9 +1074,14 @@ const mods: Record<string, IconSvgObject> = {
   Car04Icon: require('./Car04Icon').default,
   Car05Icon: require('./Car05Icon').default,
   CarAlertIcon: require('./CarAlertIcon').default,
+  CarCardSearchIcon: require('./CarCardSearchIcon').default,
   CarFrontIcon: require('./CarFrontIcon').default,
+  CarLocationIcon: require('./CarLocationIcon').default,
   CarParking01Icon: require('./CarParking01Icon').default,
   CarParking02Icon: require('./CarParking02Icon').default,
+  CarSearch01Icon: require('./CarSearch01Icon').default,
+  CarSearch02Icon: require('./CarSearch02Icon').default,
+  CarSearchIcon: require('./CarSearchIcon').default,
   CarSignalIcon: require('./CarSignalIcon').default,
   CarTaxiFrontIcon: require('./CarTaxiFrontIcon').default,
   CarTimeIcon: require('./CarTimeIcon').default,
@@ -2813,6 +2818,7 @@ const mods: Record<string, IconSvgObject> = {
   InfinityCircleIcon: require('./InfinityCircleIcon').default,
   InfinitySquareIcon: require('./InfinitySquareIcon').default,
   InfoIcon: require('./InfoIcon').default,
+  InfographicIcon: require('./InfographicIcon').default,
   InformationCircleIcon: require('./InformationCircleIcon').default,
   InformationDiamondIcon: require('./InformationDiamondIcon').default,
   InformationSquareIcon: require('./InformationSquareIcon').default,
@@ -3064,6 +3070,7 @@ const mods: Record<string, IconSvgObject> = {
   LicensePinIcon: require('./LicensePinIcon').default,
   LicenseIcon: require('./LicenseIcon').default,
   LicenseThirdPartyIcon: require('./LicenseThirdPartyIcon').default,
+  Lifebuoy01Icon: require('./Lifebuoy01Icon').default,
   LifebuoyIcon: require('./LifebuoyIcon').default,
   LiftTruckIcon: require('./LiftTruckIcon').default,
   LigatureIcon: require('./LigatureIcon').default,
@@ -3076,6 +3083,8 @@ const mods: Record<string, IconSvgObject> = {
   LineSquiggleIcon: require('./LineSquiggleIcon').default,
   LineIcon: require('./LineIcon').default,
   LineStyleIcon: require('./LineStyleIcon').default,
+  LineWrapDisableIcon: require('./LineWrapDisableIcon').default,
+  LineWrapIcon: require('./LineWrapIcon').default,
   LinerIcon: require('./LinerIcon').default,
   Link01Icon: require('./Link01Icon').default,
   Link02Icon: require('./Link02Icon').default,
@@ -3127,6 +3136,7 @@ const mods: Record<string, IconSvgObject> = {
   Loading02Icon: require('./Loading02Icon').default,
   Loading03Icon: require('./Loading03Icon').default,
   Loading04Icon: require('./Loading04Icon').default,
+  LoadsTruckSearchIcon: require('./LoadsTruckSearchIcon').default,
   LocateFixedIcon: require('./LocateFixedIcon').default,
   LocateOffIcon: require('./LocateOffIcon').default,
   LocateIcon: require('./LocateIcon').default,
@@ -4571,6 +4581,7 @@ const mods: Record<string, IconSvgObject> = {
   SearchAddIcon: require('./SearchAddIcon').default,
   SearchAlertIcon: require('./SearchAlertIcon').default,
   SearchAreaIcon: require('./SearchAreaIcon').default,
+  SearchCarLocationIcon: require('./SearchCarLocationIcon').default,
   SearchCheckIcon: require('./SearchCheckIcon').default,
   SearchCircleIcon: require('./SearchCircleIcon').default,
   SearchCodeIcon: require('./SearchCodeIcon').default,
@@ -4578,11 +4589,13 @@ const mods: Record<string, IconSvgObject> = {
   SearchFocusIcon: require('./SearchFocusIcon').default,
   SearchList01Icon: require('./SearchList01Icon').default,
   SearchList02Icon: require('./SearchList02Icon').default,
+  SearchLoadsIcon: require('./SearchLoadsIcon').default,
   SearchMinusIcon: require('./SearchMinusIcon').default,
   SearchRemoveIcon: require('./SearchRemoveIcon').default,
   SearchReplaceIcon: require('./SearchReplaceIcon').default,
   SearchSlashIcon: require('./SearchSlashIcon').default,
   SearchSquareIcon: require('./SearchSquareIcon').default,
+  SearchTruckIcon: require('./SearchTruckIcon').default,
   SearchVisualIcon: require('./SearchVisualIcon').default,
   SearchXIcon: require('./SearchXIcon').default,
   SearchingIcon: require('./SearchingIcon').default,
@@ -5598,6 +5611,7 @@ const mods: Record<string, IconSvgObject> = {
   TruckElectricIcon: require('./TruckElectricIcon').default,
   TruckMonsterIcon: require('./TruckMonsterIcon').default,
   TruckReturnIcon: require('./TruckReturnIcon').default,
+  TruckSearchIcon: require('./TruckSearchIcon').default,
   TruckIcon: require('./TruckIcon').default,
   TrulliIcon: require('./TrulliIcon').default,
   TsunamiIcon: require('./TsunamiIcon').default,

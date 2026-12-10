@@ -1,5 +1,6 @@
 import type { IconSvgObject } from './types';
 
+/** @deprecated Deprecated in 4.5.0; will be removed in the next major version. Use `Restaurant02Icon` instead. */
 const Restaurant03Icon: IconSvgObject = [
   ["path", { d: "M4 21.001L7.00071 18", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "0" }],
   ["path", { d: "M15 10.001L14 11.001", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "1" }],

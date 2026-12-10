@@ -1,5 +1,6 @@
 import type { IconSvgObject } from './types';
 
+/** @deprecated Deprecated in 4.5.0; will be removed in the next major version. Use `ThreeDPrinterIcon` instead. */
 const PrinterThreeDIcon: IconSvgObject = [
   ["path", { d: "M8 2H2V2.5C2 3.60457 2.89543 4.5 4 4.5H8V2Z", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "0" }],
   ["path", { d: "M22 2H16V4.5H20C21.1046 4.5 22 3.60457 22 2.5V2Z", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "1" }],

@@ -2,7 +2,7 @@ import type { IconSvgObject } from './types';
 
 const TransactionIcon: IconSvgObject = [
   ["path", { d: "M4.5795 8.60699L2 8.45417C3.849 3.70488 9.15764 0.999849 14.3334 2.34477C19.8461 3.77722 23.1205 9.26153 21.647 14.5943C20.4283 19.0051 16.3433 21.9307 11.8479 22", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "0" }],
-  ["path", { d: "M12 22C6.5 22 2 17 2 11", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "1" }],
+  ["path", { d: "M12 22C11.9211 22 11.8424 21.999 11.7639 21.9969M2 11C2 11.0789 2.00078 11.1576 2.00233 11.2362M2.39237 14.028C2.43266 14.1802 2.47591 14.3311 2.52203 14.4807M3.67455 17.0528C3.75611 17.1874 3.84027 17.32 3.92697 17.4504M5.77516 19.5775C5.89302 19.6816 6.01303 19.7829 6.13511 19.8811M8.55668 21.3183C8.70187 21.3778 8.84861 21.4337 8.99682 21.4858", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "1" }],
   ["path", { d: "M13.6039 9.72177C13.2524 9.35267 12.3906 8.48536 11.0292 9.10111C9.66784 9.71686 9.45159 11.698 11.5108 11.9085C12.4416 12.0036 13.0484 11.7981 13.6039 12.3794C14.1595 12.9607 14.2627 14.5774 12.8425 15.013C11.4222 15.4487 10.502 14.7292 10.2545 14.5041M11.9078 8.01953V8.81056M11.9078 15.1471V16.0195", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth: "1.5", key: "2" }]
 ];
 

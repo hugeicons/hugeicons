@@ -1,7 +1,7 @@
 import type { IconSvgObject } from './types';
 
 /**
- * Dynamic Icon Loader - free-icons (6059 icons)
+ * Dynamic Icon Loader - free-icons (6073 icons)
  * 
  * Load icons dynamically by name without importing all icons upfront.
  * Uses static import maps for maximum bundler compatibility.
@@ -1073,9 +1073,14 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   Car04Icon: () => import('./Car04Icon.js'),
   Car05Icon: () => import('./Car05Icon.js'),
   CarAlertIcon: () => import('./CarAlertIcon.js'),
+  CarCardSearchIcon: () => import('./CarCardSearchIcon.js'),
   CarFrontIcon: () => import('./CarFrontIcon.js'),
+  CarLocationIcon: () => import('./CarLocationIcon.js'),
   CarParking01Icon: () => import('./CarParking01Icon.js'),
   CarParking02Icon: () => import('./CarParking02Icon.js'),
+  CarSearch01Icon: () => import('./CarSearch01Icon.js'),
+  CarSearch02Icon: () => import('./CarSearch02Icon.js'),
+  CarSearchIcon: () => import('./CarSearchIcon.js'),
   CarSignalIcon: () => import('./CarSignalIcon.js'),
   CarTaxiFrontIcon: () => import('./CarTaxiFrontIcon.js'),
   CarTimeIcon: () => import('./CarTimeIcon.js'),
@@ -2812,6 +2817,7 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   InfinityCircleIcon: () => import('./InfinityCircleIcon.js'),
   InfinitySquareIcon: () => import('./InfinitySquareIcon.js'),
   InfoIcon: () => import('./InfoIcon.js'),
+  InfographicIcon: () => import('./InfographicIcon.js'),
   InformationCircleIcon: () => import('./InformationCircleIcon.js'),
   InformationDiamondIcon: () => import('./InformationDiamondIcon.js'),
   InformationSquareIcon: () => import('./InformationSquareIcon.js'),
@@ -3063,6 +3069,7 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   LicensePinIcon: () => import('./LicensePinIcon.js'),
   LicenseIcon: () => import('./LicenseIcon.js'),
   LicenseThirdPartyIcon: () => import('./LicenseThirdPartyIcon.js'),
+  Lifebuoy01Icon: () => import('./Lifebuoy01Icon.js'),
   LifebuoyIcon: () => import('./LifebuoyIcon.js'),
   LiftTruckIcon: () => import('./LiftTruckIcon.js'),
   LigatureIcon: () => import('./LigatureIcon.js'),
@@ -3075,6 +3082,8 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   LineSquiggleIcon: () => import('./LineSquiggleIcon.js'),
   LineIcon: () => import('./LineIcon.js'),
   LineStyleIcon: () => import('./LineStyleIcon.js'),
+  LineWrapDisableIcon: () => import('./LineWrapDisableIcon.js'),
+  LineWrapIcon: () => import('./LineWrapIcon.js'),
   LinerIcon: () => import('./LinerIcon.js'),
   Link01Icon: () => import('./Link01Icon.js'),
   Link02Icon: () => import('./Link02Icon.js'),
@@ -3126,6 +3135,7 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   Loading02Icon: () => import('./Loading02Icon.js'),
   Loading03Icon: () => import('./Loading03Icon.js'),
   Loading04Icon: () => import('./Loading04Icon.js'),
+  LoadsTruckSearchIcon: () => import('./LoadsTruckSearchIcon.js'),
   LocateFixedIcon: () => import('./LocateFixedIcon.js'),
   LocateOffIcon: () => import('./LocateOffIcon.js'),
   LocateIcon: () => import('./LocateIcon.js'),
@@ -4570,6 +4580,7 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   SearchAddIcon: () => import('./SearchAddIcon.js'),
   SearchAlertIcon: () => import('./SearchAlertIcon.js'),
   SearchAreaIcon: () => import('./SearchAreaIcon.js'),
+  SearchCarLocationIcon: () => import('./SearchCarLocationIcon.js'),
   SearchCheckIcon: () => import('./SearchCheckIcon.js'),
   SearchCircleIcon: () => import('./SearchCircleIcon.js'),
   SearchCodeIcon: () => import('./SearchCodeIcon.js'),
@@ -4577,11 +4588,13 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   SearchFocusIcon: () => import('./SearchFocusIcon.js'),
   SearchList01Icon: () => import('./SearchList01Icon.js'),
   SearchList02Icon: () => import('./SearchList02Icon.js'),
+  SearchLoadsIcon: () => import('./SearchLoadsIcon.js'),
   SearchMinusIcon: () => import('./SearchMinusIcon.js'),
   SearchRemoveIcon: () => import('./SearchRemoveIcon.js'),
   SearchReplaceIcon: () => import('./SearchReplaceIcon.js'),
   SearchSlashIcon: () => import('./SearchSlashIcon.js'),
   SearchSquareIcon: () => import('./SearchSquareIcon.js'),
+  SearchTruckIcon: () => import('./SearchTruckIcon.js'),
   SearchVisualIcon: () => import('./SearchVisualIcon.js'),
   SearchXIcon: () => import('./SearchXIcon.js'),
   SearchingIcon: () => import('./SearchingIcon.js'),
@@ -5597,6 +5610,7 @@ const imports: Record<string, () => Promise<{ default: IconSvgObject }>> = {
   TruckElectricIcon: () => import('./TruckElectricIcon.js'),
   TruckMonsterIcon: () => import('./TruckMonsterIcon.js'),
   TruckReturnIcon: () => import('./TruckReturnIcon.js'),
+  TruckSearchIcon: () => import('./TruckSearchIcon.js'),
   TruckIcon: () => import('./TruckIcon.js'),
   TrulliIcon: () => import('./TrulliIcon.js'),
   TsunamiIcon: () => import('./TsunamiIcon.js'),
