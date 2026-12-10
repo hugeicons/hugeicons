@@ -5,6 +5,7 @@
 ### Patch Changes
 
 - Updated the README: 66,000+ Pro icons in 11 styles, including the new Bulk Standard style
+- The post-install message now links to the Hugeicons repository (github.com/hugeicons/hugeicons) instead of the archived standalone Svelte repository
 
 
 ## 1.1.5

@@ -10,7 +10,7 @@ const bold = (s) => `${ANSI.bold}${s}${ANSI.reset}`;
 const cyan = (s) => `${ANSI.cyan}${s}${ANSI.reset}`;
 
 const pkg = bold('@hugeicons/svelte');
-const repoUrl = cyan('https://github.com/hugeicons/svelte');
+const repoUrl = cyan('https://github.com/hugeicons/hugeicons');
 
 
 const lines = [
