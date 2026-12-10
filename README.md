@@ -7,7 +7,7 @@
 
 ### Beautiful, consistent, pixel-perfect icons for every framework you build with.
 
-**66,000+ icons** · **11 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 700,000+ developers.
+**66,000+ icons** · **11 styles** · **6,000+ free** · crafted on a 24×24 grid and trusted by 1M+ developers.
 
 <br/>
 

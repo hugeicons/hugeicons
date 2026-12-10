@@ -7,9 +7,12 @@ Welcome to Hugeicons Flutter Icons, your premier destination for free Flutter ic
 
 What sets Hugeicons apart is the careful attention to detail—each icon is crafted to be incredibly beautiful and consistent, ensuring that your designs look user-friendly and professional.
 
-Trusted by over 150,000 creatives worldwide, Hugeicons makes it easy to add a wide range of beautiful icons to your Flutter projects without any hassle.
+Trusted by over 1 million creatives worldwide, Hugeicons makes it easy to add a wide range of beautiful icons to your Flutter projects without any hassle.
 
 You can preview out our full collection of icons on the [Hugeicons website](https://hugeicons.com/icons).
+
+> **Want access to 66,000+ icons and 11 unique styles?**
+> Check out our [Pro Version](https://hugeicons.com/pricing) and visit our [docs](https://hugeicons.com/docs) for detailed documentation.
 
 
 ![a40aa766-1b04-4a2a-a2e6-0ec3c492b96a](https://raw.githubusercontent.com/hugeicons/hugeicons/main/assets/banner.png)
@@ -25,6 +28,7 @@ You can preview out our full collection of icons on the [Hugeicons website](http
 ## Features
 
 - **Extensive Collection**: Access over 6,000+ stroke-rounded SVG icons for free, ready to use in your projects.
+- **66,000+ Pro Icons, 11 Styles**: Stroke, Solid, Bulk, Duotone, and Twotone families in rounded, standard, and sharp, available with [Hugeicons Pro](https://hugeicons.com/pricing).
 - **SVG-Based**: High-quality vector icons that scale perfectly at any size.
 - **Scalable Icons**: Easily adjust the size of icons to fit your design perfectly.
 - **Color Customization**: Apply any color to icons to match your brand or design theme.
