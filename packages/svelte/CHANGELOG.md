@@ -5,7 +5,7 @@
 ### Patch Changes
 
 - Updated the README: 66,000+ Pro icons in 11 styles, including the new Bulk Standard style
-- The post-install message now links to the Hugeicons repository (github.com/hugeicons/hugeicons) instead of the archived standalone Svelte repository
+- Removed the post-install script. Current npm and pnpm block dependency install scripts by default, so the thank-you message was not shown, and with pnpm the install stopped with `ERR_PNPM_IGNORED_BUILDS` until the script was approved. The package no longer runs anything on install.
 
 
 ## 1.1.5
