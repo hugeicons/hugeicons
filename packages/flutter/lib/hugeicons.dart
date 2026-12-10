@@ -26,10 +26,16 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRounded2ndBracketCircle;
   static const List<List<dynamic>> strokeRounded2ndBracketSquare =
       HugeIconsStrokeRounded.strokeRounded2ndBracketSquare;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dMove instead.')
   static const List<List<dynamic>> strokeRounded3DMove =
       HugeIconsStrokeRounded.strokeRounded3DMove;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dRotate instead.')
   static const List<List<dynamic>> strokeRounded3DRotate =
       HugeIconsStrokeRounded.strokeRounded3DRotate;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dScale instead.')
   static const List<List<dynamic>> strokeRounded3DScale =
       HugeIconsStrokeRounded.strokeRounded3DScale;
   static const List<List<dynamic>> strokeRounded3DView =
@@ -52,6 +58,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRounded3rdBracketSquare;
   static const List<List<dynamic>> strokeRounded4GSignal =
       HugeIconsStrokeRounded.strokeRounded4GSignal;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded4K instead.')
   static const List<List<dynamic>> strokeRoundedFourK =
       HugeIconsStrokeRounded.strokeRoundedFourK;
   static const List<List<dynamic>> strokeRounded4K =
@@ -1105,6 +1113,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedBaseballHelmet;
   static const List<List<dynamic>> strokeRoundedBaseline =
       HugeIconsStrokeRounded.strokeRoundedBaseline;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCommandLine instead.')
   static const List<List<dynamic>> strokeRoundedBash =
       HugeIconsStrokeRounded.strokeRoundedBash;
   static const List<List<dynamic>> strokeRoundedBasketball01 =
@@ -1801,6 +1811,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedBus03;
   static const List<List<dynamic>> strokeRoundedBusFront =
       HugeIconsStrokeRounded.strokeRoundedBusFront;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCpp instead.')
   static const List<List<dynamic>> strokeRoundedC =
       HugeIconsStrokeRounded.strokeRoundedC;
   static const List<List<dynamic>> strokeRoundedCProgramming =
@@ -2133,12 +2145,22 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedCar05;
   static const List<List<dynamic>> strokeRoundedCarAlert =
       HugeIconsStrokeRounded.strokeRoundedCarAlert;
+  static const List<List<dynamic>> strokeRoundedCarCardSearch =
+      HugeIconsStrokeRounded.strokeRoundedCarCardSearch;
   static const List<List<dynamic>> strokeRoundedCarFront =
       HugeIconsStrokeRounded.strokeRoundedCarFront;
+  static const List<List<dynamic>> strokeRoundedCarLocation =
+      HugeIconsStrokeRounded.strokeRoundedCarLocation;
   static const List<List<dynamic>> strokeRoundedCarParking01 =
       HugeIconsStrokeRounded.strokeRoundedCarParking01;
   static const List<List<dynamic>> strokeRoundedCarParking02 =
       HugeIconsStrokeRounded.strokeRoundedCarParking02;
+  static const List<List<dynamic>> strokeRoundedCarSearch =
+      HugeIconsStrokeRounded.strokeRoundedCarSearch;
+  static const List<List<dynamic>> strokeRoundedCarSearch01 =
+      HugeIconsStrokeRounded.strokeRoundedCarSearch01;
+  static const List<List<dynamic>> strokeRoundedCarSearch02 =
+      HugeIconsStrokeRounded.strokeRoundedCarSearch02;
   static const List<List<dynamic>> strokeRoundedCarSignal =
       HugeIconsStrokeRounded.strokeRoundedCarSignal;
   static const List<List<dynamic>> strokeRoundedCarTaxiFront =
@@ -4774,6 +4796,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedFuel;
   static const List<List<dynamic>> strokeRoundedFuel01 =
       HugeIconsStrokeRounded.strokeRoundedFuel01;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedFuel01 instead.')
   static const List<List<dynamic>> strokeRoundedFuel02 =
       HugeIconsStrokeRounded.strokeRoundedFuel02;
   static const List<List<dynamic>> strokeRoundedFuelStation =
@@ -5620,6 +5644,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedInfinitySquare;
   static const List<List<dynamic>> strokeRoundedInfo =
       HugeIconsStrokeRounded.strokeRoundedInfo;
+  static const List<List<dynamic>> strokeRoundedInfographic =
+      HugeIconsStrokeRounded.strokeRoundedInfographic;
   static const List<List<dynamic>> strokeRoundedInformationCircle =
       HugeIconsStrokeRounded.strokeRoundedInformationCircle;
   static const List<List<dynamic>> strokeRoundedInformationDiamond =
@@ -6124,6 +6150,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedLicenseThirdParty;
   static const List<List<dynamic>> strokeRoundedLifebuoy =
       HugeIconsStrokeRounded.strokeRoundedLifebuoy;
+  static const List<List<dynamic>> strokeRoundedLifebuoy01 =
+      HugeIconsStrokeRounded.strokeRoundedLifebuoy01;
   static const List<List<dynamic>> strokeRoundedLiftTruck =
       HugeIconsStrokeRounded.strokeRoundedLiftTruck;
   static const List<List<dynamic>> strokeRoundedLigature =
@@ -6146,6 +6174,10 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedLineSquiggle;
   static const List<List<dynamic>> strokeRoundedLineStyle =
       HugeIconsStrokeRounded.strokeRoundedLineStyle;
+  static const List<List<dynamic>> strokeRoundedLineWrap =
+      HugeIconsStrokeRounded.strokeRoundedLineWrap;
+  static const List<List<dynamic>> strokeRoundedLineWrapDisable =
+      HugeIconsStrokeRounded.strokeRoundedLineWrapDisable;
   static const List<List<dynamic>> strokeRoundedLiner =
       HugeIconsStrokeRounded.strokeRoundedLiner;
   static const List<List<dynamic>> strokeRoundedLink =
@@ -6248,6 +6280,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedLoading03;
   static const List<List<dynamic>> strokeRoundedLoading04 =
       HugeIconsStrokeRounded.strokeRoundedLoading04;
+  static const List<List<dynamic>> strokeRoundedLoadsTruckSearch =
+      HugeIconsStrokeRounded.strokeRoundedLoadsTruckSearch;
   static const List<List<dynamic>> strokeRoundedLocate =
       HugeIconsStrokeRounded.strokeRoundedLocate;
   static const List<List<dynamic>> strokeRoundedLocateFixed =
@@ -7364,14 +7398,14 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedMoveUpRight;
   static const List<List<dynamic>> strokeRoundedMoveVertical =
       HugeIconsStrokeRounded.strokeRoundedMoveVertical;
-  static const List<List<dynamic>> strokeRoundedMp301 =
-      HugeIconsStrokeRounded.strokeRoundedMp301;
   static const List<List<dynamic>> strokeRoundedMp302 =
       HugeIconsStrokeRounded.strokeRoundedMp302;
   static const List<List<dynamic>> strokeRoundedMp401 =
       HugeIconsStrokeRounded.strokeRoundedMp401;
   static const List<List<dynamic>> strokeRoundedMp402 =
       HugeIconsStrokeRounded.strokeRoundedMp402;
+  static const List<List<dynamic>> strokeRoundedMp301 =
+      HugeIconsStrokeRounded.strokeRoundedMp301;
   static const List<List<dynamic>> strokeRoundedMuhammad =
       HugeIconsStrokeRounded.strokeRoundedMuhammad;
   static const List<List<dynamic>> strokeRoundedMultiplicationSign =
@@ -8356,6 +8390,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedPrevious;
   static const List<List<dynamic>> strokeRoundedPrinter =
       HugeIconsStrokeRounded.strokeRoundedPrinter;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dPrinter instead.')
   static const List<List<dynamic>> strokeRoundedPrinter3d =
       HugeIconsStrokeRounded.strokeRoundedPrinter3d;
   static const List<List<dynamic>> strokeRoundedPrinterCheck =
@@ -8746,6 +8782,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedRestaurant01;
   static const List<List<dynamic>> strokeRoundedRestaurant02 =
       HugeIconsStrokeRounded.strokeRoundedRestaurant02;
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedRestaurant02 instead.')
   static const List<List<dynamic>> strokeRoundedRestaurant03 =
       HugeIconsStrokeRounded.strokeRoundedRestaurant03;
   static const List<List<dynamic>> strokeRoundedRestaurantTable =
@@ -9138,6 +9176,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedSearchAlert;
   static const List<List<dynamic>> strokeRoundedSearchArea =
       HugeIconsStrokeRounded.strokeRoundedSearchArea;
+  static const List<List<dynamic>> strokeRoundedSearchCarLocation =
+      HugeIconsStrokeRounded.strokeRoundedSearchCarLocation;
   static const List<List<dynamic>> strokeRoundedSearchCheck =
       HugeIconsStrokeRounded.strokeRoundedSearchCheck;
   static const List<List<dynamic>> strokeRoundedSearchCircle =
@@ -9152,6 +9192,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedSearchList01;
   static const List<List<dynamic>> strokeRoundedSearchList02 =
       HugeIconsStrokeRounded.strokeRoundedSearchList02;
+  static const List<List<dynamic>> strokeRoundedSearchLoads =
+      HugeIconsStrokeRounded.strokeRoundedSearchLoads;
   static const List<List<dynamic>> strokeRoundedSearchMinus =
       HugeIconsStrokeRounded.strokeRoundedSearchMinus;
   static const List<List<dynamic>> strokeRoundedSearchRemove =
@@ -9162,6 +9204,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedSearchSlash;
   static const List<List<dynamic>> strokeRoundedSearchSquare =
       HugeIconsStrokeRounded.strokeRoundedSearchSquare;
+  static const List<List<dynamic>> strokeRoundedSearchTruck =
+      HugeIconsStrokeRounded.strokeRoundedSearchTruck;
   static const List<List<dynamic>> strokeRoundedSearchVisual =
       HugeIconsStrokeRounded.strokeRoundedSearchVisual;
   static const List<List<dynamic>> strokeRoundedSearchX =
@@ -10954,8 +10998,10 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedTimerOff;
   static const List<List<dynamic>> strokeRoundedTimerReset =
       HugeIconsStrokeRounded.strokeRoundedTimerReset;
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> strokeRoundedTinder =
       HugeIconsStrokeRounded.strokeRoundedTinder;
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> strokeRoundedTinderSquare =
       HugeIconsStrokeRounded.strokeRoundedTinderSquare;
   static const List<List<dynamic>> strokeRoundedTips =
@@ -11200,6 +11246,8 @@ class HugeIcons {
       HugeIconsStrokeRounded.strokeRoundedTruckMonster;
   static const List<List<dynamic>> strokeRoundedTruckReturn =
       HugeIconsStrokeRounded.strokeRoundedTruckReturn;
+  static const List<List<dynamic>> strokeRoundedTruckSearch =
+      HugeIconsStrokeRounded.strokeRoundedTruckSearch;
   static const List<List<dynamic>> strokeRoundedTrulli =
       HugeIconsStrokeRounded.strokeRoundedTrulli;
   static const List<List<dynamic>> strokeRoundedTsunami =
@@ -12297,6 +12345,12 @@ class HugeIcons {
 ///   color: Colors.indigo,
 ///   secondaryColor: Colors.pink,
 /// );
+///
+/// // Directional icon that mirrors in right-to-left layouts
+/// HugeIcon(
+///   icon: HugeIcons.strokeRoundedArrowLeft01,
+///   matchTextDirection: true,
+/// );
 /// ```
 class HugeIcon extends StatefulWidget {
   /// The icon data as JSON structure (List<List<dynamic>>).
@@ -12324,6 +12378,20 @@ class HugeIcon extends StatefulWidget {
   /// Has no effect on solid/filled icons.
   final double? strokeWidth;
 
+  /// Whether to mirror the icon horizontally when the ambient
+  /// [Directionality] is [TextDirection.rtl].
+  ///
+  /// Enable it for icons that point along the reading direction, such as
+  /// back and forward arrows or chevrons, so they point the right way in
+  /// right-to-left languages like Arabic and Kurdish. Leave it off for icons
+  /// that keep their orientation in every language, such as logos, clocks or
+  /// media playback controls.
+  ///
+  /// Works like [IconData.matchTextDirection] for Flutter's [Icon]. When
+  /// enabled, the icon needs a [Directionality] ancestor, which [MaterialApp],
+  /// [CupertinoApp] and [WidgetsApp] provide. Defaults to false.
+  final bool matchTextDirection;
+
   /// Creates a new [HugeIcon] widget.
   const HugeIcon({
     super.key,
@@ -12333,6 +12401,7 @@ class HugeIcon extends StatefulWidget {
     this.disableSecondaryOpacity = false,
     this.size = 24.0,
     this.strokeWidth,
+    this.matchTextDirection = false,
   });
 
   @override
@@ -12366,9 +12435,26 @@ class _HugeIconState extends State<HugeIcon> {
       '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">',
     );
 
+    // Children of one source <g opacity> share a `group` id. They are wrapped in
+    // a single <g opacity> so the group fades as a whole, like the source SVG;
+    // fading each child on its own darkens the spots where they overlap.
+    String? openGroup;
+
     for (final element in iconData) {
       final tagName = element[0] as String;
       final attributes = element[1] as Map<String, dynamic>;
+
+      final group = attributes['group'] as String?;
+      if (group != openGroup) {
+        if (openGroup != null) buffer.write('</g>');
+        if (group != null) {
+          final groupOpacity = attributes['opacity'];
+          buffer.write(disableSecondaryOpacity || groupOpacity == null
+              ? '<g>'
+              : '<g opacity="$groupOpacity">');
+        }
+        openGroup = group;
+      }
 
       buffer.write('<$tagName');
 
@@ -12384,10 +12470,11 @@ class _HugeIconState extends State<HugeIcon> {
         final key = entry.key;
         final value = entry.value;
 
-        if (key == 'key') {
+        if (key == 'key' || key == 'group') {
           continue;
         }
-        if (key == 'opacity' && disableSecondaryOpacity) {
+        // Grouped children take their opacity from the enclosing <g>.
+        if (key == 'opacity' && (disableSecondaryOpacity || group != null)) {
           continue;
         }
 
@@ -12427,6 +12514,7 @@ class _HugeIconState extends State<HugeIcon> {
       buffer.write('/>');
     }
 
+    if (openGroup != null) buffer.write('</g>');
     buffer.write('</svg>');
     return buffer.toString();
   }
@@ -12508,13 +12596,26 @@ class _HugeIconState extends State<HugeIcon> {
     _rebuildIfNeeded(context);
     final double effectiveSize =
         widget.size ?? IconTheme.of(context).size ?? 24.0;
+    Widget picture = SvgPicture.string(
+      _cachedSvg!,
+      width: effectiveSize,
+      height: effectiveSize,
+    );
+    if (widget.matchTextDirection) {
+      // The Transform stays in the tree in both directions, so a runtime
+      // direction switch only updates the matrix instead of remounting the
+      // picture, which can leave it blank until it reloads.
+      final bool isRtl = Directionality.of(context) == TextDirection.rtl;
+      picture = Transform(
+        transform: Matrix4.diagonal3Values(isRtl ? -1.0 : 1.0, 1.0, 1.0),
+        alignment: Alignment.center,
+        transformHitTests: false,
+        child: picture,
+      );
+    }
     return SizedBox.square(
       dimension: effectiveSize,
-      child: SvgPicture.string(
-        _cachedSvg!,
-        width: effectiveSize,
-        height: effectiveSize,
-      ),
+      child: picture,
     );
   }
 }

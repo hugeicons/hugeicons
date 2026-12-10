@@ -201,6 +201,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRounded3DMove' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dMove instead.')
   static const List<List<dynamic>> strokeRounded3DMove = [
     [
       'path',
@@ -244,6 +246,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRounded3DRotate' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dRotate instead.')
   static const List<List<dynamic>> strokeRounded3DRotate = [
     [
       'circle',
@@ -278,6 +282,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRounded3DScale' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dScale instead.')
   static const List<List<dynamic>> strokeRounded3DScale = [
     [
       'path',
@@ -447,44 +453,44 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd': 'M8 2H2V2.5C2 3.60457 2.89543 4.5 4 4.5H8V2Z',
-        'stroke': 'currentColor',
+        'd': 'M2 2H8V4.5H4C2.89543 4.5 2 3.60457 2 2.5V2Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M22 2H16V4.5H20C21.1046 4.5 22 3.60457 22 2.5V2Z',
-        'stroke': 'currentColor',
+        'd': 'M16 2H22V2.5C22 3.60457 21.1046 4.5 20 4.5H16V2Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M16 2H8V10H16V2Z',
-        'stroke': 'currentColor',
+        'd': 'M8 2H16V10H8V2Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd': 'M13.5 13H10.5L8 10H16L13.5 13Z',
-        'stroke': 'currentColor',
+        'd': 'M10.5 13H13.5L16 10H8L10.5 13Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -492,11 +498,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '4',
         'd':
-            'M13.5 13H10.5V14.7574C10.5 15.553 10.8161 16.3161 11.3787 16.8787L12 17.5L12.6213 16.8787C13.1839 16.3161 13.5 15.553 13.5 14.7574V13Z',
-        'stroke': 'currentColor',
+            'M10.5 13H13.5V14.7574C13.5 15.553 13.1839 16.3161 12.6213 16.8787L12 17.5L11.3787 16.8787C10.8161 16.3161 10.5 15.553 10.5 14.7574V13Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -504,10 +510,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '5',
         'd': 'M2 22H10C11.1046 22 12 21.1046 12 20',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -515,10 +521,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '6',
         'd': 'M14 5V5.01',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -526,10 +532,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '7',
         'd': 'M14 7.5V7.51',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -745,6 +751,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedFourK' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded4K instead.')
   static const List<List<dynamic>> strokeRoundedFourK = [
     [
       'path',
@@ -13973,7 +13981,7 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'stroke': '#0A0A0A'
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -13985,7 +13993,7 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'stroke': '#0A0A0A'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -22904,6 +22912,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedBash' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCommandLine instead.')
   static const List<List<dynamic>> strokeRoundedBash = [
     [
       'path',
@@ -25446,11 +25456,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M18.5 3H11.5C10.5694 3 10.104 3 9.72746 3.12236C8.96636 3.36965 8.36965 3.96636 8.12236 4.72746C8 5.10404 8 5.56936 8 6.5C8 7.43064 8 7.89596 8.12236 8.27254C8.36965 9.03364 8.96636 9.63035 9.72746 9.87764C10.104 10 10.5694 10 11.5 10H18.5C19.4306 10 19.896 10 20.2725 9.87764C21.0336 9.63035 21.6303 9.03364 21.8776 8.27254C22 7.89596 22 7.43064 22 6.5C22 5.56936 22 5.10404 21.8776 4.72746C21.6303 3.96636 21.0336 3.36965 20.2725 3.12236C19.896 3 19.4306 3 18.5 3Z',
-        'stroke': 'currentColor',
+            'M11.5 3H18.5C19.4306 3 19.896 3 20.2725 3.12236C21.0336 3.36965 21.6303 3.96636 21.8776 4.72746C22 5.10404 22 5.56936 22 6.5C22 7.43064 22 7.89596 21.8776 8.27254C21.6303 9.03364 21.0336 9.63035 20.2725 9.87764C19.896 10 19.4306 10 18.5 10H11.5C10.5694 10 10.104 10 9.72746 9.87764C8.96636 9.63035 8.36965 9.03364 8.12236 8.27254C8 7.89596 8 7.43064 8 6.5C8 5.56936 8 5.10404 8.12236 4.72746C8.36965 3.96636 8.96636 3.36965 9.72746 3.12236C10.104 3 10.5694 3 11.5 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -25458,11 +25468,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M18.5 14H11.5C10.5694 14 10.104 14 9.72746 14.1224C8.96636 14.3697 8.36965 14.9664 8.12236 15.7275C8 16.104 8 16.5694 8 17.5C8 18.4306 8 18.896 8.12236 19.2725C8.36965 20.0336 8.96636 20.6303 9.72746 20.8776C10.104 21 10.5694 21 11.5 21H18.5C19.4306 21 19.896 21 20.2725 20.8776C21.0336 20.6303 21.6303 20.0336 21.8776 19.2725C22 18.896 22 18.4306 22 17.5C22 16.5694 22 16.104 21.8776 15.7275C21.6303 14.9664 21.0336 14.3697 20.2725 14.1224C19.896 14 19.4306 14 18.5 14Z',
-        'stroke': 'currentColor',
+            'M11.5 14H18.5C19.4306 14 19.896 14 20.2725 14.1224C21.0336 14.3697 21.6303 14.9664 21.8776 15.7275C22 16.104 22 16.5694 22 17.5C22 18.4306 22 18.896 21.8776 19.2725C21.6303 20.0336 21.0336 20.6303 20.2725 20.8776C19.896 21 19.4306 21 18.5 21H11.5C10.5694 21 10.104 21 9.72746 20.8776C8.96636 20.6303 8.36965 20.0336 8.12236 19.2725C8 18.896 8 18.4306 8 17.5C8 16.5694 8 16.104 8.12236 15.7275C8.36965 14.9664 8.96636 14.3697 9.72746 14.1224C10.104 14 10.5694 14 11.5 14Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -25471,10 +25481,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M2.00002 15C2.00002 15 4.99999 12.7905 5 12C5.00001 11.2094 2 9 2 9',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -38363,6 +38373,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedC' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCpp instead.')
   static const List<List<dynamic>> strokeRoundedC = [
     [
       'path',
@@ -43456,11 +43468,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12.6975 3.49998H11.303C10.5885 3.49998 10.2312 3.49998 9.91073 3.61198C9.71505 3.68038 9.53119 3.77877 9.36574 3.90365C9.0948 4.10815 8.89662 4.40543 8.50024 4.99998L8.50023 5C8.29723 5.30451 7.998 5.75335 7.87873 5.87869C7.5832 6.18926 7.19569 6.39665 6.77335 6.47027C6.6029 6.49998 6.41991 6.49998 6.05393 6.49998C5.07386 6.49998 4.58382 6.49998 4.18314 6.61341C3.1808 6.89714 2.3974 7.68054 2.11367 8.68288C2.00024 9.08356 2.00024 9.5736 2.00024 10.5537V14.5C2.00024 17.3284 2.00024 18.7426 2.87892 19.6213C3.7576 20.5 5.17182 20.5 8.00024 20.5H16.0002C18.8287 20.5 20.2429 20.5 21.1216 19.6213C22.0002 18.7426 22.0002 17.3284 22.0002 14.5V10.5537C22.0002 9.5736 22.0002 9.08356 21.8868 8.68288C21.6031 7.68054 20.8197 6.89714 19.8174 6.61341C19.4167 6.49998 18.9266 6.49998 17.9466 6.49998C17.5806 6.49998 17.3976 6.49998 17.2271 6.47027C16.8048 6.39665 16.4173 6.18926 16.1218 5.87869C16.0025 5.75335 15.7033 5.3045 15.5002 4.99998C15.1039 4.40543 14.9057 4.10815 14.6348 3.90365C14.4693 3.77877 14.2854 3.68038 14.0898 3.61198C13.7693 3.49998 13.412 3.49998 12.6975 3.49998Z',
-        'stroke': 'currentColor',
+            'M8.00024 20.5H16.0002C18.8287 20.5 20.2429 20.5 21.1216 19.6213C22.0002 18.7426 22.0002 17.3284 22.0002 14.5V10.5537C22.0002 9.5736 22.0002 9.08356 21.8868 8.68288C21.6031 7.68054 20.8197 6.89714 19.8174 6.61341C19.4167 6.49998 18.9266 6.49998 17.9466 6.49998C17.5806 6.49998 17.3976 6.49998 17.2271 6.47027C16.8048 6.39665 16.4173 6.18926 16.1218 5.87869C16.0025 5.75335 15.7033 5.3045 15.5002 4.99998C15.1039 4.40543 14.9057 4.10815 14.6348 3.90365C14.4693 3.77877 14.2854 3.68038 14.0898 3.61198C13.7693 3.49998 13.412 3.49998 12.6975 3.49998H11.303C10.5885 3.49998 10.2312 3.49998 9.91073 3.61198C9.71505 3.68038 9.53119 3.77877 9.36574 3.90365C9.0948 4.10815 8.89662 4.40543 8.50024 4.99998C8.29724 5.3045 7.998 5.75335 7.87873 5.87869C7.5832 6.18926 7.19569 6.39665 6.77335 6.47027C6.6029 6.49998 6.41991 6.49998 6.05393 6.49998C5.07386 6.49998 4.58382 6.49998 4.18314 6.61341C3.1808 6.89714 2.3974 7.68054 2.11367 8.68288C2.00024 9.08356 2.00024 9.5736 2.00024 10.5537V14.5C2.00024 17.3284 2.00024 18.7426 2.87892 19.6213C3.7576 20.5 5.17182 20.5 8.00024 20.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -43468,10 +43480,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M19.0002 9.49998V9.50998',
-        'stroke': 'currentColor',
-        'strokeWidth': '2',
+        'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -43480,10 +43492,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M15.0002 16.5L12.6684 9.97086C12.5676 9.68848 12.3001 9.49998 12.0002 9.49998C11.7004 9.49998 11.4329 9.68848 11.3321 9.97086L9.00024 16.5M10.5002 14H13.5002',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -45544,6 +45556,69 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
+  /// JSON structure for the 'strokeRoundedCarCardSearch' icon.
+  static const List<List<dynamic>> strokeRoundedCarCardSearch = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M11.5 10H6.5C6.03406 10 5.80109 10 5.61732 10.0761C5.37229 10.1776 5.17761 10.3723 5.07612 10.6173C5 10.8011 5 11.0341 5 11.5C5 11.9659 5 12.1989 5.07612 12.3827C5.17761 12.6277 5.37229 12.8224 5.61732 12.9239C5.80109 13 6.03406 13 6.5 13H11.5C11.9659 13 12.1989 13 12.3827 12.9239C12.6277 12.8224 12.8224 12.6277 12.9239 12.3827C13 12.1989 13 11.9659 13 11.5C13 11.0341 13 10.8011 12.9239 10.6173C12.8224 10.3723 12.6277 10.1776 12.3827 10.0761C12.1989 10 11.9659 10 11.5 10Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M16 10.5V9C16 6.17157 16 4.75736 15.1213 3.87868C14.2426 3 12.8284 3 10 3H8C5.17157 3 3.75736 3 2.87868 3.87868C2 4.75736 2 6.17157 2 9V13C2 15.8284 2 17.2426 2.87868 18.1213C3.75736 19 5.17157 19 8 19H11.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd': 'M6 13V14.5M12 13V14.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M9.55848 7H8.44152C7.7458 7 7.39794 7 7.13605 7.18876C6.87416 7.37752 6.76416 7.70753 6.54415 8.36754L6 10H12L11.4558 8.36754C11.2358 7.70753 11.1258 7.37752 10.864 7.18876C10.6021 7 10.2542 7 9.55848 7Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M20.5 19.5L22 21M21 17C21 18.6569 19.6569 20 18 20C16.3431 20 15 18.6569 15 17C15 15.3431 16.3431 14 18 14C19.6569 14 21 15.3431 21 17Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
   /// JSON structure for the 'strokeRoundedCarFront' icon.
   static const List<List<dynamic>> strokeRoundedCarFront = [
     [
@@ -45622,6 +45697,92 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedCarLocation' icon.
+  static const List<List<dynamic>> strokeRoundedCarLocation = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M8.5 15H6V16C6 16.465 6 16.6975 5.94889 16.8882C5.81019 17.4059 5.40587 17.8102 4.88823 17.9489C4.69748 18 4.46499 18 4 18C3.53501 18 3.30252 18 3.11177 17.9489C2.59413 17.8102 2.18981 17.4059 2.05111 16.8882C2 16.6975 2 16.465 2 16V13.8964C2 12.4631 2 11.7464 2.23891 11.0865C2.47783 10.4266 2.93663 9.87605 3.85423 8.77492L4.5 8H19.5L20.1458 8.77492C21.0634 9.87605 21.5685 10.4266 21.8074 11.0865C21.908 11.3645 21.9663 11.6525 22 12',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M7 11.375V11.5M7.25 11.5C7.25 11.6381 7.13807 11.75 7 11.75C6.86193 11.75 6.75 11.6381 6.75 11.5C6.75 11.3619 6.86193 11.25 7 11.25C7.13807 11.25 7.25 11.3619 7.25 11.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M16 15.75V16M16.5 16C16.5 16.2761 16.2761 16.5 16 16.5C15.7239 16.5 15.5 16.2761 15.5 16C15.5 15.7239 15.7239 15.5 16 15.5C16.2761 15.5 16.5 15.7239 16.5 16Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M4.5 8L4.8638 6.54478C5.40947 4.36211 5.68231 3.27077 6.49609 2.63538C7.30988 2 8.4348 2 10.6847 2H13.3153C15.5652 2 16.6901 2 17.5039 2.63538C18.3177 3.27077 18.5905 4.36211 19.1362 6.54478L19.5 8',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M4.5 8L2.5 6.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd': 'M19.5 8L21.5 6.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '6',
+        'd':
+            'M20 16C20 18.5 16 22 16 22C16 22 12 18.5 12 16C12 13.7909 13.7909 12 16 12C18.2091 12 20 13.7909 20 16Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -45779,6 +45940,229 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedCarSearch' icon.
+  static const List<List<dynamic>> strokeRoundedCarSearch = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M5 14H12C12.9319 14 13.3978 14 13.7654 14.1522C14.2554 14.3552 14.6448 14.7446 14.8478 15.2346C15 15.6022 15 16.0681 15 17C15 17.9319 15 18.3978 14.8478 18.7654C14.6448 19.2554 14.2554 19.6448 13.7654 19.8478C13.3978 20 12.9319 20 12 20H5C4.06812 20 3.60218 20 3.23463 19.8478C2.74458 19.6448 2.35523 19.2554 2.15224 18.7654C2 18.3978 2 17.9319 2 17C2 16.0681 2 15.6022 2.15224 15.2346C2.35523 14.7446 2.74458 14.3552 3.23463 14.1522C3.60218 14 4.06812 14 5 14Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M7.62311 10H9.37689C10.8768 10 11.6267 10 12.1693 10.4236C12.7118 10.8472 12.8937 11.5747 13.2575 13.0299L13.5 14H3.5L3.74254 13.0299C4.10632 11.5747 4.28821 10.8472 4.83073 10.4236C5.37325 10 6.1232 10 7.62311 10Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd': 'M4 20V22M13 20V22',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M19 8.0002L22 11M20 5.5C20 7.433 18.433 9 16.5 9C14.567 9 13 7.433 13 5.5C13 3.567 14.567 2 16.5 2C18.433 2 20 3.567 20 5.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M5 16.875V17M5.25 17C5.25 17.1381 5.13807 17.25 5 17.25C4.86193 17.25 4.75 17.1381 4.75 17C4.75 16.8619 4.86193 16.75 5 16.75C5.13807 16.75 5.25 16.8619 5.25 17Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd':
+            'M12 16.875V17M12.25 17C12.25 17.1381 12.1381 17.25 12 17.25C11.8619 17.25 11.75 17.1381 11.75 17C11.75 16.8619 11.8619 16.75 12 16.75C12.1381 16.75 12.25 16.8619 12.25 17Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedCarSearch01' icon.
+  static const List<List<dynamic>> strokeRoundedCarSearch01 = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M8.5 16H6V17C6 17.465 6 17.6975 5.94889 17.8882C5.81019 18.4059 5.40587 18.8102 4.88823 18.9489C4.69748 19 4.46499 19 4 19C3.53501 19 3.30252 19 3.11177 18.9489C2.59413 18.8102 2.18981 18.4059 2.05111 17.8882C2 17.6975 2 17.465 2 17V14.8964C2 13.4631 2 12.7464 2.23891 12.0865C2.47783 11.4266 2.93663 10.876 3.85423 9.77492L4.5 9H19.5L20.1458 9.77492C21.0634 10.876 21.5685 11.4266 21.8074 12.0865C21.908 12.3645 21.9663 12.6525 22 13',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M4.5 9L4.8638 7.54478C5.40947 5.36211 5.68231 4.27077 6.49609 3.63538C7.30988 3 8.4348 3 10.6847 3H13.3153C15.5652 3 16.6901 3 17.5039 3.63538C18.3177 4.27077 18.5905 5.36211 19.1362 7.54478L19.5 9',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M7 12.375V12.5M7.25 12.5C7.25 12.6381 7.13807 12.75 7 12.75C6.86193 12.75 6.75 12.6381 6.75 12.5C6.75 12.3619 6.86193 12.25 7 12.25C7.13807 12.25 7.25 12.3619 7.25 12.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd': 'M4.5 9L2.5 7.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M19.5 9L21.5 7.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd':
+            'M18 19.0002L21 22M19 16.5C19 18.433 17.433 20 15.5 20C13.567 20 12 18.433 12 16.5C12 14.567 13.567 13 15.5 13C17.433 13 19 14.567 19 16.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedCarSearch02' icon.
+  static const List<List<dynamic>> strokeRoundedCarSearch02 = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M18.5 17.5L22 21M20 13C20 16.3137 17.3137 19 14 19C10.6863 19 8 16.3137 8 13C8 9.68629 10.6863 7 14 7C17.3137 7 20 9.68629 20 13Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M11.5 13.5H12C12.9319 13.5 13.3978 13.5 13.7654 13.3478C14.2554 13.1448 14.6448 12.7554 14.8478 12.2654C15 11.8978 15 11.4319 15 10.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M13.5 7H5C4.06812 7 3.60218 7 3.23463 7.15224C2.74458 7.35523 2.35523 7.74458 2.15224 8.23463C2 8.60218 2 9.06812 2 10C2 10.9319 2 11.3978 2.15224 11.7654C2.35523 12.2554 2.74458 12.6448 3.23463 12.8478C3.60218 13 4.06812 13 5 13H8',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M7.62311 3H9.37689C10.8768 3 11.6267 3 12.1693 3.42359C12.7118 3.84718 12.8937 4.57474 13.2575 6.02986L13.5 7H3.5L3.74254 6.02986C4.10632 4.57474 4.28821 3.84718 4.83073 3.42359C5.37325 3 6.1232 3 7.62311 3Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M4 13L4 15',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd': 'M13 13.5V15.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -57710,11 +58094,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z',
-        'stroke': 'currentColor',
+            'M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -57722,10 +58106,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M8 10H16',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -57733,10 +58117,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M8 14H16',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -57814,46 +58198,8 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '1',
-        'd':
-            'M13 6.08296C12.6748 6.0284 12.3407 6 12 6C8.68629 6 6 8.68629 6 12C6 13.0929 6.29218 14.1175 6.80269 15',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M17.917 11C17.9716 11.3252 18 11.6593 18 12C18 13.0929 17.7078 14.1175 17.1973 15',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '3',
-        'd': 'M12 12L16 8',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+            'M12 1.25C17.9371 1.25 22.75 6.06294 22.75 12C22.75 17.9371 17.9371 22.75 12 22.75C6.06294 22.75 1.25 17.9371 1.25 12C1.25 6.06294 6.06294 1.25 12 1.25ZM12 2.75C6.89137 2.75 2.75 6.89137 2.75 12C2.75 17.1086 6.89137 21.25 12 21.25C17.1086 21.25 21.25 17.1086 21.25 12C21.25 6.89137 17.1086 2.75 12 2.75ZM12 5.25C12.4142 5.25 12.75 5.58579 12.75 6C12.75 6.41421 12.4142 6.75 12 6.75C9.1005 6.75 6.75 9.1005 6.75 12C6.75 12.4142 6.41421 12.75 6 12.75C5.58579 12.75 5.25 12.4142 5.25 12C5.25 8.27208 8.27208 5.25 12 5.25ZM15.4697 7.46973C15.7626 7.17686 16.2374 7.17684 16.5303 7.46973C16.8231 7.76261 16.8231 8.23739 16.5303 8.53027L12.5303 12.5303C12.2374 12.8232 11.7626 12.8231 11.4697 12.5303C11.1768 12.2374 11.1768 11.7626 11.4697 11.4697L15.4697 7.46973Z',
+        'fill': 'currentColor'
       }
     ],
   ];
@@ -64229,7 +64575,7 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13.5 3.00122H9C5.70017 3.00122 4.05025 3.00122 3.02513 4.02635C2 5.05147 2 6.70139 2 10.0012V14.5012C2 14.9656 2 15.1978 2.02201 15.3931C2.20484 17.0158 3.48545 18.2964 5.10812 18.4792C5.30344 18.5012 5.53563 18.5012 6 18.5012V20.5819C6 21.4044 6 21.8157 6.26407 21.957C6.52814 22.0983 6.87033 21.8702 7.5547 21.414L12 18.5012H15C18.2998 18.5012 19.9497 18.5012 20.9749 17.4761C22 16.451 22 14.8011 22 11.5012V10.5012',
+            'M13.5 3.00146H9C5.70017 3.00146 4.05025 3.00146 3.02513 4.02659C2 5.05172 2 6.70163 2 10.0015V14.5015C2 14.9658 2 15.198 2.02201 15.3933C2.20484 17.016 3.48545 18.2966 5.10812 18.4795C5.30344 18.5015 5.53563 18.5015 6 18.5015V20.5822C6 21.4047 6 21.8159 6.26407 21.9573C6.52814 22.0986 6.87033 21.8705 7.5547 21.4142L12 18.5015H15C18.2998 18.5015 19.9497 18.5015 20.9749 17.4763C22 16.4512 22 14.8013 22 11.5015V10.5015',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
@@ -64240,7 +64586,7 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '1',
-        'd': 'M22 2.00122L17 7.00122M22 7.00122L17 2.00122',
+        'd': 'M22 2.00146L17 7.00147M22 7.00147L17 2.00146',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
@@ -66336,26 +66682,23 @@ class HugeIconsStrokeRounded {
   /// JSON structure for the 'strokeRoundedContact01' icon.
   static const List<List<dynamic>> strokeRoundedContact01 = [
     [
-      'rect',
+      'path',
       {
         'key': '0',
-        'x': '4',
-        'y': '2',
-        'width': '17.5',
-        'height': '20',
-        'rx': '4',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'd':
+            'M11.5 21.5H14.5C17.7998 21.5 19.4497 21.5 20.4749 20.4749C21.5 19.4497 21.5 17.7998 21.5 14.5V9.5C21.5 6.20017 21.5 4.55025 20.4749 3.52513C19.4497 2.5 17.7998 2.5 14.5 2.5H11.5C8.20017 2.5 6.55025 2.5 5.52513 3.52513C4.5 4.55025 4.5 6.20017 4.5 9.5V14.5C4.5 17.7998 4.5 19.4497 5.52513 20.4749C6.55025 21.5 8.20017 21.5 11.5 21.5Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd':
-            'M10.59 13.7408C9.96125 14.162 8.31261 15.0221 9.31674 16.0983C9.80725 16.624 10.3536 17 11.0404 17H14.9596C15.6464 17 16.1928 16.624 16.6833 16.0983C17.6874 15.0221 16.0388 14.162 15.41 13.7408C13.9355 12.7531 12.0645 12.7531 10.59 13.7408Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'd': 'M4.50001 6H2.5M4.50001 18H2.5M4.5 12H2.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -66363,20 +66706,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M15 9C15 10.1046 14.1046 11 13 11C11.8954 11 11 10.1046 11 9C11 7.89543 11.8954 7 13 7C14.1046 7 15 7.89543 15 9Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '3',
-        'd': 'M5 6L2.5 6M5 12L2.5 12M5 18H2.5',
-        'stroke': 'currentColor',
+            'M9 17C9 15 10.9605 13.5 13.0003 13.5C15.0401 13.5 17 15 17 17M15.0003 8.99998C15.0003 10.1045 14.1049 11 13.0003 11C11.8957 11 11.0003 10.1045 11.0003 8.99998C11.0003 7.89542 11.8957 7 13.0003 7C14.1049 7 15.0003 7.89542 15.0003 8.99998Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -66388,31 +66722,31 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M4 10C4 6.22876 4 4.34315 5.17157 3.17157C6.34315 2 8.22876 2 12 2H13.5C17.2712 2 19.1569 2 20.3284 3.17157C21.5 4.34315 21.5 6.22876 21.5 10V14C21.5 17.7712 21.5 19.6569 20.3284 20.8284C19.1569 22 17.2712 22 13.5 22H12C8.22876 22 6.34315 22 5.17157 20.8284C4 19.6569 4 17.7712 4 14V10Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M11.5 21.5H14.5C17.7998 21.5 19.4497 21.5 20.4749 20.4749C21.5 19.4497 21.5 17.7998 21.5 14.5V9.5C21.5 6.20017 21.5 4.55025 20.4749 3.52513C19.4497 2.5 17.7998 2.5 14.5 2.5H11.5C8.20017 2.5 6.55025 2.5 5.52513 3.52513C4.5 4.55025 4.5 6.20017 4.5 9.5V14.5C4.5 17.7998 4.5 19.4497 5.52513 20.4749C6.55025 21.5 8.20017 21.5 11.5 21.5Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd':
-            'M9.79993 11.9741C9.37332 11.2302 9.16733 10.6228 9.04313 10.007C8.85943 9.09641 9.27981 8.20686 9.97622 7.63926C10.2706 7.39937 10.608 7.48133 10.782 7.79358L11.1749 8.49851C11.4864 9.05725 11.6421 9.33663 11.6112 9.63282C11.5803 9.929 11.3703 10.1702 10.9503 10.6527L9.79993 11.9741ZM9.79993 11.9741C10.6634 13.4797 12.0185 14.8356 13.5259 15.7001M13.5259 15.7001C14.2698 16.1267 14.8772 16.3327 15.493 16.4569C16.4036 16.6406 17.2931 16.2202 17.8607 15.5238C18.1006 15.2294 18.0187 14.892 17.7064 14.718L17.0015 14.3251C16.4427 14.0136 16.1634 13.8579 15.8672 13.8888C15.571 13.9197 15.3298 14.1297 14.8473 14.5497L13.5259 15.7001Z',
-        'stroke': 'currentColor',
+        'd': 'M4.50001 6H2.5M4.50001 18H2.5M4.5 12H2.5',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M5 6L2.5 6M5 12L2.5 12M5 18H2.5',
-        'stroke': 'currentColor',
+        'd':
+            'M13.0912 15.6419C14.06 16.1261 15.1365 16.4268 16.2753 16.4987C16.5874 16.5182 16.8745 16.3101 16.9716 16.0119L17.4778 14.471C17.5625 14.1422 17.3988 13.801 17.0881 13.6623L15.8648 13.1644C15.5763 13.0368 15.2392 13.1186 15.0423 13.3655L13.0912 15.6419ZM13.0912 15.6419C11.4804 14.837 10.1675 13.5251 9.36123 11.9151M9.36123 11.9151C8.87522 10.9447 8.57331 9.86594 8.50125 8.72466C8.48183 8.41259 8.69127 8.12548 8.98808 8.02839L10.529 7.52215C10.8577 7.43755 11.2003 7.60121 11.3376 7.91188L11.8356 9.13521C11.9632 9.42232 11.88 9.76074 11.6345 9.9577L9.36123 11.9151Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -69715,11 +70049,12 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd': 'M15 7.5C15 7.5 15.5 7.5 16 8.5C16 8.5 17.5882 6 19 5.5',
-        'stroke': 'currentColor',
+        'd':
+            'M15.0001 7.5002C15.0001 7.5002 15.5001 7.5002 16.0001 8.5002C16.0001 8.5002 17.5884 6.0002 19.0001 5.5002',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -69727,10 +70062,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M22 7C22 9.76142 19.7614 12 17 12C14.2386 12 12 9.76142 12 7C12 4.23858 14.2386 2 17 2C19.7614 2 22 4.23858 22 7Z',
-        'stroke': 'currentColor',
+            'M22.0001 7.0002C22.0001 9.76162 19.7615 12.0002 17.0001 12.0002C14.2387 12.0002 12.0001 9.76162 12.0001 7.0002C12.0001 4.23877 14.2387 2.0002 17.0001 2.0002C19.7615 2.0002 22.0001 4.23877 22.0001 7.0002Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -69738,43 +70074,46 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.60746 21.0095L4.07229 20.4209L3.60746 21.0095ZM3.0528 20.4875L3.61262 19.9884L3.0528 20.4875ZM20.9472 20.4875L20.3874 19.9884L20.9472 20.4875ZM20.3925 21.0095L19.9277 20.4209L20.3925 21.0095ZM3.60746 6.99127L3.14263 6.40268L3.60746 6.99127ZM3.0528 7.5133L3.61262 8.0124L3.0528 7.5133ZM22.75 13.2445C22.7493 12.8302 22.4129 12.495 21.9987 12.4958C21.5845 12.4965 21.2493 12.8329 21.25 13.2471L22.75 13.2445ZM9.06582 6.75292C9.48003 6.75057 9.81391 6.41289 9.81157 5.99869C9.80922 5.58448 9.47154 5.2506 9.05734 5.25294L9.06582 6.75292ZM13.5 21.2504H10.5V22.7504H13.5V21.2504ZM10.5 21.2504C8.60311 21.2504 7.24353 21.2493 6.19895 21.1313C5.16816 21.0148 4.54359 20.7931 4.07229 20.4209L3.14263 21.5981C3.926 22.2168 4.86842 22.4905 6.03058 22.6218C7.17896 22.7515 8.63832 22.7504 10.5 22.7504V21.2504ZM1.25 14.0004C1.25 15.7493 1.24857 17.1321 1.38762 18.2226C1.52932 19.3337 1.82681 20.2394 2.49298 20.9866L3.61262 19.9884C3.22599 19.5547 2.99708 18.9856 2.87558 18.0328C2.75143 17.0593 2.75 15.789 2.75 14.0004H1.25ZM4.07229 20.4209C3.90545 20.2892 3.7517 20.1444 3.61262 19.9884L2.49298 20.9866C2.69068 21.2084 2.90811 21.4129 3.14263 21.5981L4.07229 20.4209ZM21.25 14.0004C21.25 15.789 21.2486 17.0593 21.1244 18.0328C21.0029 18.9856 20.774 19.5547 20.3874 19.9884L21.507 20.9866C22.1732 20.2394 22.4707 19.3337 22.6124 18.2226C22.7514 17.1321 22.75 15.7493 22.75 14.0004H21.25ZM13.5 22.7504C15.3617 22.7504 16.821 22.7515 17.9694 22.6218C19.1316 22.4905 20.074 22.2168 20.8574 21.5981L19.9277 20.4209C19.4564 20.7931 18.8318 21.0148 17.801 21.1313C16.7565 21.2493 15.3969 21.2504 13.5 21.2504V22.7504ZM20.3874 19.9884C20.2483 20.1444 20.0946 20.2892 19.9277 20.4209L20.8574 21.5981C21.0919 21.4129 21.3093 21.2084 21.507 20.9866L20.3874 19.9884ZM2.75 14.0004C2.75 12.2118 2.75143 10.9415 2.87558 9.96799C2.99708 9.01519 3.22599 8.44606 3.61262 8.0124L2.49298 7.0142C1.82681 7.76141 1.52932 8.66709 1.38762 9.77825C1.24857 10.8687 1.25 12.2515 1.25 14.0004H2.75ZM3.14263 6.40268C2.90811 6.58789 2.69068 6.79245 2.49298 7.0142L3.61262 8.0124C3.7517 7.8564 3.90545 7.71161 4.07229 7.57986L3.14263 6.40268ZM22.75 14.0004C22.75 13.7412 22.7504 13.4875 22.75 13.2445L21.25 13.2471C21.2504 13.4885 21.25 13.7376 21.25 14.0004H22.75ZM9.05734 5.25294C7.64978 5.26091 6.50411 5.29333 5.56558 5.44144C4.61301 5.59178 3.81862 5.86882 3.14263 6.40268L4.07229 7.57986C4.47956 7.25822 5.00124 7.04907 5.79942 6.92311C6.61164 6.79492 7.65139 6.76092 9.06582 6.75292L9.05734 5.25294Z',
-        'fill': 'currentColor'
+            'M22.0001 13.5002V14.0002C22.0001 17.7714 22.0001 19.6571 20.8285 20.8286C19.657 22.0002 17.7714 22.0002 14.0001 22.0002H10.0001C6.22889 22.0002 4.34327 22.0002 3.17169 20.8286C2.00012 19.6571 2.00012 17.7714 2.00012 14.0002V12.5002C2.00012 10.1656 2.00012 8.99825 2.47244 8.11461C2.84537 7.4169 3.41682 6.84545 4.11454 6.47251C4.99817 6.0002 6.16549 6.0002 8.50012 6.0002',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd': 'M10 18H11.5',
-        'stroke': 'currentColor',
+        'd': 'M10.0001 18.0002H11.5001',
         'strokeWidth': '1.5',
         'strokeMiterlimit': '10',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '4',
-        'd': 'M14.5 18L18 18',
-        'stroke': 'currentColor',
+        'd': 'M14.5001 18.0002L18.0001 18.0002',
         'strokeWidth': '1.5',
         'strokeMiterlimit': '10',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '5',
-        'd': 'M2.5 11H10',
-        'stroke': 'currentColor',
+        'd': 'M2.50012 11.0002H9.00012',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72577,10 +72916,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M21 6.75C21 4.67893 19.3211 3 17.25 3C15.1789 3 13.5 4.67893 13.5 6.75C13.5 8.82107 15.1789 10.5 17.25 10.5C19.3211 10.5 21 8.82107 21 6.75Z',
-        'stroke': 'currentColor',
+            'M21 6.5C21 4.567 19.433 3 17.5 3C15.567 3 14 4.567 14 6.5C14 8.433 15.567 10 17.5 10C19.433 10 21 8.433 21 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72588,10 +72927,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M10.5 6.75C10.5 4.67893 8.82107 3 6.75 3C4.67893 3 3 4.67893 3 6.75C3 8.82107 4.67893 10.5 6.75 10.5C8.82107 10.5 10.5 8.82107 10.5 6.75Z',
-        'stroke': 'currentColor',
+            'M10 6.5C10 4.567 8.433 3 6.5 3C4.567 3 3 4.567 3 6.5C3 8.433 4.567 10 6.5 10C8.433 10 10 8.433 10 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72599,10 +72938,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M21 17.25C21 15.1789 19.3211 13.5 17.25 13.5C15.1789 13.5 13.5 15.1789 13.5 17.25C13.5 19.3211 15.1789 21 17.25 21C19.3211 21 21 19.3211 21 17.25Z',
-        'stroke': 'currentColor',
+            'M21 17.5C21 15.567 19.433 14 17.5 14C15.567 14 14 15.567 14 17.5C14 19.433 15.567 21 17.5 21C19.433 21 21 19.433 21 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72610,10 +72949,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M10.5 17.25C10.5 15.1789 8.82107 13.5 6.75 13.5C4.67893 13.5 3 15.1789 3 17.25C3 19.3211 4.67893 21 6.75 21C8.82107 21 10.5 19.3211 10.5 17.25Z',
-        'stroke': 'currentColor',
+            'M10 17.5C10 15.567 8.433 14 6.5 14C4.567 14 3 15.567 3 17.5C3 19.433 4.567 21 6.5 21C8.433 21 10 19.433 10 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72625,11 +72964,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.5 6.75C10.5 4.67893 8.82107 3 6.75 3C4.67893 3 3 4.67893 3 6.75C3 8.82107 4.67893 10.5 6.75 10.5C8.82107 10.5 10.5 8.82107 10.5 6.75Z',
-        'stroke': 'currentColor',
+            'M10 6.5C10 4.567 8.433 3 6.5 3C4.567 3 3 4.567 3 6.5C3 8.433 4.567 10 6.5 10C8.433 10 10 8.433 10 6.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72637,11 +72976,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21 17.25C21 15.1789 19.3211 13.5 17.25 13.5C15.1789 13.5 13.5 15.1789 13.5 17.25C13.5 19.3211 15.1789 21 17.25 21C19.3211 21 21 19.3211 21 17.25Z',
-        'stroke': 'currentColor',
+            'M21 17.5C21 15.567 19.433 14 17.5 14C15.567 14 14 15.567 14 17.5C14 19.433 15.567 21 17.5 21C19.433 21 21 19.433 21 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72649,22 +72988,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M10.5 17.25C10.5 15.1789 8.82107 13.5 6.75 13.5C4.67893 13.5 3 15.1789 3 17.25C3 19.3211 4.67893 21 6.75 21C8.82107 21 10.5 19.3211 10.5 17.25Z',
-        'stroke': 'currentColor',
+            'M10 17.5C10 15.567 8.433 14 6.5 14C4.567 14 3 15.567 3 17.5C3 19.433 4.567 21 6.5 21C8.433 21 10 19.433 10 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd': 'M17.25 3V10.5M21 6.75L13.5 6.75',
-        'stroke': 'currentColor',
+        'd': 'M17.5 3V10M21 6.5H14',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72676,9 +73015,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.5 6.75C10.5 4.67893 8.82107 3 6.75 3C4.67893 3 3 4.67893 3 6.75C3 8.82107 4.67893 10.5 6.75 10.5C8.82107 10.5 10.5 8.82107 10.5 6.75Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M10 6.5C10 4.567 8.433 3 6.5 3C4.567 3 3 4.567 3 6.5C3 8.433 4.567 10 6.5 10C8.433 10 10 8.433 10 6.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72686,9 +73026,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21 17.25C21 15.1789 19.3211 13.5 17.25 13.5C15.1789 13.5 13.5 15.1789 13.5 17.25C13.5 19.3211 15.1789 21 17.25 21C19.3211 21 21 19.3211 21 17.25Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M21 17.5C21 15.567 19.433 14 17.5 14C15.567 14 14 15.567 14 17.5C14 19.433 15.567 21 17.5 21C19.433 21 21 19.433 21 17.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72696,9 +73037,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M10.5 17.25C10.5 15.1789 8.82107 13.5 6.75 13.5C4.67893 13.5 3 15.1789 3 17.25C3 19.3211 4.67893 21 6.75 21C8.82107 21 10.5 19.3211 10.5 17.25Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M10 17.5C10 15.567 8.433 14 6.5 14C4.567 14 3 15.567 3 17.5C3 19.433 4.567 21 6.5 21C8.433 21 10 19.433 10 17.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72706,10 +73048,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M20.6887 3.93395L20.0661 3.31132C19.651 2.89623 18.978 2.89623 18.5629 3.31131L15.2141 6.66008C14.769 7.10522 14.4656 7.67217 14.3421 8.28947L14 10L15.7105 9.65789C16.3278 9.53443 16.8948 9.23101 17.3399 8.78587L20.6887 5.43711C21.1038 5.02202 21.1038 4.34903 20.6887 3.93395Z',
-        'stroke': 'currentColor',
+            'M13.9609 10V8.53737C13.9609 8.07324 14.1453 7.62813 14.4735 7.29994L18.3204 3.45305C18.6105 3.16297 19.0039 3 19.4141 3C20.2684 3 20.9609 3.69252 20.9609 4.5468C20.9609 4.95703 20.798 5.35047 20.5079 5.64055L16.661 9.48744C16.3328 9.81562 15.8877 10 15.4236 10H13.9609Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72721,9 +73064,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.5 6.75C10.5 4.67893 8.82107 3 6.75 3C4.67893 3 3 4.67893 3 6.75C3 8.82107 4.67893 10.5 6.75 10.5C8.82107 10.5 10.5 8.82107 10.5 6.75Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M10 6.5C10 4.567 8.433 3 6.5 3C4.567 3 3 4.567 3 6.5C3 8.433 4.567 10 6.5 10C8.433 10 10 8.433 10 6.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72731,9 +73076,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21 17.25C21 15.1789 19.3211 13.5 17.25 13.5C15.1789 13.5 13.5 15.1789 13.5 17.25C13.5 19.3211 15.1789 21 17.25 21C19.3211 21 21 19.3211 21 17.25Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M21 17.5C21 15.567 19.433 14 17.5 14C15.567 14 14 15.567 14 17.5C14 19.433 15.567 21 17.5 21C19.433 21 21 19.433 21 17.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72741,20 +73088,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M10.5 17.25C10.5 15.1789 8.82107 13.5 6.75 13.5C4.67893 13.5 3 15.1789 3 17.25C3 19.3211 4.67893 21 6.75 21C8.82107 21 10.5 19.3211 10.5 17.25Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M10 17.5C10 15.567 8.433 14 6.5 14C4.567 14 3 15.567 3 17.5C3 19.433 4.567 21 6.5 21C8.433 21 10 19.433 10 17.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd': 'M21 6.75L13.5 6.75',
-        'stroke': 'currentColor',
+        'd': 'M21 6.5H14',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72766,11 +73115,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.5 6.75C10.5 4.67893 8.82107 3 6.75 3C4.67893 3 3 4.67893 3 6.75C3 8.82107 4.67893 10.5 6.75 10.5C8.82107 10.5 10.5 8.82107 10.5 6.75Z',
-        'stroke': 'currentColor',
+            'M10 6.75C10 4.817 8.433 3.25 6.5 3.25C4.567 3.25 3 4.817 3 6.75C3 8.683 4.567 10.25 6.5 10.25C8.433 10.25 10 8.683 10 6.75Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72778,11 +73127,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21 17.25C21 15.1789 19.3211 13.5 17.25 13.5C15.1789 13.5 13.5 15.1789 13.5 17.25C13.5 19.3211 15.1789 21 17.25 21C19.3211 21 21 19.3211 21 17.25Z',
-        'stroke': 'currentColor',
+            'M21 17.75C21 15.817 19.433 14.25 17.5 14.25C15.567 14.25 14 15.817 14 17.75C14 19.683 15.567 21.25 17.5 21.25C19.433 21.25 21 19.683 21 17.75Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72790,11 +73139,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M10.5 17.25C10.5 15.1789 8.82107 13.5 6.75 13.5C4.67893 13.5 3 15.1789 3 17.25C3 19.3211 4.67893 21 6.75 21C8.82107 21 10.5 19.3211 10.5 17.25Z',
-        'stroke': 'currentColor',
+            'M10 17.75C10 15.817 8.433 14.25 6.5 14.25C4.567 14.25 3 15.817 3 17.75C3 19.683 4.567 21.25 6.5 21.25C8.433 21.25 10 19.683 10 17.75Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72802,11 +73151,23 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M17.25 3V4.33957M17.25 4.33957C17.9156 4.33957 18.5182 4.60934 18.9545 5.04551M14.8393 6.75028C14.8393 6.08451 15.1092 5.48177 15.5455 5.04551C15.9818 4.60934 16.5844 4.33957 17.25 4.33957M17.25 9.161V10.5M17.25 9.161C17.9158 9.161 18.5185 8.89111 18.9548 8.45477M14.8393 6.75028C14.8393 7.41591 15.1091 8.01853 15.5452 8.45477C15.9815 8.89111 16.5842 9.161 17.25 9.161M21 6.75L19.6607 6.75028M19.6607 6.75028C19.6607 7.41591 19.3909 8.01853 18.9548 8.45477M19.6607 6.75028C19.6607 6.08451 19.3908 5.48177 18.9545 5.04551M14.8393 6.75028L13.5 6.75M19.9017 4.09835L18.9545 5.04551M14.5984 9.40165L15.5452 8.45477M19.9017 9.40165L18.9548 8.45477M14.5984 4.09835L15.5455 5.04551',
-        'stroke': 'currentColor',
+            'M19.9609 6.75C19.9609 8.13071 18.8416 9.25 17.4609 9.25C16.0802 9.25 14.9609 8.13071 14.9609 6.75C14.9609 5.36929 16.0802 4.25 17.4609 4.25C18.8416 4.25 19.9609 5.36929 19.9609 6.75Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M17.461 4.25V2.75M17.461 10.75V9.25M19.6292 5.49567L20.9282 4.74567M14 8.74567L15.299 7.99567M19.6344 7.99609L20.9334 8.74609M14.0052 4.74609L15.3042 5.49609',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72889,11 +73250,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13.6903 19.4567C13.5 18.9973 13.5 18.4149 13.5 17.25C13.5 16.0851 13.5 15.5027 13.6903 15.0433C13.944 14.4307 14.4307 13.944 15.0433 13.6903C15.5027 13.5 16.0851 13.5 17.25 13.5C18.4149 13.5 18.9973 13.5 19.4567 13.6903C20.0693 13.944 20.556 14.4307 20.8097 15.0433C21 15.5027 21 16.0851 21 17.25C21 18.4149 21 18.9973 20.8097 19.4567C20.556 20.0693 20.0693 20.556 19.4567 20.8097C18.9973 21 18.4149 21 17.25 21C16.0851 21 15.5027 21 15.0433 20.8097C14.4307 20.556 13.944 20.0693 13.6903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 6.5C3 5.56936 3 5.10404 3.12236 4.72746C3.36965 3.96636 3.96636 3.36965 4.72746 3.12236C5.10404 3 5.56936 3 6.5 3C7.43064 3 7.89596 3 8.27254 3.12236C9.03364 3.36965 9.63035 3.96636 9.87764 4.72746C10 5.10404 10 5.56936 10 6.5C10 7.43064 10 7.89596 9.87764 8.27254C9.63035 9.03364 9.03364 9.63035 8.27254 9.87764C7.89596 10 7.43064 10 6.5 10C5.56936 10 5.10404 10 4.72746 9.87764C3.96636 9.63035 3.36965 9.03364 3.12236 8.27254C3 7.89596 3 7.43064 3 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72901,11 +73261,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6903 8.95671C13.5 8.49728 13.5 7.91485 13.5 6.75C13.5 5.58515 13.5 5.00272 13.6903 4.54329C13.944 3.93072 14.4307 3.44404 15.0433 3.1903C15.5027 3 16.0851 3 17.25 3C18.4149 3 18.9973 3 19.4567 3.1903C20.0693 3.44404 20.556 3.93072 20.8097 4.54329C21 5.00272 21 5.58515 21 6.75C21 7.91485 21 8.49728 20.8097 8.95671C20.556 9.56928 20.0693 10.056 19.4567 10.3097C18.9973 10.5 18.4149 10.5 17.25 10.5C16.0851 10.5 15.5027 10.5 15.0433 10.3097C14.4307 10.056 13.944 9.56928 13.6903 8.95671Z',
-        'stroke': 'currentColor',
+            'M14 6.5C14 5.56936 14 5.10404 14.1224 4.72746C14.3697 3.96636 14.9664 3.36965 15.7275 3.12236C16.104 3 16.5694 3 17.5 3C18.4306 3 18.896 3 19.2725 3.12236C20.0336 3.36965 20.6303 3.96636 20.8776 4.72746C21 5.10404 21 5.56936 21 6.5C21 7.43064 21 7.89596 20.8776 8.27254C20.6303 9.03364 20.0336 9.63035 19.2725 9.87764C18.896 10 18.4306 10 17.5 10C16.5694 10 16.104 10 15.7275 9.87764C14.9664 9.63035 14.3697 9.03364 14.1224 8.27254C14 7.89596 14 7.43064 14 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72913,11 +73272,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.1903 19.4567C3 18.9973 3 18.4149 3 17.25C3 16.0851 3 15.5027 3.1903 15.0433C3.44404 14.4307 3.93072 13.944 4.54329 13.6903C5.00272 13.5 5.58515 13.5 6.75 13.5C7.91485 13.5 8.49728 13.5 8.95671 13.6903C9.56928 13.944 10.056 14.4307 10.3097 15.0433C10.5 15.5027 10.5 16.0851 10.5 17.25C10.5 18.4149 10.5 18.9973 10.3097 19.4567C10.056 20.0693 9.56928 20.556 8.95671 20.8097C8.49728 21 7.91485 21 6.75 21C5.58515 21 5.00272 21 4.54329 20.8097C3.93072 20.556 3.44404 20.0693 3.1903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 17.5C3 16.5694 3 16.104 3.12236 15.7275C3.36965 14.9664 3.96636 14.3697 4.72746 14.1224C5.10404 14 5.56936 14 6.5 14C7.43064 14 7.89596 14 8.27254 14.1224C9.03364 14.3697 9.63035 14.9664 9.87764 15.7275C10 16.104 10 16.5694 10 17.5C10 18.4306 10 18.896 9.87764 19.2725C9.63035 20.0336 9.03364 20.6303 8.27254 20.8776C7.89596 21 7.43064 21 6.5 21C5.56936 21 5.10404 21 4.72746 20.8776C3.96636 20.6303 3.36965 20.0336 3.12236 19.2725C3 18.896 3 18.4306 3 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72925,11 +73283,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M3.1903 8.95671C3 8.49728 3 7.91485 3 6.75C3 5.58515 3 5.00272 3.1903 4.54329C3.44404 3.93072 3.93072 3.44404 4.54329 3.1903C5.00272 3 5.58515 3 6.75 3C7.91485 3 8.49728 3 8.95671 3.1903C9.56928 3.44404 10.056 3.93072 10.3097 4.54329C10.5 5.00272 10.5 5.58515 10.5 6.75C10.5 7.91485 10.5 8.49728 10.3097 8.95671C10.056 9.56928 9.56928 10.056 8.95671 10.3097C8.49728 10.5 7.91485 10.5 6.75 10.5C5.58515 10.5 5.00272 10.5 4.54329 10.3097C3.93072 10.056 3.44404 9.56928 3.1903 8.95671Z',
-        'stroke': 'currentColor',
+            'M14 17.5C14 16.5694 14 16.104 14.1224 15.7275C14.3697 14.9664 14.9664 14.3697 15.7275 14.1224C16.104 14 16.5694 14 17.5 14C18.4306 14 18.896 14 19.2725 14.1224C20.0336 14.3697 20.6303 14.9664 20.8776 15.7275C21 16.104 21 16.5694 21 17.5C21 18.4306 21 18.896 20.8776 19.2725C20.6303 20.0336 20.0336 20.6303 19.2725 20.8776C18.896 21 18.4306 21 17.5 21C16.5694 21 16.104 21 15.7275 20.8776C14.9664 20.6303 14.3697 20.0336 14.1224 19.2725C14 18.896 14 18.4306 14 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72941,10 +73298,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.5 8.75V6.75C10.5 5.10626 10.5 4.28439 10.046 3.73121C9.96291 3.62995 9.87005 3.53709 9.76879 3.45398C9.21561 3 8.39374 3 6.75 3C5.10626 3 4.28439 3 3.73121 3.45398C3.62995 3.53709 3.53709 3.62995 3.45398 3.73121C3 4.28439 3 5.10626 3 6.75V8.75C3 10.3937 3 11.2156 3.45398 11.7688C3.53709 11.8701 3.62995 11.9629 3.73121 12.046C4.28439 12.5 5.10626 12.5 6.75 12.5C8.39374 12.5 9.21561 12.5 9.76879 12.046C9.87005 11.9629 9.96291 11.8701 10.046 11.7688C10.5 11.2156 10.5 10.3937 10.5 8.75Z',
-        'stroke': 'currentColor',
+            'M18.5 8H16.5C16.0353 8 15.803 8 15.6098 7.96157C14.8164 7.80376 14.1962 7.18356 14.0384 6.39018C14 6.19698 14 5.96466 14 5.5C14 5.03534 14 4.80302 14.0384 4.60982C14.1962 3.81644 14.8164 3.19624 15.6098 3.03843C15.803 3 16.0353 3 16.5 3H18.5C18.9647 3 19.197 3 19.3902 3.03843C20.1836 3.19624 20.8038 3.81644 20.9616 4.60982C21 4.80302 21 5.03534 21 5.5C21 5.96466 21 6.19698 20.9616 6.39018C20.8038 7.18356 20.1836 7.80376 19.3902 7.96157C19.197 8 18.9647 8 18.5 8Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72952,10 +73309,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M7.75 15.5H5.75C5.05222 15.5 4.70333 15.5 4.41943 15.5861C3.78023 15.78 3.28002 16.2802 3.08612 16.9194C3 17.2033 3 17.5522 3 18.25C3 18.9478 3 19.2967 3.08612 19.5806C3.28002 20.2198 3.78023 20.72 4.41943 20.9139C4.70333 21 5.05222 21 5.75 21H7.75C8.44778 21 8.79667 21 9.08057 20.9139C9.71977 20.72 10.22 20.2198 10.4139 19.5806C10.5 19.2967 10.5 18.9478 10.5 18.25C10.5 17.5522 10.5 17.2033 10.4139 16.9194C10.22 16.2802 9.71977 15.78 9.08057 15.5861C8.79667 15.5 8.44778 15.5 7.75 15.5Z',
-        'stroke': 'currentColor',
+            'M7.5 21H5.5C5.03534 21 4.80302 21 4.60982 20.9616C3.81644 20.8038 3.19624 20.1836 3.03843 19.3902C3 19.197 3 18.9647 3 18.5C3 18.0353 3 17.803 3.03843 17.6098C3.19624 16.8164 3.81644 16.1962 4.60982 16.0384C4.80302 16 5.03534 16 5.5 16H7.5C7.96466 16 8.19698 16 8.39018 16.0384C9.18356 16.1962 9.80376 16.8164 9.96157 17.6098C10 17.803 10 18.0353 10 18.5C10 18.9647 10 19.197 9.96157 19.3902C9.80376 20.1836 9.18356 20.8038 8.39018 20.9616C8.19698 21 7.96466 21 7.5 21Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72963,10 +73320,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M21 17.25V15.25C21 13.6063 21 12.7844 20.546 12.2312C20.4629 12.1299 20.3701 12.0371 20.2688 11.954C19.7156 11.5 18.8937 11.5 17.25 11.5C15.6063 11.5 14.7844 11.5 14.2312 11.954C14.1299 12.0371 14.0371 12.1299 13.954 12.2312C13.5 12.7844 13.5 13.6063 13.5 15.25V17.25C13.5 18.8937 13.5 19.7156 13.954 20.2688C14.0371 20.3701 14.1299 20.4629 14.2312 20.546C14.7844 21 15.6063 21 17.25 21C18.8937 21 19.7156 21 20.2688 20.546C20.3701 20.4629 20.4629 20.3701 20.546 20.2688C21 19.7156 21 18.8937 21 17.25Z',
-        'stroke': 'currentColor',
+            'M21 15.5V17.5C21 18.9045 21 19.6067 20.6629 20.1111C20.517 20.3295 20.3295 20.517 20.1111 20.6629C19.6067 21 18.9045 21 17.5 21C16.0955 21 15.3933 21 14.8889 20.6629C14.6705 20.517 14.483 20.3295 14.3371 20.1111C14 19.6067 14 18.9045 14 17.5V15.5C14 14.0955 14 13.3933 14.3371 12.8889C14.483 12.6705 14.6705 12.483 14.8889 12.3371C15.3933 12 16.0955 12 17.5 12C18.9045 12 19.6067 12 20.1111 12.3371C20.3295 12.483 20.517 12.6705 20.6629 12.8889C21 13.3933 21 14.0955 21 15.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -72974,10 +73331,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M18.25 3H16.25C15.5522 3 15.2033 3 14.9194 3.08612C14.2802 3.28002 13.78 3.78023 13.5861 4.41943C13.5 4.70333 13.5 5.05222 13.5 5.75C13.5 6.44778 13.5 6.79667 13.5861 7.08057C13.78 7.71977 14.2802 8.21998 14.9194 8.41388C15.2033 8.5 15.5522 8.5 16.25 8.5H18.25C18.9478 8.5 19.2967 8.5 19.5806 8.41388C20.2198 8.21998 20.72 7.71977 20.9139 7.08057C21 6.79667 21 6.44778 21 5.75C21 5.05222 21 4.70333 20.9139 4.41943C20.72 3.78023 20.2198 3.28002 19.5806 3.08612C19.2967 3 18.9478 3 18.25 3Z',
-        'stroke': 'currentColor',
+            'M10 6.5V8.5C10 9.90446 10 10.6067 9.66294 11.1111C9.51702 11.3295 9.32952 11.517 9.11114 11.6629C8.60669 12 7.90446 12 6.5 12C5.09554 12 4.39331 12 3.88886 11.6629C3.67048 11.517 3.48298 11.3295 3.33706 11.1111C3 10.6067 3 9.90446 3 8.5V6.5C3 5.09554 3 4.39331 3.33706 3.88886C3.48298 3.67048 3.67048 3.48298 3.88886 3.33706C4.39331 3 5.09554 3 6.5 3C7.90446 3 8.60669 3 9.11114 3.33706C9.32952 3.48298 9.51702 3.67048 9.66294 3.88886C10 4.39331 10 5.09554 10 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -72989,10 +73346,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M9.75 3H5.75C5.05222 3 4.70333 3 4.41943 3.08612C3.78023 3.28002 3.28002 3.78023 3.08612 4.41943C3 4.70333 3 5.05222 3 5.75C3 6.44778 3 6.79667 3.08612 7.08057C3.28002 7.71977 3.78023 8.21998 4.41943 8.41388C4.70333 8.5 5.05222 8.5 5.75 8.5H9.75C10.4478 8.5 10.7967 8.5 11.0806 8.41388C11.7198 8.21998 12.22 7.71977 12.4139 7.08057C12.5 6.79667 12.5 6.44778 12.5 5.75C12.5 5.05222 12.5 4.70333 12.4139 4.41943C12.22 3.78023 11.7198 3.28002 11.0806 3.08612C10.7967 3 10.4478 3 9.75 3Z',
-        'stroke': 'currentColor',
+            'M12 16V17C12 18.8856 12 19.8284 11.4142 20.4142C10.8284 21 9.88562 21 8 21H7C5.11438 21 4.17157 21 3.58579 20.4142C3 19.8284 3 18.8856 3 17V16C3 14.1144 3 13.1716 3.58579 12.5858C4.17157 12 5.11438 12 7 12H8C9.88562 12 10.8284 12 11.4142 12.5858C12 13.1716 12 14.1144 12 16Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73000,10 +73357,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21 9.75V5.75C21 5.05222 21 4.70333 20.9139 4.41943C20.72 3.78023 20.2198 3.28002 19.5806 3.08612C19.2967 3 18.9478 3 18.25 3C17.5522 3 17.2033 3 16.9194 3.08612C16.2802 3.28002 15.78 3.78023 15.5861 4.41943C15.5 4.70333 15.5 5.05222 15.5 5.75V9.75C15.5 10.4478 15.5 10.7967 15.5861 11.0806C15.78 11.7198 16.2802 12.22 16.9194 12.4139C17.2033 12.5 17.5522 12.5 18.25 12.5C18.9478 12.5 19.2967 12.5 19.5806 12.4139C20.2198 12.22 20.72 11.7198 20.9139 11.0806C21 10.7967 21 10.4478 21 9.75Z',
-        'stroke': 'currentColor',
+            'M9.5 8H5.5C5.03534 8 4.80302 8 4.60982 7.96157C3.81644 7.80376 3.19624 7.18356 3.03843 6.39018C3 6.19698 3 5.96466 3 5.5C3 5.03534 3 4.80302 3.03843 4.60982C3.19624 3.81644 3.81644 3.19624 4.60982 3.03843C4.80302 3 5.03534 3 5.5 3H9.5C9.96465 3 10.197 3 10.3902 3.03843C11.1836 3.19624 11.8038 3.81644 11.9616 4.60982C12 4.80302 12 5.03534 12 5.5C12 5.96466 12 6.19698 11.9616 6.39018C11.8038 7.18356 11.1836 7.80376 10.3902 7.96157C10.197 8 9.96465 8 9.5 8Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73011,10 +73368,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M16.9194 20.9139C17.2033 21 17.5522 21 18.25 21C18.9478 21 19.2967 21 19.5806 20.9139C20.2198 20.72 20.72 20.2198 20.9139 19.5806C21 19.2967 21 18.9478 21 18.25C21 17.5522 21 17.2033 20.9139 16.9194C20.72 16.2802 20.2198 15.78 19.5806 15.5861C19.2967 15.5 18.9478 15.5 18.25 15.5C17.5522 15.5 17.2033 15.5 16.9194 15.5861C16.2802 15.78 15.78 16.2802 15.5861 16.9194C15.5 17.2033 15.5 17.5522 15.5 18.25C15.5 18.9478 15.5 19.2967 15.5861 19.5806C15.78 20.2198 16.2802 20.72 16.9194 20.9139Z',
-        'stroke': 'currentColor',
+            'M21 5.5V9.5C21 9.96466 21 10.197 20.9616 10.3902C20.8038 11.1836 20.1836 11.8038 19.3902 11.9616C19.197 12 18.9647 12 18.5 12C18.0353 12 17.803 12 17.6098 11.9616C16.8164 11.8038 16.1962 11.1836 16.0384 10.3902C16 10.197 16 9.96466 16 9.5V5.5C16 5.03534 16 4.80302 16.0384 4.60982C16.1962 3.81644 16.8164 3.19624 17.6098 3.03843C17.803 3 18.0353 3 18.5 3C18.9647 3 19.197 3 19.3902 3.03843C20.1836 3.19624 20.8038 3.81644 20.9616 4.60982C21 4.80302 21 5.03534 21 5.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73022,10 +73379,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M8.5 11.5H7C5.11438 11.5 4.17157 11.5 3.58579 12.0858C3 12.6716 3 13.6144 3 15.5V17C3 18.8856 3 19.8284 3.58579 20.4142C4.17157 21 5.11438 21 7 21H8.5C10.3856 21 11.3284 21 11.9142 20.4142C12.5 19.8284 12.5 18.8856 12.5 17V15.5C12.5 13.6144 12.5 12.6716 11.9142 12.0858C11.3284 11.5 10.3856 11.5 8.5 11.5Z',
-        'stroke': 'currentColor',
+            'M16 18.5C16 18.0353 16 17.803 16.0384 17.6098C16.1962 16.8164 16.8164 16.1962 17.6098 16.0384C17.803 16 18.0353 16 18.5 16C18.9647 16 19.197 16 19.3902 16.0384C20.1836 16.1962 20.8038 16.8164 20.9616 17.6098C21 17.803 21 18.0353 21 18.5C21 18.9647 21 19.197 20.9616 19.3902C20.8038 20.1836 20.1836 20.8038 19.3902 20.9616C19.197 21 18.9647 21 18.5 21C18.0353 21 17.803 21 17.6098 20.9616C16.8164 20.8038 16.1962 20.1836 16.0384 19.3902C16 19.197 16 18.9647 16 18.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -73036,11 +73393,12 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd': 'M17.25 3V10.5M21 6.75L13.5 6.75',
-        'stroke': 'currentColor',
+        'd':
+            'M3 6.5C3 5.56936 3 5.10404 3.12236 4.72746C3.36965 3.96636 3.96636 3.36965 4.72746 3.12236C5.10404 3 5.56936 3 6.5 3C7.43064 3 7.89596 3 8.27254 3.12236C9.03364 3.36965 9.63035 3.96636 9.87764 4.72746C10 5.10404 10 5.56936 10 6.5C10 7.43064 10 7.89596 9.87764 8.27254C9.63035 9.03364 9.03364 9.63035 8.27254 9.87764C7.89596 10 7.43064 10 6.5 10C5.56936 10 5.10404 10 4.72746 9.87764C3.96636 9.63035 3.36965 9.03364 3.12236 8.27254C3 7.89596 3 7.43064 3 6.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73048,11 +73406,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6903 19.4567C13.5 18.9973 13.5 18.4149 13.5 17.25C13.5 16.0851 13.5 15.5027 13.6903 15.0433C13.944 14.4307 14.4307 13.944 15.0433 13.6903C15.5027 13.5 16.0851 13.5 17.25 13.5C18.4149 13.5 18.9973 13.5 19.4567 13.6903C20.0693 13.944 20.556 14.4307 20.8097 15.0433C21 15.5027 21 16.0851 21 17.25C21 18.4149 21 18.9973 20.8097 19.4567C20.556 20.0693 20.0693 20.556 19.4567 20.8097C18.9973 21 18.4149 21 17.25 21C16.0851 21 15.5027 21 15.0433 20.8097C14.4307 20.556 13.944 20.0693 13.6903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 17.5C3 16.5694 3 16.104 3.12236 15.7275C3.36965 14.9664 3.96636 14.3697 4.72746 14.1224C5.10404 14 5.56936 14 6.5 14C7.43064 14 7.89596 14 8.27254 14.1224C9.03364 14.3697 9.63035 14.9664 9.87764 15.7275C10 16.104 10 16.5694 10 17.5C10 18.4306 10 18.896 9.87764 19.2725C9.63035 20.0336 9.03364 20.6303 8.27254 20.8776C7.89596 21 7.43064 21 6.5 21C5.56936 21 5.10404 21 4.72746 20.8776C3.96636 20.6303 3.36965 20.0336 3.12236 19.2725C3 18.896 3 18.4306 3 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73060,23 +73418,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.1903 19.4567C3 18.9973 3 18.4149 3 17.25C3 16.0851 3 15.5027 3.1903 15.0433C3.44404 14.4307 3.93072 13.944 4.54329 13.6903C5.00272 13.5 5.58515 13.5 6.75 13.5C7.91485 13.5 8.49728 13.5 8.95671 13.6903C9.56928 13.944 10.056 14.4307 10.3097 15.0433C10.5 15.5027 10.5 16.0851 10.5 17.25C10.5 18.4149 10.5 18.9973 10.3097 19.4567C10.056 20.0693 9.56928 20.556 8.95671 20.8097C8.49728 21 7.91485 21 6.75 21C5.58515 21 5.00272 21 4.54329 20.8097C3.93072 20.556 3.44404 20.0693 3.1903 19.4567Z',
-        'stroke': 'currentColor',
+            'M14 17.5C14 16.5694 14 16.104 14.1224 15.7275C14.3697 14.9664 14.9664 14.3697 15.7275 14.1224C16.104 14 16.5694 14 17.5 14C18.4306 14 18.896 14 19.2725 14.1224C20.0336 14.3697 20.6303 14.9664 20.8776 15.7275C21 16.104 21 16.5694 21 17.5C21 18.4306 21 18.896 20.8776 19.2725C20.6303 20.0336 20.0336 20.6303 19.2725 20.8776C18.896 21 18.4306 21 17.5 21C16.5694 21 16.104 21 15.7275 20.8776C14.9664 20.6303 14.3697 20.0336 14.1224 19.2725C14 18.896 14 18.4306 14 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd':
-            'M3.1903 8.95671C3 8.49728 3 7.91485 3 6.75C3 5.58515 3 5.00272 3.1903 4.54329C3.44404 3.93072 3.93072 3.44404 4.54329 3.1903C5.00272 3 5.58515 3 6.75 3C7.91485 3 8.49728 3 8.95671 3.1903C9.56928 3.44404 10.056 3.93072 10.3097 4.54329C10.5 5.00272 10.5 5.58515 10.5 6.75C10.5 7.91485 10.5 8.49728 10.3097 8.95671C10.056 9.56928 9.56928 10.056 8.95671 10.3097C8.49728 10.5 7.91485 10.5 6.75 10.5C5.58515 10.5 5.00272 10.5 4.54329 10.3097C3.93072 10.056 3.44404 9.56928 3.1903 8.95671Z',
-        'stroke': 'currentColor',
+        'd': 'M17.5 3V10M21 6.5H14',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -73088,10 +73445,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M20.6887 3.93395L20.0661 3.31132C19.651 2.89623 18.978 2.89623 18.5629 3.31131L15.2141 6.66008C14.769 7.10522 14.4656 7.67217 14.3421 8.28947L14 10L15.7105 9.65789C16.3278 9.53443 16.8948 9.23101 17.3399 8.78587L20.6887 5.43711C21.1038 5.02202 21.1038 4.34903 20.6887 3.93395Z',
-        'stroke': 'currentColor',
+            'M3 6.5C3 5.56936 3 5.10404 3.12236 4.72746C3.36965 3.96636 3.96636 3.36965 4.72746 3.12236C5.10404 3 5.56936 3 6.5 3C7.43064 3 7.89596 3 8.27254 3.12236C9.03364 3.36965 9.63035 3.96636 9.87764 4.72746C10 5.10404 10 5.56936 10 6.5C10 7.43064 10 7.89596 9.87764 8.27254C9.63035 9.03364 9.03364 9.63035 8.27254 9.87764C7.89596 10 7.43064 10 6.5 10C5.56936 10 5.10404 10 4.72746 9.87764C3.96636 9.63035 3.36965 9.03364 3.12236 8.27254C3 7.89596 3 7.43064 3 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73099,11 +73456,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6903 19.4567C13.5 18.9973 13.5 18.4149 13.5 17.25C13.5 16.0851 13.5 15.5027 13.6903 15.0433C13.944 14.4307 14.4307 13.944 15.0433 13.6903C15.5027 13.5 16.0851 13.5 17.25 13.5C18.4149 13.5 18.9973 13.5 19.4567 13.6903C20.0693 13.944 20.556 14.4307 20.8097 15.0433C21 15.5027 21 16.0851 21 17.25C21 18.4149 21 18.9973 20.8097 19.4567C20.556 20.0693 20.0693 20.556 19.4567 20.8097C18.9973 21 18.4149 21 17.25 21C16.0851 21 15.5027 21 15.0433 20.8097C14.4307 20.556 13.944 20.0693 13.6903 19.4567Z',
-        'stroke': 'currentColor',
+            'M14 10V8.53737C14 8.07324 14.1844 7.62813 14.5126 7.29994L18.3595 3.45305C18.6495 3.16297 19.043 3 19.4532 3C20.3075 3 21 3.69252 21 4.5468C21 4.95703 20.837 5.35047 20.547 5.64055L16.7001 9.48744C16.3719 9.81562 15.9268 10 15.4626 10H14Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73111,11 +73468,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.1903 19.4567C3 18.9973 3 18.4149 3 17.25C3 16.0851 3 15.5027 3.1903 15.0433C3.44404 14.4307 3.93072 13.944 4.54329 13.6903C5.00272 13.5 5.58515 13.5 6.75 13.5C7.91485 13.5 8.49728 13.5 8.95671 13.6903C9.56928 13.944 10.056 14.4307 10.3097 15.0433C10.5 15.5027 10.5 16.0851 10.5 17.25C10.5 18.4149 10.5 18.9973 10.3097 19.4567C10.056 20.0693 9.56928 20.556 8.95671 20.8097C8.49728 21 7.91485 21 6.75 21C5.58515 21 5.00272 21 4.54329 20.8097C3.93072 20.556 3.44404 20.0693 3.1903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 17.5C3 16.5694 3 16.104 3.12236 15.7275C3.36965 14.9664 3.96636 14.3697 4.72746 14.1224C5.10404 14 5.56936 14 6.5 14C7.43064 14 7.89596 14 8.27254 14.1224C9.03364 14.3697 9.63035 14.9664 9.87764 15.7275C10 16.104 10 16.5694 10 17.5C10 18.4306 10 18.896 9.87764 19.2725C9.63035 20.0336 9.03364 20.6303 8.27254 20.8776C7.89596 21 7.43064 21 6.5 21C5.56936 21 5.10404 21 4.72746 20.8776C3.96636 20.6303 3.36965 20.0336 3.12236 19.2725C3 18.896 3 18.4306 3 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73123,11 +73479,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M3.1903 8.95671C3 8.49728 3 7.91485 3 6.75C3 5.58515 3 5.00272 3.1903 4.54329C3.44404 3.93072 3.93072 3.44404 4.54329 3.1903C5.00272 3 5.58515 3 6.75 3C7.91485 3 8.49728 3 8.95671 3.1903C9.56928 3.44404 10.056 3.93072 10.3097 4.54329C10.5 5.00272 10.5 5.58515 10.5 6.75C10.5 7.91485 10.5 8.49728 10.3097 8.95671C10.056 9.56928 9.56928 10.056 8.95671 10.3097C8.49728 10.5 7.91485 10.5 6.75 10.5C5.58515 10.5 5.00272 10.5 4.54329 10.3097C3.93072 10.056 3.44404 9.56928 3.1903 8.95671Z',
-        'stroke': 'currentColor',
+            'M14 17.5C14 16.5694 14 16.104 14.1224 15.7275C14.3697 14.9664 14.9664 14.3697 15.7275 14.1224C16.104 14 16.5694 14 17.5 14C18.4306 14 18.896 14 19.2725 14.1224C20.0336 14.3697 20.6303 14.9664 20.8776 15.7275C21 16.104 21 16.5694 21 17.5C21 18.4306 21 18.896 20.8776 19.2725C20.6303 20.0336 20.0336 20.6303 19.2725 20.8776C18.896 21 18.4306 21 17.5 21C16.5694 21 16.104 21 15.7275 20.8776C14.9664 20.6303 14.3697 20.0336 14.1224 19.2725C14 18.896 14 18.4306 14 17.5Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'square',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -73138,11 +73493,12 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd': 'M21 6.75L13.5 6.75',
-        'stroke': 'currentColor',
+        'd':
+            'M3 6.5C3 5.56936 3 5.10404 3.12236 4.72746C3.36965 3.96636 3.96636 3.36965 4.72746 3.12236C5.10404 3 5.56936 3 6.5 3C7.43064 3 7.89596 3 8.27254 3.12236C9.03364 3.36965 9.63035 3.96636 9.87764 4.72746C10 5.10404 10 5.56936 10 6.5C10 7.43064 10 7.89596 9.87764 8.27254C9.63035 9.03364 9.03364 9.63035 8.27254 9.87764C7.89596 10 7.43064 10 6.5 10C5.56936 10 5.10404 10 4.72746 9.87764C3.96636 9.63035 3.36965 9.03364 3.12236 8.27254C3 7.89596 3 7.43064 3 6.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73150,11 +73506,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6903 19.4567C13.5 18.9973 13.5 18.4149 13.5 17.25C13.5 16.0851 13.5 15.5027 13.6903 15.0433C13.944 14.4307 14.4307 13.944 15.0433 13.6903C15.5027 13.5 16.0851 13.5 17.25 13.5C18.4149 13.5 18.9973 13.5 19.4567 13.6903C20.0693 13.944 20.556 14.4307 20.8097 15.0433C21 15.5027 21 16.0851 21 17.25C21 18.4149 21 18.9973 20.8097 19.4567C20.556 20.0693 20.0693 20.556 19.4567 20.8097C18.9973 21 18.4149 21 17.25 21C16.0851 21 15.5027 21 15.0433 20.8097C14.4307 20.556 13.944 20.0693 13.6903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 17.5C3 16.5694 3 16.104 3.12236 15.7275C3.36965 14.9664 3.96636 14.3697 4.72746 14.1224C5.10404 14 5.56936 14 6.5 14C7.43064 14 7.89596 14 8.27254 14.1224C9.03364 14.3697 9.63035 14.9664 9.87764 15.7275C10 16.104 10 16.5694 10 17.5C10 18.4306 10 18.896 9.87764 19.2725C9.63035 20.0336 9.03364 20.6303 8.27254 20.8776C7.89596 21 7.43064 21 6.5 21C5.56936 21 5.10404 21 4.72746 20.8776C3.96636 20.6303 3.36965 20.0336 3.12236 19.2725C3 18.896 3 18.4306 3 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73162,23 +73518,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.1903 19.4567C3 18.9973 3 18.4149 3 17.25C3 16.0851 3 15.5027 3.1903 15.0433C3.44404 14.4307 3.93072 13.944 4.54329 13.6903C5.00272 13.5 5.58515 13.5 6.75 13.5C7.91485 13.5 8.49728 13.5 8.95671 13.6903C9.56928 13.944 10.056 14.4307 10.3097 15.0433C10.5 15.5027 10.5 16.0851 10.5 17.25C10.5 18.4149 10.5 18.9973 10.3097 19.4567C10.056 20.0693 9.56928 20.556 8.95671 20.8097C8.49728 21 7.91485 21 6.75 21C5.58515 21 5.00272 21 4.54329 20.8097C3.93072 20.556 3.44404 20.0693 3.1903 19.4567Z',
-        'stroke': 'currentColor',
+            'M14 17.5C14 16.5694 14 16.104 14.1224 15.7275C14.3697 14.9664 14.9664 14.3697 15.7275 14.1224C16.104 14 16.5694 14 17.5 14C18.4306 14 18.896 14 19.2725 14.1224C20.0336 14.3697 20.6303 14.9664 20.8776 15.7275C21 16.104 21 16.5694 21 17.5C21 18.4306 21 18.896 20.8776 19.2725C20.6303 20.0336 20.0336 20.6303 19.2725 20.8776C18.896 21 18.4306 21 17.5 21C16.5694 21 16.104 21 15.7275 20.8776C14.9664 20.6303 14.3697 20.0336 14.1224 19.2725C14 18.896 14 18.4306 14 17.5Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '3',
-        'd':
-            'M3.1903 8.95671C3 8.49728 3 7.91485 3 6.75C3 5.58515 3 5.00272 3.1903 4.54329C3.44404 3.93072 3.93072 3.44404 4.54329 3.1903C5.00272 3 5.58515 3 6.75 3C7.91485 3 8.49728 3 8.95671 3.1903C9.56928 3.44404 10.056 3.93072 10.3097 4.54329C10.5 5.00272 10.5 5.58515 10.5 6.75C10.5 7.91485 10.5 8.49728 10.3097 8.95671C10.056 9.56928 9.56928 10.056 8.95671 10.3097C8.49728 10.5 7.91485 10.5 6.75 10.5C5.58515 10.5 5.00272 10.5 4.54329 10.3097C3.93072 10.056 3.44404 9.56928 3.1903 8.95671Z',
-        'stroke': 'currentColor',
+        'd': 'M21 6.5H14',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -73190,11 +73545,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M17.25 3V4.33957M17.25 4.33957C17.9156 4.33957 18.5182 4.60934 18.9545 5.04551M17.25 4.33957C16.5844 4.33957 15.9818 4.60934 15.5455 5.04551M17.25 9.161V10.5M17.25 9.161C17.9158 9.161 18.5185 8.89111 18.9548 8.45477M17.25 9.161C16.5842 9.161 15.9815 8.89111 15.5452 8.45477M21 6.75L19.6607 6.75028M19.6607 6.75028C19.6607 7.41591 19.3909 8.01853 18.9548 8.45477M19.6607 6.75028C19.6607 6.08451 19.3908 5.48177 18.9545 5.04551M14.8393 6.75028L13.5 6.75M14.8393 6.75028C14.8393 6.08451 15.1092 5.48177 15.5455 5.04551M14.8393 6.75028C14.8393 7.41591 15.1091 8.01853 15.5452 8.45477M19.9017 4.09835L18.9545 5.04551M14.5984 9.40165L15.5452 8.45477M19.9017 9.40165L18.9548 8.45477M14.5984 4.09835L15.5455 5.04551',
-        'stroke': 'currentColor',
+            'M3 6.75C3 5.81936 3 5.35404 3.12236 4.97746C3.36965 4.21636 3.96636 3.61965 4.72746 3.37236C5.10404 3.25 5.56936 3.25 6.5 3.25C7.43064 3.25 7.89596 3.25 8.27254 3.37236C9.03364 3.61965 9.63035 4.21636 9.87764 4.97746C10 5.35404 10 5.81936 10 6.75C10 7.68064 10 8.14596 9.87764 8.52254C9.63035 9.28364 9.03364 9.88035 8.27254 10.1276C7.89596 10.25 7.43064 10.25 6.5 10.25C5.56936 10.25 5.10404 10.25 4.72746 10.1276C3.96636 9.88035 3.36965 9.28364 3.12236 8.52254C3 8.14596 3 7.68064 3 6.75Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73202,11 +73556,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6903 19.4567C13.5 18.9973 13.5 18.4149 13.5 17.25C13.5 16.0851 13.5 15.5027 13.6903 15.0433C13.944 14.4307 14.4307 13.944 15.0433 13.6903C15.5027 13.5 16.0851 13.5 17.25 13.5C18.4149 13.5 18.9973 13.5 19.4567 13.6903C20.0693 13.944 20.556 14.4307 20.8097 15.0433C21 15.5027 21 16.0851 21 17.25C21 18.4149 21 18.9973 20.8097 19.4567C20.556 20.0693 20.0693 20.556 19.4567 20.8097C18.9973 21 18.4149 21 17.25 21C16.0851 21 15.5027 21 15.0433 20.8097C14.4307 20.556 13.944 20.0693 13.6903 19.4567Z',
-        'stroke': 'currentColor',
+            'M3 17.75C3 16.8194 3 16.354 3.12236 15.9775C3.36965 15.2164 3.96636 14.6197 4.72746 14.3724C5.10404 14.25 5.56936 14.25 6.5 14.25C7.43064 14.25 7.89596 14.25 8.27254 14.3724C9.03364 14.6197 9.63035 15.2164 9.87764 15.9775C10 16.354 10 16.8194 10 17.75C10 18.6806 10 19.146 9.87764 19.5225C9.63035 20.2836 9.03364 20.8803 8.27254 21.1276C7.89596 21.25 7.43064 21.25 6.5 21.25C5.56936 21.25 5.10404 21.25 4.72746 21.1276C3.96636 20.8803 3.36965 20.2836 3.12236 19.5225C3 19.146 3 18.6806 3 17.75Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73214,11 +73567,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M3.1903 19.4567C3 18.9973 3 18.4149 3 17.25C3 16.0851 3 15.5027 3.1903 15.0433C3.44404 14.4307 3.93072 13.944 4.54329 13.6903C5.00272 13.5 5.58515 13.5 6.75 13.5C7.91485 13.5 8.49728 13.5 8.95671 13.6903C9.56928 13.944 10.056 14.4307 10.3097 15.0433C10.5 15.5027 10.5 16.0851 10.5 17.25C10.5 18.4149 10.5 18.9973 10.3097 19.4567C10.056 20.0693 9.56928 20.556 8.95671 20.8097C8.49728 21 7.91485 21 6.75 21C5.58515 21 5.00272 21 4.54329 20.8097C3.93072 20.556 3.44404 20.0693 3.1903 19.4567Z',
-        'stroke': 'currentColor',
+            'M14 17.75C14 16.8194 14 16.354 14.1224 15.9775C14.3697 15.2164 14.9664 14.6197 15.7275 14.3724C16.104 14.25 16.5694 14.25 17.5 14.25C18.4306 14.25 18.896 14.25 19.2725 14.3724C20.0336 14.6197 20.6303 15.2164 20.8776 15.9775C21 16.354 21 16.8194 21 17.75C21 18.6806 21 19.146 20.8776 19.5225C20.6303 20.2836 20.0336 20.8803 19.2725 21.1276C18.896 21.25 18.4306 21.25 17.5 21.25C16.5694 21.25 16.104 21.25 15.7275 21.1276C14.9664 20.8803 14.3697 20.2836 14.1224 19.5225C14 19.146 14 18.6806 14 17.75Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -73226,11 +73578,23 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M3.1903 8.95671C3 8.49728 3 7.91485 3 6.75C3 5.58515 3 5.00272 3.1903 4.54329C3.44404 3.93072 3.93072 3.44404 4.54329 3.1903C5.00272 3 5.58515 3 6.75 3C7.91485 3 8.49728 3 8.95671 3.1903C9.56928 3.44404 10.056 3.93072 10.3097 4.54329C10.5 5.00272 10.5 5.58515 10.5 6.75C10.5 7.91485 10.5 8.49728 10.3097 8.95671C10.056 9.56928 9.56928 10.056 8.95671 10.3097C8.49728 10.5 7.91485 10.5 6.75 10.5C5.58515 10.5 5.00272 10.5 4.54329 10.3097C3.93072 10.056 3.44404 9.56928 3.1903 8.95671Z',
-        'stroke': 'currentColor',
+            'M19.9609 6.75C19.9609 8.13071 18.8416 9.25 17.4609 9.25C16.0802 9.25 14.9609 8.13071 14.9609 6.75C14.9609 5.36929 16.0802 4.25 17.4609 4.25C18.8416 4.25 19.9609 5.36929 19.9609 6.75Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M17.461 4.25V2.75M17.461 10.75V9.25M19.6292 5.49567L20.9282 4.74567M14 8.74567L15.299 7.99567M19.6344 7.99609L20.9334 8.74609M14.0052 4.74609L15.3042 5.49609',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -74674,11 +75038,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12 10.5V6.5C12 4.84315 10.6569 3.5 9 3.5C7.34315 3.5 6 4.84315 6 6.5V10.5C6 12.1569 7.34315 13.5 9 13.5C10.6569 13.5 12 12.1569 12 10.5Z',
-        'stroke': 'currentColor',
+            'M11 6.50195V10.502C11 12.1588 9.65685 13.502 8 13.502C6.34315 13.502 5 12.1588 5 10.502V6.50195C5 4.8451 6.34315 3.50195 8 3.50195C9.65685 3.50195 11 4.8451 11 6.50195Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -74686,11 +75050,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M3.25 13.125V13.25M3.5 13.25C3.5 13.3881 3.38807 13.5 3.25 13.5C3.11193 13.5 3 13.3881 3 13.25C3 13.1119 3.11193 13 3.25 13C3.38807 13 3.5 13.1119 3.5 13.25Z',
-        'stroke': 'currentColor',
+            'M2.25 13.127V13.252M2.5 13.252C2.5 13.39 2.38807 13.502 2.25 13.502C2.11193 13.502 2 13.39 2 13.252C2 13.1139 2.11193 13.002 2.25 13.002C2.38807 13.002 2.5 13.1139 2.5 13.252Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -74698,11 +75062,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M21 10.5V6.5C21 4.84315 19.6569 3.5 18 3.5C16.3431 3.5 15 4.84315 15 6.5V10.5C15 12.1569 16.3431 13.5 18 13.5C19.6569 13.5 21 12.1569 21 10.5Z',
-        'stroke': 'currentColor',
+            'M20 6.50195V10.502C20 12.1588 18.6569 13.502 17 13.502C15.3431 13.502 14 12.1588 14 10.502V6.50195C14 4.8451 15.3431 3.50195 17 3.50195C18.6569 3.50195 20 4.8451 20 6.50195Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -74710,11 +75074,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M20.0901 19H19.0751M19.0751 19H14M19.0751 19V18.2748C19.0751 17.8049 19.0751 17.57 19.2317 17.5115C19.3884 17.4531 19.5727 17.6192 19.9414 17.9514L20.7462 18.6766C20.9154 18.8291 21 18.9053 21 19C21 19.0947 20.9154 19.1709 20.7462 19.3234L19.9414 20.0486C19.5727 20.3808 19.3884 20.5469 19.2317 20.4885C19.0751 20.43 19.0751 20.1951 19.0751 19.7252V19Z',
-        'stroke': 'currentColor',
+            'M19.0901 19.002H18.0751M18.0751 19.002H13M18.0751 19.002V18.2768C18.0751 17.8069 18.0751 17.572 18.2317 17.5135C18.3884 17.455 18.5727 17.6212 18.9414 17.9534L19.7462 18.6786C19.9154 18.831 20 18.9072 20 19.002C20 19.0967 19.9154 19.1729 19.7462 19.3253L18.9414 20.0505C18.5727 20.3827 18.3884 20.5489 18.2317 20.4904C18.0751 20.4319 18.0751 20.197 18.0751 19.7271V19.002Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -83654,7 +84018,7 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '2',
-        'd': 'M10.5 6H13.5',
+        'd': 'M10.5 7H13.5',
         'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
@@ -83665,22 +84029,22 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '3',
-        'd': 'M9.00801 15L8.99902 15',
+        'd':
+            'M9.125 15H9M9.25 15C9.25 15.1381 9.13807 15.25 9 15.25C8.86193 15.25 8.75 15.1381 8.75 15C8.75 14.8619 8.86193 14.75 9 14.75C9.13807 14.75 9.25 14.8619 9.25 15Z',
         'stroke': 'currentColor',
-        'strokeWidth': '2',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round'
       }
     ],
     [
       'path',
       {
         'key': '4',
-        'd': 'M15.008 15L14.999 15',
+        'd':
+            'M15.125 15H15M15.25 15C15.25 15.1381 15.1381 15.25 15 15.25C14.8619 15.25 14.75 15.1381 14.75 15C14.75 14.8619 14.8619 14.75 15 14.75C15.1381 14.75 15.25 14.8619 15.25 15Z',
         'stroke': 'currentColor',
-        'strokeWidth': '2',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round'
       }
     ],
   ];
@@ -84551,15 +84915,16 @@ class HugeIconsStrokeRounded {
   /// JSON structure for the 'strokeRoundedEclipse' icon.
   static const List<List<dynamic>> strokeRoundedEclipse = [
     [
-      'path',
+      'circle',
       {
         'key': '0',
-        'd':
-            'M11 16.9001C8.71776 16.4368 7 14.419 7 12.0001C7 9.58112 8.71776 7.56337 11 7.1001',
-        'stroke': 'currentColor',
+        'cx': '12',
+        'cy': '12.002',
+        'r': '10',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -84567,23 +84932,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M22 12C22 14.7614 19.7614 17 17 17C14.2386 17 12 14.7614 12 12C12 9.23858 14.2386 7 17 7C19.7614 7 22 9.23858 22 12Z',
-        'stroke': 'currentColor',
+            'M16 3.00195C12.0537 3.55988 9 7.3766 9 12.002C9 16.6273 12.0537 20.444 16 21.002',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M11.9982 2V4M11.9982 20V22M6.5 17.5L5 19M4 12H2M6.49902 6.5L5 5.00098',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -87618,7 +87971,7 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M9.92308 12V12.8889C9.92308 14.6071 11.147 16 12.6568 16C13.6512 16 14.5216 15.3957 15 14.4923M9.92308 12V11.1111C9.92308 9.39289 11.147 8 12.6568 8C13.6512 8 14.5216 8.60426 15 9.50774M9.92308 12H9M9.92308 12H12.9231',
+            'M15 14.4923C14.5216 15.3957 13.6512 16 12.6568 16C11.147 16 9.92308 14.6071 9.92308 12.8889V11.1111C9.92308 9.39289 11.147 8 12.6568 8C13.6512 8 14.5216 8.60426 15 9.50774M9 12H12.9231',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'stroke': 'currentColor'
@@ -89868,8 +90221,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M14.0001 22.75C14.4143 22.75 14.7501 22.4142 14.7501 22C14.7501 21.5858 14.4143 21.25 14.0001 21.25V22V22.75ZM4 15.9999L4.75 15.9999L4 15.9999ZM4.7501 12C4.75011 11.5858 4.41433 11.25 4.00012 11.25C3.58591 11.25 3.25011 11.5858 3.2501 12L4.0001 12L4.7501 12ZM4.46977 20.4697C4.17688 20.7626 4.17688 21.2374 4.46977 21.5303C4.76266 21.8232 5.23754 21.8232 5.53043 21.5303L5.0001 21L4.46977 20.4697ZM10.5304 16.5303C10.8233 16.2374 10.8233 15.7626 10.5304 15.4697C10.2375 15.1768 9.76266 15.1768 9.46977 15.4697L10.0001 16L10.5304 16.5303ZM14.0001 22V21.25H10V22V22.75H14.0001V22ZM4 15.9999L4.75 15.9999L4.7501 12L4.0001 12L3.2501 12L3.25 15.9998L4 15.9999ZM10 22V21.25C8.56455 21.25 7.56342 21.2484 6.80805 21.1468C6.07426 21.0482 5.68568 20.8677 5.40892 20.591L4.87858 21.1213L4.34824 21.6516C4.95016 22.2536 5.70805 22.5125 6.60818 22.6335C7.48673 22.7516 8.60696 22.75 10 22.75V22ZM4 15.9999L3.25 15.9998C3.24997 17.3929 3.24835 18.5131 3.36644 19.3917C3.48744 20.2918 3.74632 21.0497 4.34824 21.6516L4.87858 21.1213L5.40892 20.591C5.13215 20.3142 4.95171 19.9256 4.85307 19.1918C4.75153 18.4365 4.74997 17.4353 4.75 15.9999L4 15.9999ZM5.0001 21L5.53043 21.5303L10.5304 16.5303L10.0001 16L9.46977 15.4697L4.46977 20.4697L5.0001 21Z',
-        'fill': 'currentColor'
+            'M14 22H9.99988C7.17139 22 5.75714 22 4.87846 21.1213C3.99977 20.2426 3.99981 18.8283 3.99988 15.9999L3.99998 12M4.99998 21L9.99998 16',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -89878,10 +90234,10 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M13 2.5V3C13 5.82843 13 7.24264 13.8787 8.12132C14.7574 9 16.1716 9 19 9H19.5',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -89889,11 +90245,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M17.9962 21.4151C18.3098 21.2627 18.5825 21.0706 18.8246 20.8284C19.9962 19.6569 19.9962 17.7712 19.9962 14V10.6569C19.9962 9.83935 19.9962 9.4306 19.844 9.06306C19.6917 8.69552 19.4027 8.40649 18.8246 7.82843L14.0881 3.09188C13.5892 2.593 13.3398 2.34355 13.0307 2.19575C12.9665 2.165 12.9006 2.13772 12.8334 2.11401C12.5104 2 12.1576 2 11.4521 2C8.20704 2 6.58452 2 5.48555 2.88607C5.26353 3.06508 5.0613 3.26731 4.88229 3.48933C4.13996 4.41003 4.01954 5.69818 4 8',
-        'stroke': 'currentColor',
+            'M18 21.4151C18.3136 21.2627 18.5862 21.0706 18.8284 20.8284C20 19.6569 20 17.7712 20 14V10.6569C20 9.83935 20 9.4306 19.8478 9.06306C19.6955 8.69552 19.4065 8.40649 18.8284 7.82843L14.0919 3.09188C13.593 2.593 13.3436 2.34355 13.0345 2.19575C12.9702 2.165 12.9044 2.13772 12.8372 2.11401C12.5141 2 12.1614 2 11.4558 2C8.21082 2 6.58831 2 5.48933 2.88607C5.26732 3.06508 5.06508 3.26731 4.88608 3.48933C4.14374 4.41003 4.02332 5.69818 4.00378 8',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -97289,7 +97645,7 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C21.9472 8.19905 21.9968 9.49811 21.9998 12',
+            'M12 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C21.9472 8.19905 21.9968 9.4981 21.9998 12',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
@@ -98547,10 +98903,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M8 7H16.75C18.8567 7 19.91 7 20.6667 7.50559C20.9943 7.72447 21.2755 8.00572 21.4944 8.33329C22 9.08996 22 10.1433 22 12.25C22 15.7612 22 17.5167 21.1573 18.7779C20.7926 19.3238 20.3238 19.7926 19.7779 20.1573C18.5167 21 16.7612 21 13.25 21H12C7.28595 21 4.92893 21 3.46447 19.5355C2 18.0711 2 15.714 2 11V7.94427C2 6.1278 2 5.21956 2.38032 4.53806C2.65142 4.05227 3.05227 3.65142 3.53806 3.38032C4.21956 3 5.1278 3 6.94427 3C8.10802 3 8.6899 3 9.19926 3.19101C10.3622 3.62712 10.8418 4.68358 11.3666 5.73313L12 7',
-        'stroke': 'currentColor',
+            'M13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C22 8.25182 22 9.66603 22 12.4945V14.5C22 17.3284 22 18.7426 21.1213 19.6213C20.2426 20.5 18.8284 20.5 16 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -98558,8 +98915,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M12.7539 11.9995C12.7539 11.5853 12.4181 11.2495 12.0039 11.2495C11.5897 11.2495 11.2539 11.5853 11.2539 11.9995L12.0039 11.9995L12.7539 11.9995ZM11.2539 16.9995C11.2539 17.4137 11.5897 17.7495 12.0039 17.7495C12.4181 17.7495 12.7539 17.4137 12.7539 16.9995H12.0039H11.2539ZM12.0039 10.9995L12.0039 10.2495L12.0039 10.9995ZM8.40001 13.5547C8.15438 13.8882 8.22562 14.3577 8.55914 14.6034C8.89266 14.849 9.36216 14.7778 9.6078 14.4443L9.00391 13.9995L8.40001 13.5547ZM14.4 14.4443C14.6456 14.7778 15.1151 14.849 15.4487 14.6034C15.7822 14.3578 15.8534 13.8883 15.6078 13.5548L15.0039 13.9995L14.4 14.4443ZM12.0039 11.9995L11.2539 11.9995L11.2539 16.9995H12.0039H12.7539L12.7539 11.9995L12.0039 11.9995ZM12.0039 10.9995L12.0039 10.2495C11.6962 10.2495 11.4303 10.3839 11.2608 10.4861C11.0707 10.6007 10.8816 10.7502 10.7051 10.9062C10.3502 11.2197 9.97487 11.6234 9.64114 12.0078C9.30417 12.3959 8.99462 12.7818 8.77023 13.0693C8.65772 13.2135 8.56591 13.3338 8.50192 13.4185C8.46991 13.4609 8.44483 13.4944 8.42755 13.5176C8.41892 13.5292 8.41223 13.5382 8.4076 13.5445C8.40529 13.5476 8.40349 13.55 8.40222 13.5517C8.40159 13.5526 8.40109 13.5533 8.40072 13.5538C8.40053 13.554 8.40038 13.5542 8.40026 13.5544C8.40021 13.5545 8.40014 13.5545 8.40011 13.5546C8.40006 13.5547 8.40001 13.5547 9.00391 13.9995C9.6078 14.4443 9.60777 14.4443 9.60775 14.4443C9.60775 14.4443 9.60774 14.4443 9.60775 14.4443C9.60777 14.4443 9.60782 14.4442 9.6079 14.4441C9.60807 14.4439 9.60837 14.4435 9.6088 14.4429C9.60966 14.4417 9.61104 14.4399 9.61293 14.4373C9.61672 14.4322 9.62253 14.4244 9.63027 14.414C9.64575 14.3932 9.66891 14.3623 9.69886 14.3226C9.75879 14.2433 9.84576 14.1293 9.95275 13.9922C10.1673 13.7172 10.4596 13.3531 10.7738 12.9912C11.0912 12.6256 11.4165 12.2793 11.6983 12.0303C11.84 11.905 11.9532 11.8202 12.0353 11.7707C12.1379 11.7089 12.114 11.7495 12.0039 11.7495L12.0039 10.9995ZM15.0039 13.9995C15.6078 13.5548 15.6078 13.5547 15.6077 13.5546C15.6077 13.5546 15.6076 13.5545 15.6076 13.5544C15.6074 13.5543 15.6073 13.5541 15.6071 13.5538C15.6067 13.5533 15.6062 13.5526 15.6056 13.5518C15.6043 13.55 15.6025 13.5476 15.6002 13.5445C15.5956 13.5382 15.5889 13.5292 15.5803 13.5176C15.563 13.4945 15.5379 13.461 15.5059 13.4186C15.4419 13.3339 15.3501 13.2135 15.2376 13.0693C15.0132 12.7818 14.7037 12.3959 14.3667 12.0078C14.033 11.6234 13.6576 11.2197 13.3028 10.9062C13.1263 10.7502 12.9371 10.6007 12.747 10.4861C12.5775 10.3839 12.3116 10.2495 12.0039 10.2495L12.0039 10.9995L12.0039 11.7495C11.8939 11.7495 11.87 11.7089 11.9726 11.7707C12.0547 11.8202 12.1678 11.905 12.3096 12.0303C12.5914 12.2793 12.9166 12.6256 13.234 12.9912C13.5483 13.3531 13.8405 13.7172 14.0551 13.9922C14.162 14.1293 14.249 14.2433 14.309 14.3226C14.3389 14.3623 14.3621 14.3932 14.3775 14.414C14.3853 14.4244 14.3911 14.4322 14.3949 14.4373C14.3968 14.4399 14.3981 14.4417 14.399 14.4429C14.3994 14.4435 14.3997 14.4439 14.3999 14.4441C14.4 14.4442 14.4 14.4443 14.4001 14.4443C14.4001 14.4443 14.4001 14.4443 14.4001 14.4443C14.4 14.4443 14.4 14.4443 15.0039 13.9995Z',
-        'fill': 'currentColor'
+            'M12 11.5V16.5M15 13.5C15 13.5 12.7905 10.5 12 10.5C11.2094 10.5 9 13.5 9 13.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -98678,10 +99038,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M8 7H16.75C18.8567 7 19.91 7 20.6667 7.50559C20.9943 7.72447 21.2755 8.00572 21.4944 8.33329C22 9.08996 22 10.1433 22 12.25C22 15.7612 22 17.5167 21.1573 18.7779C20.7926 19.3238 20.3238 19.7926 19.7779 20.1573C18.5167 21 16.7612 21 13.25 21H12C7.28595 21 4.92893 21 3.46447 19.5355C2 18.0711 2 15.714 2 11V7.94427C2 6.1278 2 5.21956 2.38032 4.53806C2.65142 4.05227 3.05227 3.65142 3.53806 3.38032C4.21956 3 5.1278 3 6.94427 3C8.10802 3 8.6899 3 9.19926 3.19101C10.3622 3.62712 10.8418 4.68358 11.3666 5.73313L12 7',
-        'stroke': 'currentColor',
+            'M13.6656 6.49446H16C18.8284 6.49446 20.2426 6.49446 21.1213 7.37314C22 8.25182 22 9.66603 22 12.4945V14.5C22 17.3284 22 18.7426 21.1213 19.6213C20.2426 20.5 18.8284 20.5 16 20.5H8C5.17157 20.5 3.75736 20.5 2.87868 19.6213C2 18.7426 2 17.3284 2 14.5V8.99183C2 6.65409 2 5.48521 2.61604 4.67881C2.7778 4.46706 2.96706 4.2778 3.17881 4.11604C3.98521 3.5 5.15409 3.5 7.49183 3.5C8.16633 3.5 8.50358 3.5 8.81392 3.60442C8.8976 3.63257 8.97932 3.66623 9.05854 3.70518C9.35239 3.84965 9.59179 4.08719 10.0706 4.56227L10.8483 5.33389C11.4254 5.9066 11.714 6.19295 12.08 6.3437C12.446 6.49446 12.8525 6.49446 13.6656 6.49446Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -98689,11 +99050,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M14.4995 11.5L12.0078 13.9958M12.0078 13.9958L9.50777 16.5M12.0078 13.9958L14.5078 16.5M12.0078 13.9958L9.51609 11.5',
-        'stroke': 'currentColor',
+            'M14.4995 11L12.0078 13.4958M12.0078 13.4958L9.50781 16M12.0078 13.4958L14.5078 16M12.0078 13.4958L9.51613 11',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -99903,6 +100264,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedFuel02' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedFuel01 instead.')
   static const List<List<dynamic>> strokeRoundedFuel02 = [
     [
       'path',
@@ -105058,9 +105421,9 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M21.9999 7.99997L18.9999 4.99997M18.9999 4.99997L15.9999 1.99997M18.9999 4.99997L15.9999 7.99997M18.9999 4.99997L21.9999 1.99997',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -105069,8 +105432,8 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M8.99988 10.0294C10.3725 8.65685 12.5979 8.65685 13.9704 10.0294C15.343 11.402 15.343 13.6274 13.9704 15',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -105078,10 +105441,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M4.85277 19.1471C8.04856 22.3429 12.9126 22.8538 16.6417 20.6797C17.5284 20.1627 17.9717 19.9043 17.9988 19.3782C18.0259 18.8522 17.5276 18.4882 16.5308 17.7603C14.6828 16.4107 12.8635 14.7603 11.0515 12.9484C9.23955 11.1364 7.58915 9.31705 6.23957 7.46904C5.51167 6.47231 5.14772 5.97395 4.62166 6.00105C4.0956 6.02815 3.83713 6.47149 3.32019 7.35818C1.14611 11.0873 1.65697 15.9513 4.85277 19.1471Z',
-        'stroke': 'currentColor',
+            'M16.6417 20.6797C12.9126 22.8538 8.04856 22.3429 4.85277 19.1471C1.65697 15.9513 1.14611 11.0873 3.32019 7.35818C3.83713 6.47149 4.0956 6.02815 4.62166 6.00105C5.14772 5.97395 5.51167 6.47231 6.23957 7.46904C7.58915 9.31705 9.23955 11.1364 11.0515 12.9484C12.8635 14.7603 14.6828 16.4107 16.5308 17.7603C17.5276 18.4882 18.0259 18.8522 17.9988 19.3782C17.9717 19.9043 17.5284 20.1627 16.6417 20.6797Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -105242,8 +105605,8 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M9 10.0294C10.3726 8.65685 12.598 8.65685 13.9706 10.0294C15.3431 11.402 15.3431 13.6274 13.9706 15',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -105251,10 +105614,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M4.85289 19.1471C8.04869 22.3429 12.9127 22.8538 16.6418 20.6797C17.5285 20.1627 17.9719 19.9043 17.999 19.3782C18.0261 18.8522 17.5277 18.4882 16.531 17.7603C14.683 16.4107 12.8636 14.7603 11.0516 12.9484C9.23967 11.1364 7.58927 9.31705 6.23969 7.46904C5.51179 6.47231 5.14784 5.97395 4.62178 6.00105C4.09572 6.02815 3.83725 6.47149 3.32031 7.35818C1.14624 11.0873 1.6571 15.9513 4.85289 19.1471Z',
-        'stroke': 'currentColor',
+            'M16.6418 20.6797C12.9127 22.8538 8.04869 22.3429 4.85289 19.1471C1.6571 15.9513 1.14624 11.0873 3.32031 7.35818C3.83725 6.47149 4.09572 6.02815 4.62178 6.00105C5.14784 5.97395 5.51179 6.47231 6.23969 7.46904C7.58927 9.31705 9.23967 11.1364 11.0516 12.9484C12.8636 14.7603 14.683 16.4107 16.531 17.7603C17.5277 18.4882 18.0261 18.8522 17.999 19.3782C17.9719 19.9043 17.5285 20.1627 16.6418 20.6797Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -105263,9 +105626,9 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M15.5574 2C17.2371 2.17243 18.7811 2.83962 19.9693 4.02583C21.1611 5.21579 21.8299 6.76334 22 8.4465M18.5017 9C18.3026 8.14257 17.8914 7.36144 17.2598 6.73091C16.6314 6.10356 15.8537 5.69396 15 5.49405',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -106315,9 +106678,9 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M12 21C7.75736 21 5.63604 21 4.31802 19.682C3 18.364 3 16.2426 3 12C3 7.75736 3 5.63604 4.31802 4.31802C5.63604 3 7.75736 3 12 3C16.2426 3 18.364 3 19.682 4.31802C21 5.63604 21 7.75736 21 12',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -106325,21 +106688,21 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M12 3V21',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M21.0028 11.9941H3.00781',
-        'stroke': 'currentColor',
+        'd': 'M21.0009 11.9941H3.00586',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -106347,10 +106710,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd': 'M18.995 16V22M22 18.995L16 18.995',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -114139,21 +114502,21 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M3 4V20C3 20.9428 3 21.4142 3.29289 21.7071C3.58579 22 4.05719 22 5 22H19C19.9428 22 20.4142 22 20.7071 21.7071C21 21.4142 21 20.9428 21 20V4',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M10.5 8V9.5M10.5 11V9.5M13.5 8V9.5M13.5 11V9.5M10.5 9.5H13.5',
-        'stroke': 'currentColor',
+        'd': 'M10.5 8V9.5M10.5 9.5V11M10.5 9.5H13.5M13.5 8V9.5M13.5 9.5V11',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -114162,10 +114525,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M14 22L14 17.9999C14 16.8954 13.1046 15.9999 12 15.9999C10.8954 15.9999 10 16.8954 10 17.9999V22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -114174,10 +114537,10 @@ class HugeIconsStrokeRounded {
         'key': '3',
         'd':
             'M2 4H8C8.6399 2.82727 10.1897 2 12 2C13.8103 2 15.3601 2.82727 16 4H22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -114185,10 +114548,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '4',
         'd': 'M6 8H7M6 12H7M6 16H7',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -114196,10 +114559,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '5',
         'd': 'M17 8H18M17 12H18M17 16H18',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -117294,9 +117657,9 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd': 'M12.8984 13C10.0813 14.8881 8.10749 18.0404 5.89844 21',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -117305,8 +117668,8 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M3.776 3.5C2.5 4.93424 2.5 7.23263 2.5 11.7454C2.5 16.3438 2.5 18.6429 3.85001 20.0715C5.20003 21.5 7.37284 21.5 11.7185 21.5C15.972 21.5 18.1439 21.3279 19.5 19.9883',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -117314,11 +117677,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M16.5 12.0144C18.0399 11.9084 19.6963 12.3315 21.497 13.6201M21.497 13.6201C21.5 13.1151 21.5 12.5761 21.5 12C21.5 7.52166 21.5 5.28249 20.1088 3.89124C18.7175 2.5 16.4783 2.5 12 2.5C9.59086 2.5 7.82972 2.5 6.5 2.71659M21.497 13.6201C21.4876 15.2267 21.4482 16.4882 21.2834 17.5',
-        'stroke': 'currentColor',
+            'M21.2834 17.5C21.4482 16.4882 21.4876 15.2267 21.497 13.6201C21.5 13.1151 21.5 12.5761 21.5 12C21.5 7.52166 21.5 5.28249 20.1088 3.89124C18.7175 2.5 16.4783 2.5 12 2.5C9.59086 2.5 7.82972 2.5 6.5 2.71659M21.497 13.6201C19.6963 12.3315 18.0399 11.9084 16.5 12.0144',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -117326,10 +117689,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd': 'M2 2L22 22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -118881,6 +119244,68 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedInfographic' icon.
+  static const List<List<dynamic>> strokeRoundedInfographic = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M4 22H17C19.357 22 20.5355 22 21.2678 21.2678C22 20.5355 22 19.357 22 17V7C22 4.64298 22 3.46447 21.2678 2.73223C20.5355 2 19.357 2 17 2H11C8.64298 2 7.46447 2 6.73223 2.73223C6 3.46447 6 4.64298 6 7V16',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M6 14V20C6 21.1046 5.10457 22 4 22C2.89543 22 2 21.1046 2 20V16.6667C2 15.5736 2 15.0271 2.27127 14.6396C2.37163 14.4963 2.4963 14.3716 2.63964 14.2713C3.02705 14 3.57359 14 4.66667 14H6Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M18 10C18 12.2091 16.2091 14 14 14C11.7909 14 10 12.2091 10 10C10 7.79086 11.7909 6 14 6C16.2091 6 18 7.79086 18 10Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd': 'M18 10H14V6',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M11 18H17',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -124514,8 +124939,8 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M7.75098 12.4389C7.75098 13.5435 6.85555 14.4389 5.75098 14.4389C4.64641 14.4389 3.75098 13.5435 3.75098 12.4389C3.75098 11.3343 4.64641 10.4389 5.75098 10.4389C6.85555 10.4389 7.75098 11.3343 7.75098 12.4389Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124523,20 +124948,21 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M6.75098 11.4389L11.751 5.9389',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M6.75098 21.4389C9.48465 21.4389 13.0173 21.4389 15.751 21.4389Z',
-        'stroke': 'currentColor',
+        'd':
+            'M6.75098 21.4389C9.48465 21.4389 13.0173 21.4389 15.751 21.4389C15.751 20.5043 15.751 20.037 15.55 19.6889C15.4184 19.4609 15.229 19.2715 15.001 19.1399C14.6529 18.9389 14.1856 18.9389 13.251 18.9389H9.25098C8.31636 18.9389 7.84905 18.9389 7.50098 19.1399C7.27295 19.2715 7.08359 19.4609 6.95194 19.6889C6.75098 20.037 6.75098 20.5043 6.75098 21.4389Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124544,10 +124970,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd': 'M6.75098 14.4389L11.251 18.9389',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124556,10 +124982,10 @@ class HugeIconsStrokeRounded {
         'key': '4',
         'd':
             'M15.1288 3.93391L14.5001 3.29569C14.2374 3.02907 14.1061 2.89575 13.9741 2.80873C13.4732 2.47849 12.8237 2.47847 12.3228 2.80868C12.1909 2.89569 12.0595 3.029 11.7969 3.29561C11.5412 3.55514 11.4133 3.6849 11.3294 3.81531C11.0112 4.30972 11.0111 4.94448 11.3293 5.43891C11.4133 5.56932 11.5411 5.6991 11.7968 5.95865L12.4653 6.63733C12.2285 7.35013 11.9874 9.06671 12.4444 10.6044C12.6504 11.2978 12.7534 11.6445 13.3073 11.7827C13.8611 11.9209 14.1941 11.583 14.8601 10.907L19.3769 6.32237C20.0281 5.66136 20.3537 5.33086 20.2187 4.78712C20.0837 4.24338 19.7491 4.1377 19.0801 3.92633C17.5544 3.44431 15.8377 3.6913 15.1288 3.93391Z',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124568,8 +124994,8 @@ class HugeIconsStrokeRounded {
         'key': '5',
         'd':
             'M18.7512 6.9389C19.3583 7.39502 19.751 8.1211 19.751 8.9389C19.751 10.3196 18.6317 11.4389 17.251 11.4389C16.4332 11.4389 15.7071 11.0462 15.251 10.4391',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -124581,21 +125007,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd': 'M12.0055 10.5C12.0055 14.4052 12.0055 15.5948 12.0055 19.5',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M8.00549 22H16.0055Z',
-        'stroke': 'currentColor',
+        'd':
+            'M8.00549 22H16.0055C16.0055 21.0654 16.0055 20.5981 15.8045 20.25C15.6729 20.022 15.4835 19.8326 15.2555 19.701C14.9074 19.5 14.4401 19.5 13.5055 19.5H10.5055C9.57088 19.5 9.10357 19.5 8.75549 19.701C8.52746 19.8326 8.33811 20.022 8.20646 20.25C8.00549 20.5981 8.00549 21.0654 8.00549 22Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124603,10 +125030,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M15.0055 10.5049V13',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -124614,10 +125041,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd':
-            'M15.6743 3.98858L16.5696 6.48858C17.2233 8.31426 17.5502 9.2271 17.1021 9.86355C16.654 10.5 15.6844 10.5 13.7452 10.5H10.2383C8.31066 10.5 7.34683 10.5 6.89845 9.86744C6.45006 9.23489 6.76923 8.32544 7.40757 6.50656L8.28494 4.00656C8.62514 3.0372 8.79523 2.55252 9.18496 2.27626C9.5747 2 10.0884 2 11.1157 2H12.8499C13.8707 2 14.3811 2 14.7696 2.27351C15.1581 2.54702 15.3301 3.02754 15.6743 3.98858Z',
-        'stroke': 'currentColor',
+            'M16.5696 6.48858L15.6743 3.98858C15.3301 3.02754 15.1581 2.54702 14.7696 2.27351C14.3811 2 13.8707 2 12.8499 2H11.1157C10.0884 2 9.5747 2 9.18496 2.27626C8.79523 2.55252 8.62514 3.0372 8.28494 4.00656L7.40757 6.50656C6.76923 8.32544 6.45006 9.23489 6.89845 9.86744C7.34683 10.5 8.31066 10.5 10.2383 10.5H13.7452C15.6844 10.5 16.654 10.5 17.1021 9.86355C17.5502 9.2271 17.2233 8.31426 16.5696 6.48858Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -127003,18 +127430,15 @@ class HugeIconsStrokeRounded {
   /// JSON structure for the 'strokeRoundedLayers02' icon.
   static const List<List<dynamic>> strokeRoundedLayers02 = [
     [
-      'rect',
+      'path',
       {
         'key': '0',
-        'x': '11',
-        'y': '2',
-        'width': '11',
-        'height': '11',
-        'rx': '2.5',
-        'stroke': 'currentColor',
+        'd':
+            'M16 13H17C19.357 13 20.5355 13 21.2678 12.2678C22 11.5355 22 10.357 22 8V7C22 4.64298 22 3.46447 21.2678 2.73223C20.5355 2 19.357 2 17 2H16C13.643 2 12.4645 2 11.7322 2.73223C11 3.46447 11 4.64298 11 7V8C11 10.357 11 11.5355 11.7322 12.2678C12.4645 13 13.643 13 16 13Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -127023,10 +127447,10 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M11 6.50049C8.97247 6.50414 7.91075 6.55392 7.23223 7.23243C6.5 7.96467 6.5 9.14318 6.5 11.5002V12.5002C6.5 14.8572 6.5 16.0357 7.23223 16.768C7.96447 17.5002 9.14298 17.5002 11.5 17.5002H12.5C14.857 17.5002 16.0355 17.5002 16.7678 16.768C17.4463 16.0895 17.4961 15.0277 17.4997 13.0002',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -127035,10 +127459,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M6.5 11.0005C4.47247 11.0041 3.41075 11.0539 2.73223 11.7324C2 12.4647 2 13.6432 2 16.0002V17.0002C2 19.3572 2 20.5357 2.73223 21.268C3.46447 22.0002 4.64298 22.0002 7 22.0002H8C10.357 22.0002 11.5355 22.0002 12.2678 21.268C12.9463 20.5895 12.9961 19.5277 12.9997 17.5002',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -127659,10 +128083,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2.49634 5.5C2.49634 4.08579 2.49634 3.37868 2.93568 2.93934C3.37502 2.5 4.08212 2.5 5.49634 2.5H6.99616C8.41037 2.5 9.11748 2.5 9.55682 2.93934C9.99616 3.37868 9.99616 4.08579 9.99616 5.5V10C9.99616 11.4142 9.99616 12.1213 9.55682 12.5607C9.11748 13 8.41037 13 6.99616 13H5.49634C4.08212 13 3.37502 13 2.93568 12.5607C2.49634 12.1213 2.49634 11.4142 2.49634 10V5.5Z',
-        'stroke': 'currentColor',
+            'M20.9961 6.5V17.5C20.9961 18.9045 20.9961 19.6067 20.659 20.1111C20.5131 20.3295 20.3256 20.517 20.1072 20.6629C19.6028 21 18.9006 21 17.4961 21C16.0916 21 15.3894 21 14.885 20.6629C14.6666 20.517 14.4791 20.3295 14.3332 20.1111C13.9961 19.6067 13.9961 18.9045 13.9961 17.5V6.5C13.9961 5.09554 13.9961 4.39331 14.3332 3.88886C14.4791 3.67048 14.6666 3.48298 14.885 3.33706C15.3894 3 16.0916 3 17.4961 3C18.9006 3 19.6028 3 20.1072 3.33706C20.3256 3.48298 20.5131 3.67048 20.659 3.88886C20.9961 4.39331 20.9961 5.09554 20.9961 6.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -127670,10 +128094,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2.49616 19.2501C2.49613 18.5512 2.49611 18.2017 2.61029 17.926C2.76252 17.5585 3.05454 17.2664 3.42209 17.1142C3.69775 17 4.04722 17 4.74616 17H7.74597C8.44486 17 8.7943 17 9.06996 17.1142C9.43749 17.2664 9.7295 17.5584 9.88175 17.9259C9.99593 18.2016 9.99595 18.551 9.99597 19.2499C9.996 19.9488 9.99602 20.2983 9.88184 20.574C9.72961 20.9415 9.43759 21.2336 9.07004 21.3858C8.79438 21.5 8.44491 21.5 7.74597 21.5H4.74616C4.04727 21.5 3.69783 21.5 3.42217 21.3858C3.05464 21.2336 2.76263 20.9416 2.61038 20.5741C2.4962 20.2984 2.49618 19.949 2.49616 19.2501Z',
-        'stroke': 'currentColor',
+            'M4.99609 3H7.99609C9.10066 3 9.99609 3.89543 9.99609 5C9.99609 6.10457 9.10066 7 7.99609 7H4.99609C3.89152 7 2.99609 6.10457 2.99609 5C2.99609 3.89543 3.89152 3 4.99609 3Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -127681,21 +128105,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M13.9962 4.75C13.9962 4.05109 13.9962 3.70163 14.1103 3.42597C14.2626 3.05843 14.5546 2.76642 14.9221 2.61418C15.1978 2.5 15.5472 2.5 16.2462 2.5H19.246C19.9449 2.5 20.2943 2.5 20.57 2.61418C20.9375 2.76642 21.2296 3.05843 21.3818 3.42597C21.496 3.70163 21.496 4.05109 21.496 4.75C21.496 5.44891 21.496 5.79837 21.3818 6.07403C21.2296 6.44157 20.9375 6.73358 20.57 6.88582C20.2943 7 19.9449 7 19.246 7H16.2462C15.5472 7 15.1978 7 14.9221 6.88582C14.5546 6.73358 14.2626 6.44157 14.1103 6.07403C13.9962 5.79837 13.9962 5.44891 13.9962 4.75Z',
-        'stroke': 'currentColor',
+            'M9.99609 14.5V17.5C9.99609 18.9045 9.99609 19.6067 9.65903 20.1111C9.51312 20.3295 9.32561 20.517 9.10723 20.6629C8.60279 21 7.90056 21 6.49609 21C5.09163 21 4.3894 21 3.88495 20.6629C3.66657 20.517 3.47907 20.3295 3.33315 20.1111C2.99609 19.6067 2.99609 18.9045 2.99609 17.5V14.5C2.99609 13.0955 2.99609 12.3933 3.33315 11.8889C3.47907 11.6705 3.66657 11.483 3.88495 11.3371C4.3894 11 5.09163 11 6.49609 11C7.90056 11 8.60279 11 9.10723 11.3371C9.32561 11.483 9.51312 11.6705 9.65903 11.8889C9.99609 12.3933 9.99609 13.0955 9.99609 14.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '3',
-        'd':
-            'M13.9962 14.0001C13.9962 12.5858 13.9962 11.8787 14.4355 11.4393C14.8749 11 15.582 11 16.9962 11H18.496C19.9102 11 20.6173 11 21.0567 11.4393C21.496 11.8787 21.496 12.5858 21.496 13.9999L21.4961 18.4999C21.4961 19.9142 21.4961 20.6213 21.0568 21.0607C20.6175 21.5 19.9103 21.5 18.4961 21.5H16.9963C15.5821 21.5 14.875 21.5 14.4357 21.0607C13.9963 20.6213 13.9963 19.9142 13.9963 18.5001L13.9962 14.0001Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -129629,6 +130042,46 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
+  /// JSON structure for the 'strokeRoundedLifebuoy01' icon.
+  static const List<List<dynamic>> strokeRoundedLifebuoy01 = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M21.9967 12C21.9967 17.5228 17.5195 22 11.9967 22C6.47384 22 1.99669 17.5228 1.99669 12C1.99669 6.47715 6.47384 2 11.9967 2C17.5195 2 21.9967 6.47715 21.9967 12Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M16.9967 12C16.9967 14.7614 14.7581 17 11.9967 17C9.23527 17 6.99669 14.7614 6.99669 12C6.99669 9.23858 9.23527 7 11.9967 7C14.7581 7 16.9967 9.23858 16.9967 12Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M15.533 8.46424L19.0685 4.92871M15.533 15.5353L19.0685 19.0708M8.46191 15.5353L4.92638 19.0708M8.46191 8.46424L4.92638 4.92871',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
   /// JSON structure for the 'strokeRoundedLiftTruck' icon.
   static const List<List<dynamic>> strokeRoundedLiftTruck = [
     [
@@ -130183,6 +130636,59 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
+  /// JSON structure for the 'strokeRoundedLineWrap' icon.
+  static const List<List<dynamic>> strokeRoundedLineWrap = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd': 'M5 3V21',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd': 'M15 8C15 8 19 10.946 19 12C19 13.0541 15 16 15 16M18.5 12H9',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedLineWrapDisable' icon.
+  static const List<List<dynamic>> strokeRoundedLineWrapDisable = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd': 'M20 3V21',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M6.99998 12C6.99998 12 4.00001 14.2095 4 15C3.99999 15.7906 7 18 7 18M4.5 15H12.5C14.433 15 16 13.433 16 11.5C16 9.567 14.433 8 12.5 8H10',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
   /// JSON structure for the 'strokeRoundedLiner' icon.
   static const List<List<dynamic>> strokeRoundedLiner = [
     [
@@ -130257,23 +130763,21 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd':
-            'M14.9961 17H16.9961C19.7575 17 21.9961 14.7614 21.9961 12C21.9961 9.23858 19.7575 7 16.9961 7H14.9961M8.99609 17H6.99609C4.23467 17 1.99609 14.7614 1.99609 12C1.99609 9.23858 4.23467 7 6.99609 7H8.99609',
-        'stroke': 'currentColor',
+        'd': 'M9.5 14.5L14.5 9.49995',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M8.49609 12H15.4961',
-        'stroke': 'currentColor',
+        'd':
+            'M16.8463 14.6095L19.4558 12C21.5147 9.94108 21.5147 6.60298 19.4558 4.54411C17.397 2.48524 14.0589 2.48524 12 4.54411L9.39045 7.15366M14.6095 16.8463L12 19.4558C9.94113 21.5147 6.60303 21.5147 4.54416 19.4558C2.48528 17.3969 2.48528 14.0588 4.54416 12L7.1537 9.39041',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -132290,6 +132794,80 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedLoadsTruckSearch' icon.
+  static const List<List<dynamic>> strokeRoundedLoadsTruckSearch = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M11.5 18H9C6.17157 18 4.75736 18 3.87868 17.1213C3 16.2426 3 14.8284 3 12V9C3 6.17157 3 4.75736 3.87868 3.87868C4.75736 3 6.17157 3 9 3H15C17.8284 3 19.2426 3 20.1213 3.87868C21 4.75736 21 6.17157 21 9V11',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M7 8.5C7 9.32843 7.67157 10 8.5 10C9.32843 10 10 9.32843 10 8.5C10 7.67157 9.32843 7 8.5 7C7.67157 7 7 7.67157 7 8.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M14 8.5C14 9.32843 14.6716 10 15.5 10C16.3284 10 17 9.32843 17 8.5C17 7.67157 16.3284 7 15.5 7C14.6716 7 14 7.67157 14 8.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd': 'M10 8.5H14',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M7 14H11',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd':
+            'M20.5 19.5L22 21M21 17C21 18.6569 19.6569 20 18 20C16.3431 20 15 18.6569 15 17C15 15.3431 16.3431 14 18 14C19.6569 14 21 15.3431 21 17Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -135741,10 +136319,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 6L8.91302 9.91697C11.4616 11.361 12.5384 11.361 15.087 9.91697L22 6',
-        'stroke': 'currentColor',
+            'M21.5 7.99976L14.0518 11.5596C12.747 12.1468 11.253 12.1468 9.94818 11.5596L2.5 7.99976',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135752,10 +136331,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2.01577 13.4756C2.08114 16.5412 2.11383 18.0739 3.24496 19.2094C4.37608 20.3448 5.95033 20.3843 9.09883 20.4634C11.0393 20.5122 12.9607 20.5122 14.9012 20.4634C18.0497 20.3843 19.6239 20.3448 20.7551 19.2094C21.8862 18.0739 21.9189 16.5412 21.9842 13.4756C22.0053 12.4899 22.0053 11.5101 21.9842 10.5244C21.9189 7.45886 21.8862 5.92609 20.7551 4.79066C19.6239 3.65523 18.0497 3.61568 14.9012 3.53657C12.9607 3.48781 11.0393 3.48781 9.09882 3.53656C5.95033 3.61566 4.37608 3.65521 3.24495 4.79065C2.11382 5.92608 2.08114 7.45885 2.01576 10.5244C1.99474 11.5101 1.99475 12.4899 2.01577 13.4756Z',
-        'stroke': 'currentColor',
+            'M9 4H15C18.2998 4 19.9497 4 20.9749 5.02513C22 6.05025 22 7.70017 22 11V13C22 16.2998 22 17.9497 20.9749 18.9749C19.9497 20 18.2998 20 15 20H9C5.70017 20 4.05025 20 3.02513 18.9749C2 17.9497 2 16.2998 2 13V11C2 7.70017 2 6.05025 3.02513 5.02513C4.05025 4 5.70017 4 9 4Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -135792,10 +136372,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5L8.91302 8.92462C11.4387 10.3585 12.5613 10.3585 15.087 8.92462L22 5',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+            'M22 21C21.8834 19.7459 20.6711 18.753 19.1542 18.6694L18.75 18.6471C18.6056 18.6503 18.471 18.6547 18.3441 18.6598C16.8406 18.7208 15.6154 19.7582 15.5 21M20.375 14.6471C20.375 15.5567 19.6475 16.2941 18.75 16.2941C17.8525 16.2941 17.125 15.5567 17.125 14.6471C17.125 13.7374 17.8525 13 18.75 13C19.6475 13 20.375 13.7374 20.375 14.6471Z',
+        'strokeWidth': '1.41176',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135803,11 +136384,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M21.996 10.5024C21.9933 10.1357 21.9894 9.77017 21.9842 9.5265C21.9189 6.46005 21.8862 4.92682 20.7551 3.79105C19.6239 2.65528 18.0497 2.61571 14.9012 2.53658C12.9607 2.48781 11.0393 2.48781 9.09882 2.53657C5.95033 2.6157 4.37608 2.65526 3.24495 3.79103C2.11382 4.92681 2.08114 6.46003 2.01576 9.52648C1.99474 10.5125 1.99475 11.4926 2.01577 12.4786C2.08114 15.5451 2.11383 17.0783 3.24496 18.2141C4.37608 19.3498 5.95033 19.3894 9.09883 19.4685C9.7068 19.4838 10.4957 19.4943 11 19.5',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135815,19 +136396,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M15.586 18.6482C14.9572 19.0167 13.3086 19.7693 14.3127 20.711C14.8032 21.171 15.3495 21.5 16.0364 21.5H19.9556C20.6424 21.5 21.1887 21.171 21.6792 20.711C22.6834 19.7693 21.0347 19.0167 20.4059 18.6482C18.9314 17.7839 17.0605 17.7839 15.586 18.6482Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '3',
-        'd':
-            'M19.996 14C19.996 15.1046 19.1005 16 17.996 16C16.8914 16 15.996 15.1046 15.996 14C15.996 12.8954 16.8914 12 17.996 12C19.1005 12 19.996 12.8954 19.996 14Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M22 11.4028V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H13.0114',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -135876,11 +136449,11 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd':
-            'M2 5.5L8.91302 9.42462C11.4387 10.8585 12.5613 10.8585 15.087 9.42462L22 5.5',
-        'stroke': 'currentColor',
+        'd': 'M19 15V21M22 18H16',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135888,22 +136461,23 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M11.5 20C11.5 20 10.0691 19.9878 9.09883 19.9634C5.95033 19.8843 4.37608 19.8448 3.24496 18.7094C2.11383 17.5739 2.08114 16.0412 2.01577 12.9756C1.99475 11.9899 1.99474 11.0101 2.01576 10.0244C2.08114 6.95885 2.11382 5.42608 3.24495 4.29065C4.37608 3.15521 5.95033 3.11566 9.09882 3.03656C11.0393 2.98781 12.9607 2.98781 14.9012 3.03657C18.0497 3.11568 19.6239 3.15523 20.7551 4.29066C21.8862 5.42609 21.9189 6.95886 21.9842 10.0244C21.9918 10.3812 21.9967 10.9995 21.9988 11.5',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M14 17H22M18 21L18 13',
-        'stroke': 'currentColor',
+        'd':
+            'M22 13V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H13',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -135952,10 +136526,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5L8.91302 8.92462C11.4387 10.3585 12.5613 10.3585 15.087 8.92462L22 5',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135963,11 +136538,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M10.5 19.5C10.0337 19.4939 9.56682 19.485 9.09883 19.4732C5.95033 19.3941 4.37608 19.3545 3.24496 18.2184C2.11383 17.0823 2.08114 15.5487 2.01577 12.4814C1.99475 11.4951 1.99474 10.5147 2.01576 9.52843C2.08114 6.46113 2.11382 4.92748 3.24495 3.79139C4.37608 2.6553 5.95033 2.61573 9.09882 2.53658C11.0393 2.4878 12.9607 2.48781 14.9012 2.53659C18.0497 2.61574 19.6239 2.65532 20.755 3.79141C21.8862 4.92749 21.9189 6.46114 21.9842 9.52844C21.9939 9.98251 21.9991 10.1965 21.9999 10.5',
-        'stroke': 'currentColor',
+            'M22 11.6315V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H11.7239',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -135975,11 +136550,8 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M19 17C19 17.8284 18.3284 18.5 17.5 18.5C16.6716 18.5 16 17.8284 16 17C16 16.1716 16.6716 15.5 17.5 15.5C18.3284 15.5 19 16.1716 19 17ZM19 17V17.5C19 18.3284 19.6716 19 20.5 19C21.3284 19 22 18.3284 22 17.5V17C22 14.5147 19.9853 12.5 17.5 12.5C15.0147 12.5 13 14.5147 13 17C13 19.4853 15.0147 21.5 17.5 21.5',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+            'M18.25 21.75C18.6642 21.75 19 21.4142 19 21C19 20.5858 18.6642 20.25 18.25 20.25V21V21.75ZM19.6562 17.25H18.9062C18.9062 17.6124 18.6124 17.9062 18.25 17.9062V18.6562V19.4062C19.4409 19.4062 20.4062 18.4409 20.4062 17.25H19.6562ZM18.25 18.6562V17.9062C17.8876 17.9062 17.5938 17.6124 17.5938 17.25H16.8438H16.0938C16.0938 18.4409 17.0591 19.4062 18.25 19.4062V18.6562ZM16.8438 17.25H17.5938C17.5938 16.8876 17.8876 16.5938 18.25 16.5938V15.8438V15.0938C17.0591 15.0938 16.0938 16.0591 16.0938 17.25H16.8438ZM18.25 15.8438V16.5938C18.6124 16.5938 18.9062 16.8876 18.9062 17.25H19.6562H20.4062C20.4062 16.0591 19.4409 15.0938 18.25 15.0938V15.8438ZM18.25 21V20.25C16.5931 20.25 15.25 18.9069 15.25 17.25H14.5H13.75C13.75 19.7353 15.7647 21.75 18.25 21.75V21ZM14.5 17.25H15.25C15.25 15.5931 16.5931 14.25 18.25 14.25V13.5V12.75C15.7647 12.75 13.75 14.7647 13.75 17.25H14.5ZM18.25 13.5V14.25C19.9069 14.25 21.25 15.5931 21.25 17.25H22H22.75C22.75 14.7647 20.7353 12.75 18.25 12.75V13.5ZM19.6562 17.25H18.9062V17.9568H19.6562H20.4062V17.25H19.6562ZM19.6562 17.9568H18.9062C18.9062 19.0162 19.7651 19.875 20.8245 19.875V19.125V18.375C20.5935 18.375 20.4062 18.1877 20.4062 17.9568H19.6562ZM22 17.25H21.25C21.25 17.6074 21.2043 17.9464 21.1019 18.1693C21.0549 18.2718 21.0105 18.3172 20.9836 18.3369C20.9649 18.3505 20.9253 18.375 20.8245 18.375V19.125V19.875C21.2188 19.875 21.5736 19.7634 21.8682 19.5483C22.1545 19.3392 22.342 19.0633 22.4651 18.7953C22.703 18.2772 22.75 17.6788 22.75 17.25H22Z',
+        'fill': 'currentColor'
       }
     ],
   ];
@@ -136139,11 +136711,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M22 11C22 10.5086 21.9947 10.0172 21.9842 9.52436C21.9189 6.45883 21.8862 4.92606 20.7551 3.79063C19.6239 2.6552 18.0497 2.61565 14.9012 2.53654C12.9607 2.48778 11.0393 2.48778 9.09882 2.53653C5.95033 2.61563 4.37608 2.65518 3.24495 3.79062C2.11382 4.92605 2.08114 6.45882 2.01576 9.52435C1.99474 10.51 1.99475 11.4899 2.01577 12.4756C2.08114 15.5411 2.11383 17.0739 3.24496 18.2093C4.37608 19.3448 5.95033 19.3843 9.09883 19.4634C10.5713 19.5004 12.0328 19.5093 13.5 19.4902',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136151,10 +136723,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 5L8.91302 8.92462C11.4387 10.3585 12.5613 10.3585 15.087 8.92462L22 5',
-        'stroke': 'currentColor',
+            'M21.9937 13.6507C22 13.1515 22 12.6033 22 12V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H13.0011',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136162,11 +136735,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M17 19C17.4915 19.5057 18.7998 21.5 19.5 21.5M22 19C21.5085 19.5057 20.2002 21.5 19.5 21.5M19.5 21.5V13.5',
-        'stroke': 'currentColor',
+            'M16 18.5L16.8787 19.4235C17.8787 20.4745 18.3787 21 19 21C19.6213 21 20.1213 20.4745 21.1213 19.4235L22 18.5M19 14L19 20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -136294,10 +136867,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5L8.91302 8.91697C11.4616 10.361 12.5384 10.361 15.087 8.91697L22 5',
-        'stroke': 'currentColor',
+            'M21.5 7.00024L14.0518 10.5601C12.747 11.1472 11.253 11.1472 9.94818 10.5601L2.5 7.00024',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136305,11 +136879,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M11.9942 19.4954C11.0292 19.4954 10.0644 19.4832 9.0947 19.4588C5.94803 19.3797 4.3747 19.3403 3.24424 18.2052C2.11376 17.07 2.08109 15.5377 2.01576 12.4729C1.99475 11.4875 1.99474 10.5079 2.01575 9.52248C2.08109 6.45778 2.11375 4.92543 3.24423 3.7903C4.3747 2.65517 5.94803 2.61563 9.09469 2.53655C11.034 2.48781 12.9543 2.48781 14.8937 2.53656C18.0404 2.61565 19.6136 2.65519 20.7442 3.79031C21.8746 4.92544 21.9073 6.45779 21.9726 9.5225C21.9831 10.0152 21.9884 10.0066 21.9884 10.4978',
-        'stroke': 'currentColor',
+            'M22 11.5432V10.0002C22 6.70041 22 5.0505 20.9749 4.02537C19.9497 3.00024 18.2998 3.00024 15 3.00024H9C5.70017 3.00024 4.05025 3.00024 3.02513 4.02537C2 5.0505 2 6.70041 2 10.0002V12.0002C2 15.3001 2 16.95 3.02513 17.9751C4.05025 19.0002 5.70017 19.0002 9 19.0002H13.0076',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136317,11 +136891,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M16.7394 15.6776L16.7394 14.2872C16.7394 14.0819 16.7479 13.874 16.8216 13.6822C17.0175 13.1717 17.5365 12.5029 18.4815 12.5029C19.4264 12.5029 19.9659 13.1717 20.1618 13.6822C20.2354 13.874 20.244 14.0819 20.244 14.2872L20.244 15.6776M16.8089 21.5005H20.1949C21.1917 21.5005 21.9998 20.6939 21.9998 19.6989V17.6976C21.9998 16.7026 21.1917 15.896 20.1949 15.896H16.8089C15.812 15.896 15.0039 16.7026 15.0039 17.6976V19.6989C15.0039 20.6939 15.812 21.5005 16.8089 21.5005Z',
-        'stroke': 'currentColor',
+            'M17.1538 16.7815V15.3752C17.1538 14.3397 17.9804 13.5002 19 13.5002C20.0196 13.5002 20.8462 14.3397 20.8462 15.3752V16.7815M17.8462 21.0002H20.1538C21.0241 21.0002 21.4593 21.0002 21.7296 20.7257C22 20.4511 22 20.0091 22 19.1252V18.6565C22 17.7726 22 17.3307 21.7296 17.0561C21.4593 16.7815 21.0241 16.7815 20.1538 16.7815H17.8462C16.9759 16.7815 16.5407 16.7815 16.2704 17.0561C16 17.3307 16 17.7726 16 18.6565V19.1252C16 20.0091 16 20.4511 16.2704 20.7257C16.5407 21.0002 16.9759 21.0002 17.8462 21.0002Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -136371,10 +136945,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5.50003L8.91302 9.42465C11.4387 10.8585 12.5613 10.8585 15.087 9.42465L22 5.50003',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136382,11 +136957,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M11.5 19.9959C11.0337 19.9898 9.56682 20.0077 9.09883 19.9959C5.95033 19.9166 4.37608 19.877 3.24496 18.7394C2.11383 17.6018 2.08114 16.0661 2.01577 12.9947C1.99475 12.0071 1.99474 11.0254 2.01576 10.0378C2.08114 6.96642 2.11382 5.43072 3.24495 4.29312C4.37608 3.15551 5.95033 3.11588 9.09882 3.03663C11.0393 2.98779 12.9607 2.98779 14.9012 3.03664C18.0497 3.1159 19.6239 3.15553 20.755 4.29313C21.8862 5.43073 21.9189 6.96643 21.9842 10.0378C21.9983 10.6973 22.0029 10.3542 21.9982 11.012',
-        'stroke': 'currentColor',
+            'M22 11.9727V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H11.9531',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136394,10 +136969,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M15.015 14.3866C16.0876 13.7469 17.0238 14.0047 17.5863 14.4153C17.8169 14.5837 17.9322 14.6679 18 14.6679C18.0678 14.6679 18.1831 14.5837 18.4137 14.4153C18.9762 14.0047 19.9124 13.7469 20.985 14.3866C22.3928 15.2261 22.7113 17.9958 19.4642 20.3324C18.8457 20.7775 18.5365 21 18 21C17.4635 21 17.1543 20.7775 16.5358 20.3324C13.2887 17.9958 13.6072 15.2261 15.015 14.3866Z',
-        'stroke': 'currentColor',
+            'M15.4516 14.859C16.4573 14.265 17.335 14.5044 17.8622 14.8857C18.0785 15.042 18.1865 15.1202 18.2501 15.1202C18.3137 15.1202 18.4218 15.042 18.638 14.8857C19.1653 14.5044 20.043 14.265 21.0486 14.859C22.3684 15.6385 22.667 18.2104 19.6228 20.3801C19.043 20.7934 18.753 21 18.2501 21C17.7472 21 17.4573 20.7934 16.8775 20.3801C13.8333 18.2104 14.1319 15.6385 15.4516 14.859Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -136446,11 +137021,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M11.5 20.4989C10.7011 20.4954 9.90159 20.4836 9.09883 20.4634C5.95033 20.3843 4.37608 20.3448 3.24496 19.2094C2.11383 18.0739 2.08114 16.5412 2.01577 13.4756C1.99475 12.4899 1.99474 11.5101 2.01576 10.5244C2.08114 7.45885 2.11382 5.92608 3.24495 4.79065C4.37608 3.65521 5.95033 3.61566 9.09882 3.53656C11.0393 3.48781 12.9607 3.48781 14.9012 3.53657C18.0497 3.61568 19.6239 3.65523 20.7551 4.79066C21.8862 5.92609 21.9189 7.45886 21.9842 10.5244C22.0019 11.3514 22.0047 12.1744 21.9928 13.0001',
-        'stroke': 'currentColor',
+            'M21.5 7.99945L14.0518 11.5593C12.747 12.1465 11.253 12.1465 9.94818 11.5593L2.5 7.99945',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136458,21 +137033,21 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 6L8.91302 9.92462C11.4387 11.3585 12.5613 11.3585 15.087 9.92462L22 6',
-        'stroke': 'currentColor',
+            'M12.56 19.9995H9C5.70017 19.9995 4.05025 19.9995 3.02513 18.9743C2 17.9492 2 16.2993 2 12.9995V10.9995C2 7.69962 2 6.0497 3.02513 5.02458C4.05025 3.99945 5.70017 3.99945 9 3.99945H15C18.2998 3.99945 19.9497 3.99945 20.9749 5.02458C22 6.0497 22 7.69962 22 10.9995V12.9995C22 14.4514 22 15.584 21.9127 16.4844',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M14 18.5H22',
-        'stroke': 'currentColor',
+        'd': 'M15.5 19.4995H22',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -136768,11 +137343,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M22 12.5C22 12.0086 21.9947 11.0172 21.9842 10.5244C21.9189 7.45883 21.8862 5.92606 20.7551 4.79063C19.6239 3.6552 18.0497 3.61565 14.9012 3.53654C12.9607 3.48778 11.0393 3.48778 9.09882 3.53653C5.95033 3.61563 4.37608 3.65518 3.24495 4.79062C2.11382 5.92605 2.08114 7.45882 2.01576 10.5243C1.99474 11.51 1.99475 12.4899 2.01577 13.4756C2.08114 16.5411 2.11383 18.0739 3.24496 19.2093C4.37608 20.3448 5.95033 20.3843 9.09883 20.4634C9.90159 20.4836 10.7011 20.4954 11.5 20.4989',
-        'stroke': 'currentColor',
+            'M21.5 6.99945L14.0518 10.5593C12.747 11.1465 11.253 11.1465 9.94818 10.5593L2.5 6.99945',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136780,10 +137355,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 6L8.91302 9.92462C11.4387 11.3585 12.5613 11.3585 15.087 9.92462L22 6',
-        'stroke': 'currentColor',
+            'M21.95 15.0058C22 14.1906 22 13.2052 22 11.9995V9.99945C22 6.69962 22 5.0497 20.9749 4.02458C19.9497 2.99945 18.2998 2.99945 15 2.99945H9C5.70017 2.99945 4.05025 2.99945 3.02513 4.02458C2 5.0497 2 6.69962 2 9.99945V11.9995C2 15.2993 2 16.9492 3.02513 17.9743C4.05025 18.9995 5.70017 18.9995 9 18.9995H12.1298',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -136791,11 +137367,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M14 17.5L22 17.5M14 17.5C14 16.7998 15.9943 15.4915 16.5 15M14 17.5C14 18.2002 15.9943 19.5085 16.5 20',
-        'stroke': 'currentColor',
+            'M17.5 20.9995L16.5765 20.1208C15.5255 19.1208 15 18.6208 15 17.9995C15 17.3781 15.5255 16.8781 16.5765 15.8781L17.5 14.9995M22 17.9995L15.5 17.9995',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -136945,7 +137521,7 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M17.8214 14.0365L16.7204 14.9312C15.9068 15.5924 15.5 15.923 15.5 16.3579C15.5 16.7928 15.9068 17.1234 16.7204 17.7846L17.8214 18.6794M15.9643 16.3579H17.3571H17.3571C19.0929 16.3579 19.9607 16.3579 20.6071 16.7311C21.0306 16.9756 21.3823 17.3273 21.6268 17.7508C22 18.3972 22 19.2651 22 21.0008',
+            'M17.8214 14.0365L16.7204 14.9312C15.9068 15.5924 15.5 15.923 15.5 16.3579C15.5 16.7928 15.9068 17.1234 16.7204 17.7846L17.8214 18.6794M15.9643 16.3579H17.3571C19.0929 16.3579 19.9607 16.3579 20.6071 16.7311C21.0306 16.9756 21.3823 17.3273 21.6268 17.7508C22 18.3972 22 19.2651 22 21.0008',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
@@ -137077,11 +137653,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M11 19.4634C10.2011 19.4599 9.90159 19.4836 9.09883 19.4634C5.95033 19.3843 4.37608 19.3448 3.24496 18.2093C2.11383 17.0739 2.08114 15.5411 2.01577 12.4756C1.99475 11.4899 1.99474 10.51 2.01576 9.52435C2.08114 6.45882 2.11382 4.92605 3.24495 3.79062C4.37608 2.65518 5.95033 2.61563 9.09882 2.53653C11.0393 2.48778 12.9607 2.48778 14.9012 2.53654C18.0497 2.61565 19.6239 2.6552 20.7551 3.79063C21.8862 4.92606 21.9189 6.45883 21.9842 9.52436C21.9983 10.1829 22 10.8414 22 11.5',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137089,10 +137665,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 5.00003L8.91302 8.92465C11.4387 10.3585 12.5613 10.3585 15.087 8.92465L22 5.00003',
-        'stroke': 'currentColor',
+            'M21.9998 12.5272C22 12.3563 22 12.1806 22 12V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H12.3398',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137100,11 +137677,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M20.017 19.5233L22 21.5M21.0531 17.0265C21.0531 15.0789 19.4742 13.5 17.5265 13.5C15.5789 13.5 14 15.0789 14 17.0265C14 18.9742 15.5789 20.5531 17.5265 20.5531C19.4742 20.5531 21.0531 18.9742 21.0531 17.0265Z',
-        'stroke': 'currentColor',
+            'M20.1264 19.1163L22 21M21 17C21 18.6569 19.6569 20 18 20C16.3431 20 15 18.6569 15 17C15 15.3431 16.3431 14 18 14C19.6569 14 21 15.3431 21 17Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -137153,10 +137729,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5.00003L8.91302 8.92465C11.4387 10.3585 12.5613 10.3585 15.087 8.92465L22 5.00003',
-        'stroke': 'currentColor',
+            'M21.5 6.99951L14.0518 10.5593C12.747 11.1465 11.253 11.1465 9.94818 10.5593L2.5 6.99951',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137164,11 +137741,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M12 19.5C12 19.5 10.0691 19.4878 9.09883 19.4634C5.95033 19.3843 4.37608 19.3448 3.24496 18.2094C2.11383 17.0739 2.08114 15.5412 2.01577 12.4756C1.99475 11.4899 1.99474 10.5101 2.01576 9.52438C2.08114 6.45885 2.11382 4.92608 3.24495 3.79065C4.37608 2.65521 5.95033 2.61566 9.09882 2.53656C11.0393 2.48781 12.9607 2.48781 14.9012 2.53657C18.0497 2.61568 19.6239 2.65523 20.7551 3.79066C21.8862 4.92609 21.9189 6.45886 21.9842 9.52439C21.9947 10.0172 22 10.5086 22 11',
-        'stroke': 'currentColor',
+            'M22 11.7914V9.99951C22 6.69968 22 5.04976 20.9749 4.02464C19.9497 2.99951 18.2998 2.99951 15 2.99951H9C5.70017 2.99951 4.05025 2.99951 3.02513 4.02464C2 5.04976 2 6.69968 2 9.99951V11.9995C2 15.2993 2 16.9493 3.02513 17.9744C4.05025 18.9995 5.70017 18.9995 9 18.9995H12.8111',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137176,11 +137753,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M22 17V14.5C20 14.5 18.5 13.5 18.5 13.5C18.5 13.5 17 14.5 15 14.5V17C15 20.5 18.5 21.5 18.5 21.5C18.5 21.5 22 20.5 22 17Z',
-        'stroke': 'currentColor',
+            'M18.75 14.0005C19.785 14.0005 20.6535 14.3964 21.3457 14.8802C21.641 15.0867 21.7887 15.1899 21.8944 15.393C22 15.5962 22 15.8109 22 16.2402V16.8571C22 19.3196 20.1539 20.4564 19.2445 20.8671C19.0475 20.956 18.9489 21.0005 18.75 21.0005C18.551 21.0005 18.4525 20.956 18.2555 20.8671C17.3461 20.4564 15.5 19.3196 15.5 16.8571V16.2402C15.5 15.8109 15.5 15.5962 15.6056 15.393C15.7113 15.1899 15.859 15.0867 16.1543 14.8802C16.8465 14.3964 17.715 14.0005 18.75 14.0005Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'square',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -137229,11 +137805,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M22 12.5C22 12.0086 21.9947 11.0172 21.9842 10.5244C21.9189 7.45883 21.8862 5.92606 20.7551 4.79063C19.6239 3.6552 18.0497 3.61565 14.9012 3.53654C12.9607 3.48778 11.0393 3.48778 9.09882 3.53653C5.95033 3.61563 4.37608 3.65518 3.24495 4.79062C2.11382 5.92605 2.08114 7.45882 2.01576 10.5243C1.99474 11.51 1.99475 12.4899 2.01577 13.4756C2.08114 16.5411 2.11383 18.0739 3.24496 19.2093C4.37608 20.3448 5.95033 20.3843 9.09883 20.4634C9.90159 20.4836 10.7011 20.4954 11.5 20.4989',
-        'stroke': 'currentColor',
+            'M21.5 6.99945L14.0518 10.5593C12.747 11.1465 11.253 11.1465 9.94818 10.5593L2.5 6.99945',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137241,10 +137817,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 6L8.91302 9.92462C11.4387 11.3585 12.5613 11.3585 15.087 9.92462L22 6',
-        'stroke': 'currentColor',
+            'M21.9976 13.2259C22 12.8444 22 12.4364 22 11.9995V9.99945C22 6.69962 22 5.0497 20.9749 4.02458C19.9497 2.99945 18.2998 2.99945 15 2.99945H9C5.70017 2.99945 4.05025 2.99945 3.02513 4.02458C2 5.0497 2 6.69962 2 9.99945V11.9995C2 15.2993 2 16.9492 3.02513 17.9743C4.05025 18.9995 5.70017 18.9995 9 18.9995H12.1763',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137252,11 +137829,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M22 17.5L14 17.5M22 17.5C22 16.7998 20.0057 15.4915 19.5 15M22 17.5C22 18.2002 20.0057 19.5085 19.5 20',
-        'stroke': 'currentColor',
+            'M19.5 20.9995L20.4235 20.1208C21.4745 19.1208 22 18.6208 22 17.9995C22 17.3781 21.4745 16.8781 20.4235 15.8781L19.5 14.9995M15 17.9995L21.5 17.9995',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -137306,10 +137883,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5.00003L8.91302 8.92465C11.4387 10.3585 12.5613 10.3585 15.087 8.92465L22 5.00003',
-        'stroke': 'currentColor',
+            'M21.5 6.99756L14.0518 10.5574C12.747 11.1446 11.253 11.1446 9.94818 10.5574L2.5 6.99756',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137317,11 +137895,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M11.0005 19.4892C11.0005 19.4892 10.0696 19.5136 9.09925 19.4892C5.95057 19.4099 4.37623 19.3703 3.24503 18.2332C2.11384 17.096 2.08115 15.5609 2.01577 12.4907C1.99474 11.5036 1.99474 10.5222 2.01577 9.53502C2.08114 6.46485 2.11383 4.92976 3.24503 3.7926C4.37623 2.65545 5.95057 2.61584 9.09925 2.53662C11.0399 2.48779 12.9614 2.48779 14.902 2.53662C18.0506 2.61585 19.625 2.65547 20.7562 3.79262C21.8874 4.92977 21.9201 6.46486 21.9854 9.53504C21.993 9.89243 21.9979 10.5116 22 11.0129',
-        'stroke': 'currentColor',
+            'M22 12.3627V9.99756C22 6.69773 22 5.04781 20.9749 4.02268C19.9497 2.99756 18.2998 2.99756 15 2.99756H9C5.70017 2.99756 4.05025 2.99756 3.02513 4.02268C2 5.04781 2 6.69773 2 9.99756V11.9976C2 15.2974 2 16.9473 3.02513 17.9724C4.05025 18.9976 5.70017 18.9976 9 18.9976H12.4838',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137329,10 +137907,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M18 20.2143V21.5M18 20.2143C16.8432 20.2143 15.8241 19.6461 15.2263 18.7833M18 20.2143C19.1568 20.2143 20.1759 19.6461 20.7737 18.7833M18 13.7857C19.1569 13.7857 20.1761 14.354 20.7738 15.2169M18 13.7857C16.8431 13.7857 15.8239 14.354 15.2262 15.2169M18 13.7857V12.5M22 14.4286L20.7738 15.2169M14.0004 19.5714L15.2263 18.7833M14 14.4286L15.2262 15.2169M21.9996 19.5714L20.7737 18.7833M20.7738 15.2169C21.1273 15.7271 21.3333 16.3403 21.3333 17C21.3333 17.6597 21.1272 18.273 20.7737 18.7833M15.2262 15.2169C14.8727 15.7271 14.6667 16.3403 14.6667 17C14.6667 17.6597 14.8728 18.273 15.2263 18.7833',
-        'stroke': 'currentColor',
+            'M18.2857 14.9087L18.75 13.5024M18.75 13.5024L19.2143 14.9087M19.2195 14.9087L18.75 13.5024L18.2814 14.9087M18.2857 19.5962L18.75 21.0024M18.75 21.0024L19.2143 19.5962M19.2195 19.5962L18.75 21.0024L18.2814 19.5962M20.5468 15.675L22 15.3778L21.0159 16.4869M21.0159 18.0187L22 19.1278L20.5468 18.8306M16.485 18.0187L15.5009 19.1278L16.9541 18.8306M16.9532 15.675L15.5 15.3778L16.4841 16.4869M21.0714 17.2524C21.0714 18.5469 20.0321 19.5962 18.75 19.5962C17.4679 19.5962 16.4286 18.5469 16.4286 17.2524C16.4286 15.958 17.4679 14.9087 18.75 14.9087C20.0321 14.9087 21.0714 15.958 21.0714 17.2524Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -137382,10 +137961,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2 5L8.91302 8.91697C11.4616 10.361 12.5384 10.361 15.087 8.91697L22 5',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137393,11 +137973,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M12 19.5C11.0345 19.5 10.0691 19.4878 9.09883 19.4634C5.95033 19.3843 4.37608 19.3448 3.24496 18.2094C2.11383 17.0739 2.08114 15.5412 2.01577 12.4756C1.99475 11.4899 1.99474 10.5101 2.01576 9.52438C2.08114 6.45885 2.11382 4.92608 3.24495 3.79065C4.37608 2.65521 5.95033 2.61566 9.09882 2.53656C11.0393 2.48781 12.9607 2.48781 14.9012 2.53657C18.0497 2.61568 19.6239 2.65523 20.7551 3.79066C21.8862 4.92609 21.9189 6.45886 21.9842 9.52439C21.9947 10.0172 22 10.0086 22 10.5',
-        'stroke': 'currentColor',
+            'M22 11.543V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H13.0076',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137405,10 +137985,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M16.5312 15.86V14.4523C16.5312 13.3741 17.4127 12.5 18.5 12.5C18.9887 12.5 19.4359 12.6766 19.7801 12.969M17.8438 21.5H19.1562C20.1777 21.5 20.6884 21.5 21.0749 21.2951C21.3802 21.1333 21.6302 20.8854 21.7934 20.5827C22 20.1993 22 19.6929 22 18.68C22 17.6671 22 17.1607 21.7934 16.7773C21.6302 16.4746 21.3802 16.2267 21.0749 16.0649C20.6884 15.86 20.1777 15.86 19.1562 15.86H17.8438C16.8223 15.86 16.3116 15.86 15.9251 16.0649C15.6198 16.2267 15.3698 16.4746 15.2066 16.7773C15 17.1607 15 17.6671 15 18.68C15 19.6929 15 20.1993 15.2066 20.5827C15.3698 20.8854 15.6198 21.1333 15.9251 21.2951C16.3116 21.5 16.8223 21.5 17.8438 21.5Z',
-        'stroke': 'currentColor',
+            'M17.1538 16.7812V15.375C17.1538 14.3395 17.9804 13.5 19 13.5C19.5514 13.5 20.0463 13.7455 20.3846 14.1348M17.8462 21H20.1538C21.0241 21 21.4593 21 21.7296 20.7254C22 20.4508 22 20.0089 22 19.125V18.6562C22 17.7724 22 17.3304 21.7296 17.0558C21.4593 16.7812 21.0241 16.7812 20.1538 16.7812H17.8462C16.9759 16.7812 16.5407 16.7812 16.2704 17.0558C16 17.3304 16 17.7724 16 18.6562V19.125C16 20.0089 16 20.4508 16.2704 20.7254C16.5407 21 16.9759 21 17.8462 21Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -137458,11 +138039,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13.5 19.4902C12.0328 19.5093 10.5713 19.5004 9.09883 19.4634C5.95033 19.3843 4.37608 19.3448 3.24496 18.2093C2.11383 17.0739 2.08114 15.5411 2.01577 12.4756C1.99475 11.4899 1.99474 10.51 2.01576 9.52435C2.08114 6.45882 2.11382 4.92605 3.24495 3.79062C4.37608 2.65518 5.95033 2.61563 9.09882 2.53653C11.0393 2.48778 12.9607 2.48778 14.9012 2.53654C18.0497 2.61565 19.6239 2.6552 20.7551 3.79063C21.8862 4.92606 21.9189 6.45883 21.9842 9.52436C21.9947 10.0172 22 10.5086 22 11',
-        'stroke': 'currentColor',
+            'M21.5 7L14.0518 10.5598C12.747 11.147 11.253 11.147 9.94818 10.5598L2.5 7',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137470,10 +138051,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2 5L8.91302 8.92462C11.4387 10.3585 12.5613 10.3585 15.087 8.92462L22 5',
-        'stroke': 'currentColor',
+            'M22 12.2265C22 12.1519 22 12.0764 22 12V10C22 6.70017 22 5.05025 20.9749 4.02513C19.9497 3 18.2998 3 15 3H9C5.70017 3 4.05025 3 3.02513 4.02513C2 5.05025 2 6.70017 2 10V12C2 15.2998 2 16.9497 3.02513 17.9749C4.05025 19 5.70017 19 9 19H14.3531',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -137481,11 +138063,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M16 16C16.4915 15.4943 17.7998 13.5 18.5 13.5M21 16C20.5085 15.4943 19.2002 13.5 18.5 13.5M18.5 13.5V21.5',
-        'stroke': 'currentColor',
+            'M16 16.5L16.8787 15.5765C17.8787 14.5255 18.3787 14 19 14C19.6213 14 20.1213 14.5255 21.1213 15.5765L22 16.5M19 21L19 14.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -138835,35 +139417,35 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M5.25345 4.19584L4.02558 4.90813C3.03739 5.48137 2.54329 5.768 2.27164 6.24483C2 6.72165 2 7.30233 2 8.46368V16.6283C2 18.1542 2 18.9172 2.34226 19.3418C2.57001 19.6244 2.88916 19.8143 3.242 19.8773C3.77226 19.9719 4.42148 19.5953 5.71987 18.8421C6.60156 18.3306 7.45011 17.7994 8.50487 17.9435C8.98466 18.009 9.44231 18.2366 10.3576 18.6917L14.1715 20.588C14.9964 20.9982 15.004 21 15.9214 21H18C19.8856 21 20.8284 21 21.4142 20.4013C22 19.8026 22 18.8389 22 16.9117V10.1715C22 8.24423 22 7.2806 21.4142 6.68188C20.8284 6.08316 19.8856 6.08316 18 6.08316H15.9214C15.004 6.08316 14.9964 6.08139 14.1715 5.6712L10.8399 4.01463C9.44884 3.32297 8.75332 2.97714 8.01238 3.00117C7.27143 3.02521 6.59877 3.41542 5.25345 4.19584Z',
-        'stroke': 'currentColor',
+            'M4.02558 4.90813L5.25345 4.19584C6.59877 3.41542 7.27143 3.02521 8.01238 3.00117C8.75332 2.97714 9.44884 3.32297 10.8399 4.01463L14.1715 5.6712C14.9964 6.08139 15.004 6.08316 15.9214 6.08316H18C19.8856 6.08316 20.8284 6.08316 21.4142 6.68188C22 7.2806 22 8.24423 22 10.1715V16.9117C22 18.8389 22 19.8026 21.4142 20.4013C20.8284 21 19.8856 21 18 21H15.9214C15.004 21 14.9964 20.9982 14.1715 20.588L10.3576 18.6917C9.44231 18.2366 8.98466 18.009 8.50487 17.9435C7.45011 17.7994 6.60156 18.3306 5.71987 18.8421C4.42148 19.5953 3.77226 19.9719 3.242 19.8773C2.88916 19.8143 2.57001 19.6244 2.34226 19.3418C2 18.9172 2 18.1542 2 16.6283V8.46368C2 7.30233 2 6.72165 2.27164 6.24483C2.54329 5.768 3.03739 5.48137 4.02558 4.90813Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 6.5V20.5',
-        'stroke': 'currentColor',
+        'd':
+            'M15 6.5V6.9375M15 20.5V20.0625M15 9.5625V10.4375M15 13.0625V13.9375M15 16.5625V17.4375',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'strokeDasharray': '1 3'
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M8 3.5V17.5',
-        'stroke': 'currentColor',
+        'd':
+            'M8 3.5V3.9375M8 17.5V17.0625M8 6.5625V7.4375M8 10.0625V10.9375M8 13.5625V14.4375',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'strokeDasharray': '1 3'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -143176,10 +143758,10 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M7.47017 20.3687C5.60194 19.362 4.34478 20.2979 3.23609 20.4658C3.0679 20.4913 2.90041 20.4302 2.78013 20.31C2.59757 20.1274 2.56283 19.8451 2.66367 19.6074C3.09882 18.5818 3.49837 16.6382 2.95357 15',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -143187,12 +143769,8 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M2.52209 11C3.02179 6.22333 7.06112 2.5 11.9701 2.5C17.2168 2.5 21.4701 6.75329 21.4701 12C21.4701 17.2467 17.2168 21.5 11.9701 21.5',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round',
-        'strokeDasharray': '3 3'
+            'M1.77617 10.922C1.73307 11.3339 2.0321 11.7028 2.44406 11.7459C2.85603 11.789 3.22493 11.49 3.26802 11.078L2.52209 11L1.77617 10.922ZM11.9701 20.75C11.5559 20.75 11.2201 21.0858 11.2201 21.5C11.2201 21.9142 11.5559 22.25 11.9701 22.25V21.5V20.75ZM3.57972 9.50847C3.69745 9.11134 3.47096 8.69396 3.07383 8.57623C2.6767 8.4585 2.25932 8.68499 2.14158 9.08212L2.86065 9.2953L3.57972 9.50847ZM3.84088 5.75595C3.58834 6.08428 3.64978 6.55516 3.97811 6.8077C4.30643 7.06023 4.77732 6.99879 5.02985 6.67047L4.43536 6.21321L3.84088 5.75595ZM7.40024 4.53658C7.75327 4.31992 7.86382 3.85809 7.64716 3.50506C7.4305 3.15203 6.96867 3.04148 6.61564 3.25814L7.00794 3.89736L7.40024 4.53658ZM10.1033 1.91973C9.69589 1.99473 9.42645 2.38576 9.50145 2.79313C9.57645 3.2005 9.96748 3.46994 10.3749 3.39494L10.2391 2.65733L10.1033 1.91973ZM13.6786 3.41656C14.0849 3.49695 14.4795 3.23271 14.5599 2.82638C14.6403 2.42004 14.376 2.02547 13.9697 1.94508L13.8241 2.68082L13.6786 3.41656ZM17.6657 3.4769C17.3215 3.24647 16.8556 3.33869 16.6252 3.68289C16.3948 4.02709 16.487 4.49292 16.8312 4.72336L17.2484 4.10013L17.6657 3.4769ZM19.2467 7.13889C19.4772 7.48309 19.943 7.57531 20.2872 7.34488C20.6314 7.11444 20.7236 6.64861 20.4932 6.30441L19.87 6.72165L19.2467 7.13889ZM22.025 10.0004C21.9446 9.59407 21.5501 9.32983 21.1437 9.41022C20.7374 9.49061 20.4731 9.88517 20.5535 10.2915L21.2893 10.146L22.025 10.0004ZM20.5535 13.7085C20.4731 14.1148 20.7374 14.5094 21.1437 14.5898C21.5501 14.6702 21.9446 14.4059 22.025 13.9996L21.2893 13.854L20.5535 13.7085ZM20.4932 17.6956C20.7236 17.3514 20.6314 16.8856 20.2872 16.6551C19.943 16.4247 19.4772 16.5169 19.2467 16.8611L19.87 17.2783L20.4932 17.6956ZM16.8312 19.2766C16.487 19.5071 16.3948 19.9729 16.6252 20.3171C16.8556 20.6613 17.3215 20.7535 17.6657 20.5231L17.2484 19.8999L16.8312 19.2766ZM13.9697 22.0549C14.376 21.9745 14.6403 21.58 14.5599 21.1736C14.4795 20.7673 14.0849 20.503 13.6786 20.5834L13.8241 21.3192L13.9697 22.0549ZM2.52209 11L3.26802 11.078C3.32447 10.5385 3.4299 10.0138 3.57972 9.50847L2.86065 9.2953L2.14158 9.08212C1.96582 9.67499 1.84227 10.2901 1.77617 10.922L2.52209 11ZM4.43536 6.21321L5.02985 6.67047C5.68189 5.82275 6.48568 5.09786 7.40024 4.53658L7.00794 3.89736L6.61564 3.25814C5.5446 3.91546 4.60394 4.76389 3.84088 5.75595L4.43536 6.21321ZM10.2391 2.65733L10.3749 3.39494C10.8916 3.29981 11.4247 3.25 11.9701 3.25V2.5V1.75C11.3331 1.75 10.7091 1.80819 10.1033 1.91973L10.2391 2.65733ZM11.9701 2.5V3.25C12.5554 3.25 13.1266 3.30737 13.6786 3.41656L13.8241 2.68082L13.9697 1.94508C13.3224 1.81702 12.6537 1.75 11.9701 1.75V2.5ZM17.2484 4.10013L16.8312 4.72336C17.7857 5.36239 18.6077 6.18437 19.2467 7.13889L19.87 6.72165L20.4932 6.30441C19.7451 5.18696 18.7831 4.22502 17.6657 3.4769L17.2484 4.10013ZM21.2893 10.146L20.5535 10.2915C20.6627 10.8435 20.7201 11.4147 20.7201 12H21.4701H22.2201C22.2201 11.3164 22.1531 10.6477 22.025 10.0004L21.2893 10.146ZM21.4701 12H20.7201C20.7201 12.5853 20.6627 13.1565 20.5535 13.7085L21.2893 13.854L22.025 13.9996C22.1531 13.3523 22.2201 12.6836 22.2201 12H21.4701ZM19.87 17.2783L19.2467 16.8611C18.6077 17.8156 17.7857 18.6376 16.8312 19.2766L17.2484 19.8999L17.6657 20.5231C18.7831 19.775 19.7451 18.813 20.4932 17.6956L19.87 17.2783ZM13.8241 21.3192L13.6786 20.5834C13.1266 20.6926 12.5554 20.75 11.9701 20.75V21.5V22.25C12.6537 22.25 13.3224 22.183 13.9697 22.0549L13.8241 21.3192Z',
+        'fill': 'currentColor'
       }
     ],
   ];
@@ -146186,11 +146764,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M10.9712 21.9985H8.01002M18.025 10.0815V8.0386L15.7395 5.21499C15.591 5.03156 15.5122 4.80151 15.517 4.56556L15.5379 3.53212C15.5549 2.69196 14.8785 2.00171 14.0382 2.00171H6.48688C5.65846 2.00171 4.98688 2.67328 4.98688 3.50171V4.94586L2.56347 7.45745C2.20374 7.83026 2.00272 8.32811 2.00272 8.84618V19.9985C2.00272 21.103 2.89814 21.9985 4.00271 21.9985H8.00185H8.01002M18.025 8.0386H7.83972M5.02585 4.94586L7.44927 7.45745C7.6141 7.62827 7.74561 7.82535 7.83972 8.0386M8.01002 21.9985V8.84617C8.01002 8.56549 7.95101 8.29075 7.83972 8.0386',
-        'stroke': 'currentColor',
+            'M18.0251 10.0815V8.0386L15.7395 5.21499C15.591 5.03156 15.5122 4.80151 15.517 4.56556L15.5379 3.53212C15.555 2.69196 14.8786 2.00171 14.0382 2.00171H6.48691C5.65849 2.00171 4.98691 2.67328 4.98691 3.50171V4.94586L2.5635 7.45745C2.20377 7.83026 2.00275 8.32811 2.00275 8.84618V19.9985C2.00275 21.103 2.89817 21.9985 4.00274 21.9985H8.00189H8.01005M18.0251 8.0386H7.83975M8.01005 21.9985V8.84617C8.01005 8.56549 7.95104 8.29075 7.83975 8.0386C7.74564 7.82535 7.61413 7.62827 7.4493 7.45745L5.02588 4.94586M10.9712 21.9985H8.01005',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -146198,10 +146776,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.2479 18.5748C12.5939 17.9209 13.2566 16.1982 14.7282 14.7271C16.1997 13.2559 17.9229 12.5933 18.577 13.2472M13.2479 18.5748C13.2479 19.1667 13.603 20.1137 14.1361 20.6466C15.9347 22.4447 18.8507 22.4447 20.6493 20.6466C22.4479 18.8485 22.4479 15.9332 20.6493 14.1351C20.1163 13.6022 19.169 13.2472 18.577 13.2472M13.2479 18.5748C13.8115 19.1382 15.1689 18.7241 16.4752 17.6575M18.577 13.2472C19.2309 13.901 18.5683 15.6237 17.0967 17.0949C16.8931 17.2983 16.6849 17.4863 16.4752 17.6575M16.4752 17.6575C16.5836 18.3579 16.8006 19.1667 17.9848 19.7587',
-        'stroke': 'currentColor',
+            'M13.248 18.5748C12.5939 17.9209 13.2567 16.1982 14.7283 14.7271C16.1998 13.2559 17.9229 12.5933 18.577 13.2472M13.248 18.5748C13.248 19.1667 13.6031 20.1137 14.1361 20.6466C15.9347 22.4447 18.8508 22.4447 20.6493 20.6466C22.4479 18.8485 22.4479 15.9332 20.6493 14.1351C20.1163 13.6022 19.169 13.2472 18.577 13.2472M13.248 18.5748C13.8115 19.1382 15.169 18.7241 16.4752 17.6575M18.577 13.2472C19.231 13.901 18.5683 15.6237 17.0967 17.0949C16.8931 17.2983 16.6849 17.4863 16.4752 17.6575M16.4752 17.6575C16.5837 18.3579 16.8006 19.1667 17.9848 19.7587',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -155408,45 +155986,6 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
-  /// JSON structure for the 'strokeRoundedMp301' icon.
-  static const List<List<dynamic>> strokeRoundedMp301 = [
-    [
-      'path',
-      {
-        'key': '0',
-        'd':
-            'M10.8473 22V19M10.8473 19V17.2C10.8473 16.6343 10.8473 16.3515 11.0078 16.1757C11.1682 16 11.4265 16 11.943 16H12.6734C13.4299 16 14.043 16.6716 14.043 17.5C14.043 18.3284 13.4299 19 12.6734 19H10.8473ZM3.5 22L3.87884 16.7201C3.91097 16.2722 3.92704 16.0483 4.04552 16.0065C4.164 15.9647 4.28534 16.1401 4.52801 16.4911L5.49569 17.8905C5.6273 18.0808 5.69311 18.176 5.78088 18.176C5.86865 18.176 5.93446 18.0808 6.06607 17.8905L7.03429 16.4903C7.27676 16.1396 7.398 15.9643 7.51645 16.0061C7.6349 16.0478 7.65108 16.2715 7.68344 16.719L8.06532 22M16.8477 17.1179C16.9456 16.3326 17.5874 16 18.2569 16H19.0681C19.7377 16 20.3795 16.3326 20.4773 17.1179C20.5076 17.3608 20.5076 17.6392 20.4773 17.8821C20.3966 18.5297 19.8563 19 19.2709 19M16.8477 20.8821C16.9456 21.6674 17.5874 22 18.2569 22L19.0681 22C19.7377 22 20.3795 21.6674 20.4773 20.8821C20.5076 20.6392 20.5076 20.3608 20.4773 20.1179C20.3966 19.4703 19.8563 19 19.2709 19M19.2709 19H19.1985',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '1',
-        'd':
-            'M3.5 13V12.1963C3.5 9.22892 3.5 7.74523 3.96894 6.56024C4.72281 4.65521 6.31714 3.15255 8.33836 2.44201C9.59563 2.00003 11.1698 2.00003 14.3182 2.00003C16.1173 2.00003 17.0168 2.00003 17.7352 2.25259C18.8902 2.65861 19.8012 3.51728 20.232 4.60587C20.5 5.283 20.5 6.13082 20.5 7.82646V12.0142V13',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M3.5 12C3.5 10.1591 4.99238 8.66667 6.83333 8.66667C7.49912 8.66667 8.28404 8.78333 8.93137 8.60988C9.50652 8.45576 9.95576 8.00652 10.1099 7.43136C10.2833 6.78404 10.1667 5.99912 10.1667 5.33333C10.1667 3.49238 11.6591 2 13.5 2',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-  ];
-
   /// JSON structure for the 'strokeRoundedMp302' icon.
   static const List<List<dynamic>> strokeRoundedMp302 = [
     [
@@ -155523,6 +156062,34 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M18 14V15.5C18 16.0523 18.4477 16.5 19 16.5H21M21 16.5V14M21 16.5V19M7 19V14L9 17L11 14V19M13 19V17M13 17V14H14.5C15.3284 14 16 14.6716 16 15.5C16 16.3284 15.3284 17 14.5 17H13Z',
+        'stroke': 'currentColor',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedMp301' icon.
+  static const List<List<dynamic>> strokeRoundedMp301 = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M20 12.999V10.6559C20 9.83838 20 9.42963 19.8478 9.06208C19.6955 8.69454 19.4065 8.40551 18.8284 7.82745L14.0919 3.09091C13.593 2.59202 13.3436 2.34258 13.0345 2.19477C12.9702 2.16403 12.9044 2.13674 12.8372 2.11303C12.5141 1.99902 12.1614 1.99902 11.4558 1.99902C8.21082 1.99902 6.58831 1.99902 5.48933 2.8851C5.26731 3.0641 5.06508 3.26634 4.88607 3.48835C4 4.58733 4 6.20984 4 9.45487V12.999M13 2.49902V2.99902C13 5.82745 13 7.24166 13.8787 8.12034C14.7574 8.99902 16.1716 8.99902 19 8.99902H19.5',
+        'stroke': 'currentColor',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M16.5 17.001C16.5 16.4487 16.9477 16.001 17.5 16.001H19C19.5523 16.001 20 16.4487 20 17.001V18.001C20 18.5533 19.5523 19.001 19 19.001M18 19.001H19M4 22.001V16.001L6 19.001L8 16.001V22.001M10.5 22.001V19.501M10.5 19.501V16.001H12.25C13.2165 16.001 14 16.7845 14 17.751C14 18.7175 13.2165 19.501 12.25 19.501H10.5ZM19 19.001C19.5523 19.001 20 19.4487 20 20.001V21.001C20 21.5533 19.5523 22.001 19 22.001H17.5C16.9477 22.001 16.5 21.5533 16.5 21.001',
         'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
@@ -156700,10 +157267,10 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -156711,22 +157278,23 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M13.6929 7.47664L10.9605 8.60175C10.1362 8.94115 9.72411 9.11084 9.41748 9.41748C9.11084 9.72411 8.94115 10.1362 8.60175 10.9605L7.47664 13.6929C6.63274 15.7424 6.21079 16.7671 6.72185 17.2782C7.2329 17.7892 8.25764 17.3673 10.3071 16.5234L13.0395 15.3982C13.8638 15.0589 14.2759 14.8892 14.5825 14.5825C14.8892 14.2759 15.0589 13.8638 15.3982 13.0395L16.5234 10.3071C17.3673 8.25764 17.7892 7.2329 17.2782 6.72185C16.7671 6.21079 15.7424 6.63274 13.6929 7.47664Z',
-        'stroke': 'currentColor',
+            'M11.055 8.91068L13.539 7.88785C15.4021 7.12067 16.3337 6.73708 16.7983 7.20168C17.2629 7.66627 16.8793 8.59785 16.1121 10.461L15.0893 12.945C14.7808 13.6943 14.6265 14.069 14.3477 14.3477C14.069 14.6265 13.6943 14.7808 12.945 15.0893L10.461 16.1121C8.59785 16.8793 7.66627 17.2629 7.20168 16.7983C6.73708 16.3337 7.12067 15.4021 7.88785 13.539L8.91068 11.055C9.21922 10.3057 9.37349 9.93101 9.65225 9.65225C9.93101 9.37349 10.3057 9.21922 11.055 8.91068Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '2',
-        'd': 'M12 12V12.01',
-        'stroke': 'currentColor',
-        'strokeWidth': '2',
+        'd':
+            'M12.1348 12H12.0098M12.2598 12C12.2598 12.1381 12.1478 12.25 12.0098 12.25C11.8717 12.25 11.7598 12.1381 11.7598 12C11.7598 11.8619 11.8717 11.75 12.0098 11.75C12.1478 11.75 12.2598 11.8619 12.2598 12Z',
+        'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -162518,11 +163086,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12 22C11.1818 22 10.4002 21.6646 8.83693 20.9939C4.94564 19.3243 3 18.4895 3 17.0853L3 7.7475M12 22C12.8182 22 13.5998 21.6646 15.1631 20.9939C19.0544 19.3243 21 18.4895 21 17.0853V7.7475M12 22L12 12.1707M21 7.7475C21 8.35125 20.1984 8.7325 18.5953 9.495L15.6741 10.8844C13.8712 11.7419 12.9697 12.1707 12 12.1707M21 7.7475C21 7.14376 20.1984 6.7625 18.5953 6M3 7.7475C3 8.35125 3.80157 8.7325 5.40472 9.495L8.32592 10.8844C10.1288 11.7419 11.0303 12.1707 12 12.1707M3 7.7475C3 7.14376 3.80157 6.7625 5.40472 6M6.33203 13.311L8.32591 14.2594',
-        'stroke': 'currentColor',
+            'M12 22C11.1818 22 10.4002 21.6646 8.83693 20.9939C4.94564 19.3243 3 18.4895 3 17.0853L3 7.7475M12 22C12.8182 22 13.5998 21.6646 15.1631 20.9939C19.0544 19.3243 21 18.4895 21 17.0853V7.7475M12 22L12 12.1707M21 7.7475C21 8.35125 20.1984 8.7325 18.5953 9.495L15.6741 10.8844C13.8712 11.7419 12.9697 12.1707 12 12.1707M21 7.7475C21 7.14376 20.1984 6.7625 18.5953 6M3 7.7475C3 8.35125 3.80157 8.7325 5.40471 9.495L5.40472 9.495L8.32592 10.8844L8.32594 10.8844C10.1288 11.7419 11.0303 12.1707 12 12.1707M3 7.7475C3 7.14376 3.80157 6.7625 5.40472 6M6.33203 13.311L8.32591 14.2594',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -162530,9 +163098,9 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M12 2V4M16 3L14.5 5M8 3L9.5 5',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164231,22 +164799,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
-        'stroke': 'currentColor',
+            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M9 3V21',
-        'stroke': 'currentColor',
+        'd': 'M9 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164258,22 +164826,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M21 11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11Z',
-        'stroke': 'currentColor',
+            'M11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M9 3V21',
-        'stroke': 'currentColor',
+        'd': 'M9 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -164282,10 +164850,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M14 9L15.1082 9.87868C16.3694 10.8787 17 11.3787 17 12C17 12.6213 16.3694 13.1213 15.1082 14.1213L14 15',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164297,22 +164865,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
-        'stroke': 'currentColor',
+            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M9 3V4M9 7V8M9 11.5V12.5M9 16V17M9 21V20',
-        'stroke': 'currentColor',
+        'd': 'M9 3.5V4M9 7V8M9 11.5V12.5M9 16V17M9 20.5V20',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164324,22 +164892,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M21 11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11Z',
-        'stroke': 'currentColor',
+            'M11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M9 3V21',
-        'stroke': 'currentColor',
+        'd': 'M9 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -164348,10 +164916,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M16 9L14.8918 9.87868C13.6306 10.8787 13 11.3787 13 12C13 12.6213 13.6306 13.1213 14.8918 14.1213L16 15',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164401,22 +164969,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
-        'stroke': 'currentColor',
+            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 3V21',
-        'stroke': 'currentColor',
+        'd': 'M15 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164428,22 +164996,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M3 11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11Z',
-        'stroke': 'currentColor',
+            'M13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 3V21',
-        'stroke': 'currentColor',
+        'd': 'M15 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -164452,10 +165020,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M8 9L9.10819 9.87868C10.3694 10.8787 11 11.3787 11 12C11 12.6213 10.3694 13.1213 9.10819 14.1213L8 15',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164467,22 +165035,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
-        'stroke': 'currentColor',
+            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 3V4M15 7V8M15 11.5V12.5M15 16V17M15 21V20',
-        'stroke': 'currentColor',
+        'd': 'M15 3.5V4M15 7V8M15 11.5V12.5M15 16V17M15 20.5V20',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -164494,22 +165062,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M3 11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11Z',
-        'stroke': 'currentColor',
+            'M13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 3V21',
-        'stroke': 'currentColor',
+        'd': 'M15 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -164518,10 +165086,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M10 9L8.89181 9.87868C7.6306 10.8787 7 11.3787 7 12C7 12.6213 7.6306 13.1213 8.89181 14.1213L10 15',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -171095,14 +171663,12 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'fillRule': 'evenodd',
-        'clipRule': 'evenodd',
         'd':
-            'M7.40612 8.14474C7.95105 8.29843 8.22351 8.37527 8.41603 8.35777C8.88701 8.31496 9.2645 7.96241 9.32511 7.50877C9.34989 7.32334 9.28175 7.06427 9.14547 6.54614L8.5752 4.37793C8.53914 4.24085 8.52112 4.17231 8.51355 4.12304C8.41353 3.47137 8.99451 2.91221 9.66799 3.01195C9.71891 3.01949 9.78971 3.03724 9.93131 3.07274C10.127 3.1218 10.2249 3.14633 10.3183 3.1735C11.4752 3.51003 12.4694 4.23566 13.1213 5.21922C13.1739 5.29862 13.2251 5.38289 13.3276 5.55143L15.693 9.44276C16.0435 10.0194 16.2187 10.3077 16.4741 10.5199C16.5235 10.5609 16.5748 10.5995 16.628 10.6358C16.9033 10.8232 17.2353 10.9168 17.8994 11.1041L19.4563 11.5432C19.7903 11.6374 19.9573 11.6845 20.1025 11.7417C21.1408 12.1508 21.8615 13.0799 21.9769 14.1583C21.9931 14.3091 21.9931 14.4773 21.9931 14.8137C21.9931 15.0007 21.9931 15.0942 21.982 15.1661C21.9005 15.6937 21.3971 16.061 20.8501 15.9921C20.7756 15.9827 20.6826 15.957 20.4966 15.9057L6.36649 12.0093C4.23725 11.4221 3.17263 11.1285 2.56143 10.3571C2.50418 10.2848 2.45044 10.21 2.40038 10.133C1.8659 9.30996 1.95278 8.2428 2.12653 6.10847L2.19924 5.21531C2.22138 4.94334 2.23245 4.80735 2.26448 4.7055C2.40861 4.24727 2.87453 3.95722 3.36559 4.02003C3.47472 4.03398 3.60733 4.08053 3.87255 4.17361C4.12159 4.26103 4.24612 4.30473 4.35681 4.3592C4.84183 4.59787 5.20703 5.01532 5.37005 5.51738C5.40725 5.63195 5.43118 5.75794 5.47904 6.00991L5.49866 6.11318C5.57037 6.49069 5.60623 6.67944 5.67186 6.84625C5.85186 7.30378 6.20262 7.67949 6.65497 7.89928C6.8199 7.97942 7.0153 8.03452 7.40612 8.14474Z',
-        'stroke': 'currentColor',
+            'M5.49866 6.11318L5.47904 6.00991C5.43118 5.75794 5.40725 5.63195 5.37005 5.51738C5.20703 5.01532 4.84183 4.59787 4.35681 4.3592C4.24612 4.30473 4.12159 4.26103 3.87255 4.17361C3.60733 4.08053 3.47472 4.03398 3.36559 4.02003C2.87453 3.95722 2.40861 4.24727 2.26448 4.7055C2.23245 4.80735 2.22138 4.94334 2.19924 5.21531L2.12653 6.10847C1.95278 8.2428 1.8659 9.30996 2.40038 10.133C2.45044 10.21 2.50418 10.2848 2.56143 10.3571C3.17263 11.1285 4.23725 11.4221 6.36649 12.0093L20.4966 15.9057C20.6826 15.957 20.7756 15.9827 20.8501 15.9921C21.3971 16.061 21.9005 15.6937 21.982 15.1661C21.9931 15.0942 21.9931 15.0007 21.9931 14.8137C21.9931 14.4773 21.9931 14.3091 21.9769 14.1583C21.8615 13.0799 21.1408 12.1508 20.1025 11.7417C19.9573 11.6845 19.7903 11.6374 19.4563 11.5432L17.8994 11.1041C17.2353 10.9168 16.9033 10.8232 16.628 10.6358C16.5748 10.5995 16.5235 10.5609 16.4741 10.5199C16.2187 10.3077 16.0435 10.0194 15.693 9.44276L13.3276 5.55143C13.2251 5.38289 13.1739 5.29862 13.1213 5.21922C12.4694 4.23566 11.4752 3.51003 10.3183 3.1735C10.2249 3.14633 10.127 3.1218 9.93131 3.07274C9.78971 3.03724 9.71891 3.01949 9.66799 3.01195C8.99451 2.91221 8.41353 3.47137 8.51355 4.12304C8.52112 4.17231 8.53914 4.24085 8.5752 4.37793L9.14547 6.54614C9.28175 7.06427 9.34989 7.32334 9.32511 7.50877C9.2645 7.96241 8.88701 8.31496 8.41603 8.35777C8.22351 8.37527 7.95105 8.29843 7.40612 8.14474C7.0153 8.03452 6.8199 7.97942 6.65497 7.89928C6.20262 7.67949 5.85186 7.30378 5.67186 6.84625C5.60623 6.67944 5.57037 6.49069 5.49866 6.11318Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -171110,10 +171676,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M20.4931 21.0005H3.99307',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -171125,24 +171691,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd': 'M20.4922 19.5H3.99219',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'fillRule': 'evenodd',
-        'clipRule': 'evenodd',
         'd':
-            'M7.71721 10.7095C8.17124 10.452 8.39826 10.3233 8.51061 10.1826C8.78548 9.83824 8.79282 9.34147 8.52829 8.98626C8.42016 8.84107 8.20287 8.70686 7.76829 8.43844L5.94973 7.31521C5.83475 7.2442 5.77727 7.2087 5.73942 7.17957C5.23883 6.79429 5.23903 6.01824 5.73981 5.63751C5.77767 5.60872 5.83518 5.57374 5.95018 5.50377C6.10914 5.40706 6.18862 5.35871 6.26699 5.31516C7.2378 4.77574 8.36416 4.61494 9.44248 4.8618C9.52954 4.88173 9.61894 4.90597 9.79776 4.95446L13.9264 6.07387C14.5382 6.23975 14.8441 6.32269 15.1506 6.29928C15.2099 6.29475 15.2688 6.28727 15.3274 6.27685C15.6302 6.22295 15.9069 6.06609 16.4602 5.75238L17.7574 5.01689C18.0356 4.85912 18.1748 4.78024 18.3066 4.72294C19.2496 4.3131 20.3358 4.47623 21.1319 5.14725C21.2432 5.24106 21.3558 5.35774 21.5809 5.59111C21.7061 5.72086 21.7687 5.78574 21.8096 5.84299C22.1102 6.26343 22.0316 6.85459 21.6329 7.17222C21.5786 7.21547 21.5015 7.25981 21.3473 7.34849L9.63351 14.085C7.86837 15.1002 6.9858 15.6077 6.07562 15.4808C5.99037 15.469 5.90569 15.453 5.82184 15.4329C4.92661 15.219 4.26841 14.4207 2.95201 12.8239L2.40113 12.1557C2.23338 11.9522 2.14951 11.8505 2.10199 11.7584C1.88821 11.3442 1.99436 10.8317 2.35285 10.5472C2.43253 10.484 2.54914 10.4277 2.78235 10.3151C3.00135 10.2094 3.11085 10.1565 3.21864 10.1204C3.69094 9.96191 4.20567 10.0075 4.64672 10.2469C4.74737 10.3016 4.84711 10.373 5.04658 10.5158L5.12834 10.5744C5.4272 10.7884 5.57663 10.8953 5.73056 10.9672C6.15275 11.1644 6.63024 11.1907 7.06885 11.041C7.22877 10.9864 7.39158 10.8941 7.71721 10.7095Z',
-        'stroke': 'currentColor',
+            'M5.12834 10.5744L5.04658 10.5158C4.84711 10.373 4.74737 10.3016 4.64672 10.2469C4.20567 10.0075 3.69094 9.96191 3.21864 10.1204C3.11085 10.1565 3.00135 10.2094 2.78235 10.3151C2.54914 10.4277 2.43253 10.484 2.35285 10.5472C1.99436 10.8317 1.88821 11.3442 2.10199 11.7584C2.14951 11.8505 2.23338 11.9522 2.40113 12.1557L2.95201 12.8239C4.26841 14.4207 4.92661 15.219 5.82184 15.4329C5.90569 15.453 5.99037 15.469 6.07562 15.4808C6.9858 15.6077 7.86837 15.1002 9.63351 14.085L21.3473 7.34849C21.5015 7.25981 21.5786 7.21547 21.6329 7.17222C22.0316 6.85459 22.1102 6.26343 21.8096 5.84299C21.7687 5.78574 21.7061 5.72086 21.5809 5.59111C21.3558 5.35774 21.2432 5.24106 21.1319 5.14725C20.3358 4.47623 19.2496 4.3131 18.3066 4.72294C18.1748 4.78024 18.0356 4.85912 17.7574 5.01689L16.4602 5.75238C15.9069 6.06609 15.6302 6.22295 15.3274 6.27685C15.2688 6.28727 15.2099 6.29475 15.1506 6.29928C14.8441 6.32269 14.5382 6.23975 13.9264 6.07387L9.79776 4.95446C9.61894 4.90597 9.52954 4.88173 9.44248 4.8618C8.36416 4.61494 7.2378 4.77574 6.26699 5.31516C6.18862 5.35871 6.10914 5.40706 5.95018 5.50377C5.83518 5.57374 5.77767 5.60872 5.73981 5.63751C5.23903 6.01824 5.23883 6.79429 5.73942 7.17957C5.77727 7.2087 5.83475 7.2442 5.94973 7.31521L7.76829 8.43844C8.20287 8.70686 8.42016 8.84107 8.52829 8.98626C8.79282 9.34147 8.78548 9.83824 8.51061 10.1826C8.39826 10.3233 8.17124 10.452 7.71721 10.7095C7.39158 10.8941 7.22877 10.9864 7.06885 11.041C6.63024 11.1907 6.15275 11.1644 5.73056 10.9672C5.57663 10.8953 5.4272 10.7884 5.12834 10.5744Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -175992,6 +176556,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedPrinter3d' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dPrinter instead.')
   static const List<List<dynamic>> strokeRoundedPrinter3d = [
     [
       'path',
@@ -182794,7 +183360,7 @@ class HugeIconsStrokeRounded {
       'path',
       {
         'key': '0',
-        'd': 'M19.002 12L5.00001 12',
+        'd': 'M20.001 12L4.00104 12',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
@@ -184052,6 +184618,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedRestaurant03' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedRestaurant02 instead.')
   static const List<List<dynamic>> strokeRoundedRestaurant03 = [
     [
       'path',
@@ -192977,6 +193545,81 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
+  /// JSON structure for the 'strokeRoundedSearchCarLocation' icon.
+  static const List<List<dynamic>> strokeRoundedSearchCarLocation = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M9 17H5V17.5C5 18.3284 4.32843 19 3.5 19C2.67157 19 2 18.3284 2 17.5V14.5C2 13.241 2.59278 12.0554 3.6 11.3L4 11H13',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M4 11L4.21723 10.2759C4.83516 8.21613 5.14413 7.18624 5.9413 6.59312C6.73847 6 7.81371 6 9.96418 6H10.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd': 'M4 11L2.5 9.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M20 20L22 22M20.5 17.25C20.5 19.0449 19.0449 20.5 17.25 20.5C15.4551 20.5 14 19.0449 14 17.25C14 15.4551 15.4551 14 17.25 14C19.0449 14 20.5 15.4551 20.5 17.25Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M20 5C20 7.5 17 10 17 10C17 10 14 7.5 14 5C14 3.34315 15.3431 2 17 2C18.6569 2 20 3.34315 20 5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd':
+            'M6 13.875V14M6.25 14C6.25 14.1381 6.13807 14.25 6 14.25C5.86193 14.25 5.75 14.1381 5.75 14C5.75 13.8619 5.86193 13.75 6 13.75C6.13807 13.75 6.25 13.8619 6.25 14Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
   /// JSON structure for the 'strokeRoundedSearchCheck' icon.
   static const List<List<dynamic>> strokeRoundedSearchCheck = [
     [
@@ -193269,6 +193912,58 @@ class HugeIconsStrokeRounded {
     ],
   ];
 
+  /// JSON structure for the 'strokeRoundedSearchLoads' icon.
+  static const List<List<dynamic>> strokeRoundedSearchLoads = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M11 19C11 20.1046 10.1046 21 9 21C7.89543 21 7 20.1046 7 19C7 17.8954 7.89543 17 9 17C10.1046 17 11 17.8954 11 19Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M19 19C19 20.1046 18.1046 21 17 21C15.8954 21 15 20.1046 15 19C15 17.8954 15.8954 17 17 17C18.1046 17 19 17.8954 19 19Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M11 19H15M7 19H5.65685C4.83935 19 4.4306 19 4.06306 18.8478C3.69552 18.6955 3.40649 18.4065 2.82843 17.8284L2 17M19 19C19.9319 19 20.3978 19 20.7654 18.8478C21.2554 18.6448 21.6448 18.2554 21.8478 17.7654C22 17.3978 22 16.9319 22 16',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M15 10L18 13M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+  ];
+
   /// JSON structure for the 'strokeRoundedSearchMinus' icon.
   static const List<List<dynamic>> strokeRoundedSearchMinus = [
     [
@@ -193434,6 +194129,70 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedSearchTruck' icon.
+  static const List<List<dynamic>> strokeRoundedSearchTruck = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M10 17.5C10 18.8807 8.88071 20 7.5 20C6.11929 20 5 18.8807 5 17.5C5 16.1193 6.11929 15 7.5 15C8.88071 15 10 16.1193 10 17.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M13 8V5H9.81025C8.42833 5 7.73737 5 7.13266 5.28323C6.52795 5.56646 6.0856 6.09727 5.20092 7.15889L3.39067 9.33119C2.70247 10.157 2.35837 10.57 2.17919 11.0649C2 11.5598 2 12.0973 2 13.1723V14.5C2 15.4319 2 15.8978 2.15224 16.2654C2.35523 16.7554 2.74458 17.1448 3.23463 17.3478C3.60218 17.5 4.06812 17.5 5 17.5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M13 9.5V5C13 4.53501 13 4.30252 13.0511 4.11177C13.1898 3.59413 13.5941 3.18981 14.1118 3.05111C14.3025 3 14.535 3 15 3',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M2.5 11H5C6.88562 11 7.82843 11 8.41421 10.4142C9 9.82843 9 8.88562 9 7V5',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd':
+            'M19 18.0002L22 21M20 15.5C20 17.433 18.433 19 16.5 19C14.567 19 13 17.433 13 15.5C13 13.567 14.567 12 16.5 12C18.433 12 20 13.567 20 15.5Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -197324,9 +198083,9 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M20.9561 12C20.9799 11.7332 20.9922 11.461 20.9922 11.1833V8.28029C20.9922 6.64029 20.9922 5.82028 20.5881 5.28529C20.184 4.75029 19.2703 4.49056 17.4429 3.9711C16.1944 3.6162 15.0938 3.18863 14.2145 2.79829C13.0156 2.2661 12.4161 2 11.9922 2C11.5682 2 10.9688 2.2661 9.7699 2.79829C8.89057 3.18863 7.79002 3.61619 6.54152 3.9711C4.71411 4.49056 3.80041 4.75029 3.3963 5.28529C2.99219 5.82028 2.99219 6.64029 2.99219 8.28029V11.1833C2.99219 16.8085 8.05496 20.1835 10.5861 21.5194C11.1932 21.8398 11.4968 22 11.9922 22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -197334,11 +198093,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M17.9922 20.5L17.9922 22M17.9922 20.5C18.7292 20.5 19.3731 20.1013 19.72 19.5079M17.9922 20.5C17.2552 20.5 16.6113 20.1013 16.2643 19.5079M17.9922 16.5L17.9922 15M17.9922 16.5C18.7292 16.5 19.3731 16.8987 19.72 17.4921M16.2643 19.5079C16.0913 19.212 15.9922 18.8676 15.9922 18.5C15.9922 18.1324 16.0913 17.788 16.2644 17.4921C16.6113 16.8987 17.2552 16.5 17.9922 16.5M20.9922 16.75L19.72 17.4921M14.9922 20.25L16.2643 19.5079M20.9922 20.25L19.72 19.5079M14.9922 16.75L16.2644 17.4921M19.72 19.5079C19.893 19.2119 19.9922 18.8676 19.9922 18.5C19.9922 18.1324 19.893 17.788 19.72 17.4921',
-        'stroke': 'currentColor',
+            'M17.9922 15L17.9922 16.5M17.9922 20.5C18.7292 20.5 19.3731 20.1013 19.72 19.5079C19.893 19.2119 19.9922 18.8676 19.9922 18.5C19.9922 18.1324 19.893 17.788 19.72 17.4921C19.3731 16.8987 18.7292 16.5 17.9922 16.5M17.9922 20.5C17.2552 20.5 16.6113 20.1013 16.2643 19.5079C16.0913 19.212 15.9922 18.8676 15.9922 18.5C15.9922 18.1324 16.0913 17.788 16.2644 17.4921C16.6113 16.8987 17.2552 16.5 17.9922 16.5M17.9922 20.5L17.9922 22M20.9922 20.25L19.72 19.5079M20.9922 16.75L19.72 17.4921M16.2644 17.4921L14.9922 16.75M16.2643 19.5079L14.9922 20.25',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -201515,12 +202274,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M12.0357 21.9286C17.5388 21.9286 22 17.4674 22 11.9643C22 6.46117 17.5388 2 12.0357 2C6.53258 2 2.07141 6.46117 2.07141 11.9643C2.07141 13.7792 1.72192 15.4808 2.56974 16.9464L2.07141 21.9286L7.05356 21.4304C8.51918 22.2782 10.2208 21.9286 12.0357 21.9286Z',
-        'stroke': 'currentColor',
+            'M21.9158 10.6629C21.9714 11.0888 22 11.5232 22 11.9643C22 12.4054 21.9714 12.8398 21.9158 13.2657M21.2439 8.15008C20.908 7.34001 20.4683 6.58385 19.9414 5.89819M18.1018 4.05863C17.4162 3.53173 16.66 3.09202 15.8499 2.7561M13.3372 2.08422C12.9112 2.02866 12.4768 2 12.0357 2C11.5946 2 11.1602 2.02866 10.7343 2.08422M8.22151 2.7561C7.41144 3.09202 6.65528 3.53173 5.96962 4.05863M4.13006 5.89819C3.60315 6.58385 3.16345 7.34001 2.82752 8.15008M2.15565 10.6629C2.10009 11.0888 2.07143 11.5232 2.07143 11.9643C2.07143 12.3941 2.05183 12.8176 2.03317 13.2331M2.12525 15.7632C2.21109 16.172 2.35032 16.5671 2.56975 16.9464L2.44517 18.192M2.19601 20.6831L2.07143 21.9286L3.31697 21.804M5.80804 21.5549L7.05358 21.4304C7.43291 21.6498 7.82805 21.789 8.23687 21.8749M10.7669 21.9669C11.1824 21.9482 11.6059 21.9286 12.0357 21.9286C12.4768 21.9286 12.9112 21.8999 13.3372 21.8444M15.8499 21.1725C16.66 20.8366 17.4162 20.3969 18.1018 19.87M19.9414 18.0304C20.4683 17.3447 20.908 16.5886 21.2439 15.7785',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'strokeDasharray': '3 3'
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -201528,11 +202286,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M12 19C15.866 19 19 15.866 19 12C19 8.13401 15.866 5 12 5C8.13401 5 5 8.13401 5 12C5 13.275 5.4044 14.4704 6 15.5L5 19L8.5 18C9.52961 18.5956 10.725 19 12 19Z',
-        'stroke': 'currentColor',
+            'M19 12C19 15.866 15.866 19 12 19C10.725 19 9.52961 18.5956 8.5 18L5 19L6 15.5C5.4044 14.4704 5 13.275 5 12C5 8.13401 8.13401 5 12 5C15.866 5 19 8.13401 19 12Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -210836,10 +211594,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M14.5274 11.0865L18.5497 12.6605C20.8697 13.5683 22.0297 14.0222 21.9913 14.7422C21.9528 15.4622 20.7422 15.7924 18.321 16.4527C17.6001 16.6493 17.2397 16.7476 16.9897 16.9976C16.7398 17.2475 16.6415 17.6079 16.4449 18.3288C15.7846 20.75 15.4544 21.9606 14.7344 21.9991C14.0144 22.0375 13.5605 20.8775 12.6526 18.5575L11.0787 14.5352C10.1282 12.1062 9.65299 10.8918 10.2685 10.2763C10.8839 9.6608 12.0984 10.136 14.5274 11.0865Z',
-        'stroke': 'currentColor',
+            'M18.5497 12.6605L14.5274 11.0865C12.0984 10.136 10.8839 9.6608 10.2685 10.2763C9.65299 10.8918 10.1282 12.1062 11.0787 14.5352L12.6526 18.5575C13.5605 20.8775 14.0144 22.0375 14.7344 21.9991C15.4544 21.9606 15.7846 20.75 16.4449 18.3288C16.6415 17.6079 16.7398 17.2475 16.9897 16.9976C17.2397 16.7476 17.6001 16.6493 18.321 16.4527C20.7422 15.7924 21.9528 15.4622 21.9913 14.7422C22.0297 14.0222 20.8697 13.5683 18.5497 12.6605Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -210848,10 +211606,10 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M10.4922 20.995C9.80835 20.995 9.59234 20.995 9.59234 20.995M5.79219 2.25143C4.75295 2.44471 3.9881 2.78657 3.38343 3.39124C2.77876 3.99591 2.43689 4.76076 2.24361 5.8M17.1922 2.25143C18.2314 2.44471 18.9963 2.78657 19.6009 3.39124C20.2056 3.99591 20.5475 4.76076 20.7408 5.8M13.3922 2.00495C12.8078 2 12.1761 2 11.4922 2C10.8083 2 10.1766 2 9.59217 2.00495M1.99714 9.6C1.99219 10.1844 1.99219 10.8161 1.99219 11.5C1.99219 12.1839 1.99219 12.8156 1.99714 13.4001M2.24361 17.2C2.43689 18.2392 2.77876 19.0041 3.38343 19.6088C3.9881 20.2134 4.75295 20.5553 5.79219 20.7486',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -210859,10 +211617,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M20.9883 10.5V9.59961',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -212470,12 +213228,8 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2.49219 12C2.49219 4.02 4.01219 2.5 11.9922 2.5C19.9722 2.5 21.4922 4.02 21.4922 12C21.4922 19.98 19.9722 21.5 11.9922 21.5C4.01219 21.5 2.49219 19.98 2.49219 12Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round',
-        'strokeDasharray': '4 4'
+            'M3.28336 10.0023C3.3027 9.58853 2.98296 9.23743 2.5692 9.21809C2.15544 9.19875 1.80434 9.5185 1.785 9.93226L2.53418 9.96728L3.28336 10.0023ZM2.48659 5.70814C2.3416 6.09615 2.53861 6.52823 2.92662 6.67322C3.31463 6.8182 3.74671 6.62119 3.8917 6.23318L3.18914 5.97066L2.48659 5.70814ZM6.22537 3.89951C6.61338 3.75452 6.81039 3.32245 6.66541 2.93444C6.52042 2.54643 6.08834 2.34942 5.70033 2.4944L5.96285 3.19696L6.22537 3.89951ZM9.92445 1.79281C9.51068 1.81215 9.19094 2.16325 9.21028 2.57701C9.22962 2.99077 9.58072 3.31052 9.99448 3.29118L9.95946 2.54199L9.92445 1.79281ZM13.9899 3.29118C14.4037 3.31052 14.7548 2.99077 14.7741 2.57701C14.7934 2.16325 14.4737 1.81215 14.0599 1.79281L14.0249 2.54199L13.9899 3.29118ZM18.284 2.4944C17.896 2.34942 17.464 2.54643 17.319 2.93444C17.174 3.32245 17.371 3.75452 17.759 3.89951L18.0215 3.19696L18.284 2.4944ZM20.0927 6.23319C20.2377 6.62119 20.6697 6.8182 21.0578 6.67322C21.4458 6.52823 21.6428 6.09615 21.4978 5.70814L20.7952 5.97066L20.0927 6.23319ZM22.1994 9.93226C22.18 9.5185 21.8289 9.19875 21.4152 9.21809C21.0014 9.23743 20.6817 9.58853 20.701 10.0023L21.4502 9.96728L22.1994 9.93226ZM20.701 13.9977C20.6817 14.4115 21.0014 14.7626 21.4152 14.7819C21.8289 14.8012 22.18 14.4815 22.1994 14.0677L21.4502 14.0327L20.701 13.9977ZM21.4978 18.2919C21.6428 17.9038 21.4458 17.4718 21.0578 17.3268C20.6697 17.1818 20.2377 17.3788 20.0927 17.7668L20.7952 18.0293L21.4978 18.2919ZM17.759 20.1005C17.371 20.2455 17.174 20.6776 17.319 21.0656C17.464 21.4536 17.896 21.6506 18.284 21.5056L18.0215 20.803L17.759 20.1005ZM14.0599 22.2072C14.4737 22.1878 14.7934 21.8368 14.7741 21.423C14.7548 21.0092 14.4037 20.6895 13.9899 20.7088L14.0249 21.458L14.0599 22.2072ZM9.99448 20.7088C9.58072 20.6895 9.22962 21.0092 9.21028 21.423C9.19094 21.8368 9.51068 22.1878 9.92445 22.2072L9.95946 21.458L9.99448 20.7088ZM5.70033 21.5056C6.08834 21.6506 6.52042 21.4536 6.6654 21.0656C6.81039 20.6776 6.61338 20.2455 6.22537 20.1005L5.96285 20.803L5.70033 21.5056ZM3.8917 17.7668C3.74671 17.3788 3.31463 17.1818 2.92662 17.3268C2.53861 17.4718 2.3416 17.9038 2.48659 18.2919L3.18914 18.0293L3.8917 17.7668ZM1.785 14.0677C1.80434 14.4815 2.15544 14.8012 2.5692 14.7819C2.98296 14.7626 3.3027 14.4115 3.28336 13.9977L2.53418 14.0327L1.785 14.0677ZM2.49219 12H3.24219C3.24219 11.2779 3.25479 10.6137 3.28336 10.0023L2.53418 9.96728L1.785 9.93226C1.75506 10.5728 1.74219 11.2613 1.74219 12H2.49219ZM3.18914 5.97066L3.8917 6.23318C4.3348 5.04737 5.03956 4.34261 6.22537 3.89951L5.96285 3.19696L5.70033 2.4944C4.10755 3.08957 3.08176 4.11537 2.48659 5.70814L3.18914 5.97066ZM9.95946 2.54199L9.99448 3.29118C10.6059 3.2626 11.2701 3.25 11.9922 3.25V2.5V1.75C11.2534 1.75 10.565 1.76287 9.92445 1.79281L9.95946 2.54199ZM11.9922 2.5V3.25C12.7143 3.25 13.3785 3.2626 13.9899 3.29118L14.0249 2.54199L14.0599 1.79281C13.4194 1.76287 12.7309 1.75 11.9922 1.75V2.5ZM18.0215 3.19696L17.759 3.89951C18.9448 4.34261 19.6496 5.04737 20.0927 6.23319L20.7952 5.97066L21.4978 5.70814C20.9026 4.11537 19.8768 3.08957 18.284 2.4944L18.0215 3.19696ZM21.4502 9.96728L20.701 10.0023C20.7296 10.6137 20.7422 11.2779 20.7422 12H21.4922H22.2422C22.2422 11.2613 22.2293 10.5728 22.1994 9.93226L21.4502 9.96728ZM21.4922 12H20.7422C20.7422 12.7221 20.7296 13.3863 20.701 13.9977L21.4502 14.0327L22.1994 14.0677C22.2293 13.4272 22.2422 12.7387 22.2422 12H21.4922ZM20.7952 18.0293L20.0927 17.7668C19.6496 18.9526 18.9448 19.6574 17.759 20.1005L18.0215 20.803L18.284 21.5056C19.8768 20.9104 20.9026 19.8846 21.4978 18.2919L20.7952 18.0293ZM14.0249 21.458L13.9899 20.7088C13.3785 20.7374 12.7143 20.75 11.9922 20.75V21.5V22.25C12.7309 22.25 13.4194 22.2371 14.0599 22.2072L14.0249 21.458ZM11.9922 21.5V20.75C11.2701 20.75 10.6059 20.7374 9.99448 20.7088L9.95946 21.458L9.92445 22.2072C10.565 22.2371 11.2534 22.25 11.9922 22.25V21.5ZM5.96285 20.803L6.22537 20.1005C5.03956 19.6574 4.3348 18.9526 3.8917 17.7668L3.18914 18.0293L2.48659 18.2919C3.08176 19.8846 4.10755 20.9104 5.70033 21.5056L5.96285 20.803ZM2.53418 14.0327L3.28336 13.9977C3.25479 13.3863 3.24219 12.7221 3.24219 12H2.49219H1.74219C1.74219 12.7387 1.75506 13.4272 1.785 14.0677L2.53418 14.0327Z',
+        'fill': 'currentColor'
       }
     ],
   ];
@@ -213433,12 +214187,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z',
-        'stroke': 'currentColor',
+            'M21.8097 10.0484C21.9345 10.6796 22 11.3321 22 12C22 12.6679 21.9345 13.3204 21.8097 13.9516M20.3157 6.44384C19.5856 5.35333 18.6467 4.41443 17.5562 3.68435M13.9516 2.19034C13.3204 2.06547 12.6679 2 12 2C11.3321 2 10.6796 2.06547 10.0484 2.19034M6.44384 3.68435C5.35333 4.41443 4.41443 5.35333 3.68435 6.44384M2.19034 10.0484C2.06547 10.6796 2 11.3321 2 12C2 12.6679 2.06547 13.3204 2.19034 13.9516M3.68435 17.5562C4.41443 18.6467 5.35333 19.5856 6.44384 20.3157M10.0484 21.8097C10.6796 21.9345 11.3321 22 12 22C12.6679 22 13.3204 21.9345 13.9516 21.8097M17.5562 20.3157C18.6467 19.5856 19.5856 18.6467 20.3157 17.5562',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'strokeDasharray': '4 4'
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -224609,40 +225362,20 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M16.1995 2.62118C17.0064 2.153 17.4099 1.91892 17.8053 2.02539C18.2007 2.13186 18.4336 2.53732 18.8995 3.34823L20.3819 5.92852C20.8478 6.73943 21.0807 7.14489 20.9747 7.54225C20.8688 7.93961 20.4653 8.1737 19.6584 8.64188L16.235 10.6282C15.4281 11.0964 15.0247 11.3305 14.6293 11.224C14.2339 11.1175 14.0009 10.7121 13.5351 9.90115L12.0527 7.32085C11.5868 6.50994 11.3539 6.10449 11.4598 5.70713C11.5658 5.30977 11.9692 5.07568 12.7761 4.6075L16.1995 2.62118Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M12.0527 7.32085L13.5351 9.90115C14.0009 10.7121 14.2339 11.1175 14.6293 11.224C15.0247 11.3305 15.4281 11.0964 16.235 10.6282L19.6584 8.64188C20.4653 8.1737 20.8688 7.93961 20.9747 7.54225C21.0807 7.14489 20.8478 6.73943 20.3819 5.92852L18.8995 3.34823C18.4336 2.53732 18.2007 2.13186 17.8053 2.02539C17.4099 1.91892 17.0064 2.153 16.1995 2.62118L12.7761 4.6075C11.9692 5.07568 11.5658 5.30977 11.4598 5.70713C11.3539 6.10449 11.5868 6.50994 12.0527 7.32085ZM11.5585 6.46075L14.0292 10.7613L10.6058 12.7476C9.79886 13.2157 9.39541 13.4498 9.00001 13.3434C8.60461 13.2369 8.37167 12.8314 7.9058 12.0205L7.41168 11.1604C6.94581 10.3495 6.71288 9.94406 6.81882 9.5467C6.92477 9.14934 7.32822 8.91525 8.13513 8.44707L11.5585 6.46075ZM6.91755 10.3003L8.39993 12.8806L5.40444 14.6186C5.00566 14.85 4.80627 14.9657 4.61138 14.9915C4.35152 15.0259 4.08871 14.9551 3.88077 14.7948C3.72482 14.6745 3.6097 14.4741 3.37947 14.0734C3.14923 13.6726 3.03412 13.4722 3.00846 13.2764C2.97425 13.0152 3.04467 12.7511 3.20422 12.5421C3.32389 12.3854 3.52328 12.2697 3.92206 12.0384L6.91755 10.3003Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd':
-            'M11.5585 6.46075L14.0292 10.7613L10.6058 12.7476C9.79886 13.2157 9.39541 13.4498 9.00001 13.3434C8.60461 13.2369 8.37167 12.8314 7.9058 12.0205L7.41168 11.1604C6.94581 10.3495 6.71288 9.94406 6.81882 9.5467C6.92477 9.14934 7.32822 8.91525 8.13513 8.44707L11.5585 6.46075Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M6.91755 10.3003L8.39993 12.8806L5.40444 14.6186C5.00566 14.85 4.80627 14.9657 4.61138 14.9915C4.35152 15.0259 4.08871 14.9551 3.88077 14.7948C3.72482 14.6745 3.6097 14.4741 3.37947 14.0734C3.14923 13.6726 3.03412 13.4722 3.00846 13.2764C2.97425 13.0152 3.04467 12.7511 3.20422 12.5421C3.32389 12.3854 3.52328 12.2697 3.92206 12.0384L6.91755 10.3003Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '3',
         'd': 'M7.5 22L12 12L16.5 22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -230435,6 +231168,7 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedTinder' icon.
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> strokeRoundedTinder = [
     [
       'path',
@@ -230453,6 +231187,7 @@ class HugeIconsStrokeRounded {
   ];
 
   /// JSON structure for the 'strokeRoundedTinderSquare' icon.
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> strokeRoundedTinderSquare = [
     [
       'path',
@@ -231287,8 +232022,8 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd': 'M13 11L18 6',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -231296,9 +232031,9 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M19 7L17 5L19.5 3.5L20.5 4.5L19 7Z',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -231306,10 +232041,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M4.02513 8.97487C3.01416 7.96391 2.75095 6.48836 3.23548 5.23548L4.65748 6.65748H6.65748V4.65748L5.23548 3.23548C6.48836 2.75095 7.96391 3.01416 8.97487 4.02513C9.98621 5.03647 10.2493 6.51274 9.76398 7.76593L16.2341 14.236C17.4873 13.7507 18.9635 14.0138 19.9749 15.0251C20.9858 16.0361 21.2491 17.5116 20.7645 18.7645L19.3425 17.3425L17.3425 17.3425V19.3425L18.7645 20.7645C17.5116 21.2491 16.0361 20.9858 15.0251 19.9749C14.0145 18.9643 13.7511 17.4895 14.2349 16.2369L7.76312 9.76507C6.51053 10.2489 5.03571 9.98546 4.02513 8.97487Z',
-        'stroke': 'currentColor',
+            'M4.02513 8.97487C3.01416 7.96391 2.75095 6.48836 3.23548 5.23548L4.65748 6.65748H6.65748V4.65748L5.23548 3.23548C6.48836 2.75095 7.96391 3.01416 8.97487 4.02513C9.98621 5.03647 10.2493 6.51274 9.76398 7.76593L16.2341 14.236C17.4873 13.7507 18.9635 14.0138 19.9749 15.0251C20.9858 16.0361 21.2491 17.5116 20.7645 18.7645L19.3425 17.3425H17.3425V19.3425L18.7645 20.7645C17.5116 21.2491 16.0361 20.9858 15.0251 19.9749C14.0145 18.9643 13.7511 17.4895 14.2349 16.2369L7.76312 9.76507C6.51053 10.2489 5.03571 9.98546 4.02513 8.97487Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -231318,9 +232053,9 @@ class HugeIconsStrokeRounded {
         'key': '3',
         'd':
             'M12.203 14.5L6.59897 20.1041C6.07115 20.6319 5.2154 20.6319 4.68758 20.1041L3.89586 19.3124C3.36805 18.7846 3.36805 17.9288 3.89586 17.401L9.49994 11.7969',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -231830,8 +232565,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M6.74986 14C6.74986 14.4142 7.08564 14.75 7.49986 14.75C7.91407 14.75 8.24986 14.4142 8.24986 14H6.74986ZM10.9999 9.5H10.2499C10.2499 9.70469 10.3335 9.90049 10.4814 10.042C10.6294 10.1835 10.8287 10.2584 11.0332 10.2493L10.9999 9.5ZM6.75 22C6.75 22.4142 7.08579 22.75 7.5 22.75C7.91421 22.75 8.25 22.4142 8.25 22H6.75ZM5.17457 17.0914L4.5335 17.4807L4.5335 17.4807L5.17457 17.0914ZM4.12367 13.6086L4.83213 13.8547H4.83213L4.12367 13.6086ZM7.95162 10.5988C8.28232 10.3494 8.34821 9.87908 8.09878 9.54838C7.84936 9.21768 7.37908 9.15179 7.04838 9.40122L7.95162 10.5988ZM17.0002 12.0592C17.309 12.3352 17.7831 12.3087 18.0592 11.9998C18.3352 11.691 18.3087 11.2169 17.9998 10.9408L17.0002 12.0592ZM6.74986 3.75V14H8.24986V3.75H6.74986ZM10.2499 3.75V9.5H11.7499V3.75H10.2499ZM8.24986 3.75C8.24986 3.19772 8.69757 2.75 9.24986 2.75V1.25C7.86914 1.25 6.74986 2.36929 6.74986 3.75H8.24986ZM9.24986 2.75C9.80214 2.75 10.2499 3.19772 10.2499 3.75H11.7499C11.7499 2.36929 10.6306 1.25 9.24986 1.25V2.75ZM6.75 21.0049V22H8.25V21.0049H6.75ZM4.5335 17.4807C4.68109 17.7237 4.9139 18.036 5.14796 18.3478C5.39257 18.6736 5.65864 19.0247 5.90933 19.3828C6.16099 19.7424 6.38197 20.088 6.53771 20.395C6.70348 20.7219 6.75 20.919 6.75 21.0049H8.25C8.25 20.5542 8.06801 20.0961 7.87547 19.7165C7.6729 19.3171 7.40577 18.905 7.13824 18.5227C6.86974 18.1391 6.58554 17.7642 6.34751 17.4472C6.09892 17.1161 5.91672 16.8686 5.81564 16.7021L4.5335 17.4807ZM4.83213 13.8547C4.91172 13.6256 5.11441 13.3043 5.43705 12.9192C5.74908 12.5468 6.1305 12.1646 6.50835 11.8154C6.88448 11.4678 7.2471 11.1622 7.51624 10.9431C7.6505 10.8338 7.76074 10.7467 7.83681 10.6873C7.87482 10.6577 7.90425 10.635 7.92382 10.62C7.93361 10.6125 7.94092 10.6069 7.94561 10.6033C7.94795 10.6016 7.94964 10.6003 7.95065 10.5995C7.95115 10.5991 7.95148 10.5989 7.95165 10.5988C7.95173 10.5987 7.95177 10.5987 7.95176 10.5987C7.95176 10.5987 7.95172 10.5987 7.95172 10.5987C7.95168 10.5987 7.95162 10.5988 7.5 10C7.04838 9.40122 7.0483 9.40128 7.04821 9.40135C7.04817 9.40138 7.04806 9.40146 7.04798 9.40152C7.0478 9.40166 7.04757 9.40183 7.0473 9.40203C7.04677 9.40243 7.04606 9.40297 7.04518 9.40364C7.04342 9.40497 7.04097 9.40683 7.03786 9.40919C7.03163 9.41393 7.02273 9.42071 7.01133 9.42945C6.98852 9.44693 6.95567 9.47226 6.91406 9.50473C6.83087 9.56964 6.71249 9.66323 6.56928 9.77981C6.28349 10.0124 5.89578 10.3391 5.49033 10.7138C5.0866 11.0868 4.65518 11.5168 4.28728 11.9559C3.92998 12.3824 3.58563 12.8719 3.41521 13.3624L4.83213 13.8547ZM5.81564 16.7022C5.46505 16.1248 5.14346 15.6558 4.93458 15.1488C4.739 14.674 4.68935 14.2657 4.83213 13.8547L3.41521 13.3624C3.11226 14.2344 3.26691 15.0386 3.54765 15.7201C3.81509 16.3693 4.24181 17.0003 4.5335 17.4807L5.81564 16.7022ZM11.0332 10.2493C12.5963 10.1798 15.1215 10.3799 17.0002 12.0592L17.9998 10.9408C15.6759 8.86353 12.6516 8.67581 10.9665 8.75074L11.0332 10.2493Z',
-        'fill': 'currentColor'
+            'M7.49986 14V3.75C7.49986 2.7835 8.28336 2 9.24986 2C10.2164 2 10.9999 2.7835 10.9999 3.75V9.5C12.624 9.42778 15.3987 9.6217 17.5 11.5M7.5 22V21.0049C7.5 19.9316 5.6719 17.9105 5.17457 17.0914C4.53229 16.0336 3.67793 14.8916 4.12367 13.6086C4.62368 12.1694 7.5 10 7.5 10',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -231839,19 +232577,9 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M14 19.5C14 18.5654 14 18.0981 14.201 17.75C14.3326 17.522 14.522 17.3326 14.75 17.201C15.0981 17 15.5654 17 16.5 17H17.5C18.4346 17 18.9019 17 19.25 17.201C19.478 17.3326 19.6674 17.522 19.799 17.75C20 18.0981 20 18.5654 20 19.5C20 20.4346 20 20.9019 19.799 21.25C19.6674 21.478 19.478 21.6674 19.25 21.799C18.9019 22 18.4346 22 17.5 22H16.5C15.5654 22 15.0981 22 14.75 21.799C14.522 21.6674 14.3326 21.478 14.201 21.25C14 20.9019 14 20.4346 14 19.5Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M15.5 15.5C15.5 14.6716 16.1716 14 17 14C17.8284 14 18.5 14.6716 18.5 15.5V17H15.5V15.5Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M16.5 22H17.5C18.4346 22 18.9019 22 19.25 21.799C19.478 21.6674 19.6674 21.478 19.799 21.25C20 20.9019 20 20.4346 20 19.5C20 18.5654 20 18.0981 19.799 17.75C19.6674 17.522 19.478 17.3326 19.25 17.201C18.9019 17 18.4346 17 17.5 17H16.5C15.5654 17 15.0981 17 14.75 17.201C14.522 17.3326 14.3326 17.522 14.201 17.75C14 18.0981 14 18.5654 14 19.5C14 20.4346 14 20.9019 14.201 21.25C14.3326 21.478 14.522 21.6674 14.75 21.799C15.0981 22 15.5654 22 16.5 22ZM18.5 17V15.5C18.5 14.6716 17.8284 14 17 14C16.1716 14 15.5 14.6716 15.5 15.5V17H18.5Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -233615,22 +234343,22 @@ class HugeIconsStrokeRounded {
         'key': '0',
         'd':
             'M4.5795 8.60699L2 8.45417C3.849 3.70488 9.15764 0.999849 14.3334 2.34477C19.8461 3.77722 23.1205 9.26153 21.647 14.5943C20.4283 19.0051 16.3433 21.9307 11.8479 22',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M12 22C6.5 22 2 17 2 11',
-        'stroke': 'currentColor',
+        'd':
+            'M12 22C11.9211 22 11.8424 21.999 11.7639 21.9969M2 11C2 11.0789 2.00078 11.1576 2.00233 11.2362M2.39237 14.028C2.43266 14.1802 2.47591 14.3311 2.52203 14.4807M3.67455 17.0528C3.75611 17.1874 3.84027 17.32 3.92697 17.4504M5.77516 19.5775C5.89302 19.6816 6.01303 19.7829 6.13511 19.8811M8.55668 21.3183C8.70187 21.3778 8.84861 21.4337 8.99682 21.4858',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round',
-        'strokeDasharray': '0.5 3'
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -233639,10 +234367,10 @@ class HugeIconsStrokeRounded {
         'key': '2',
         'd':
             'M13.6039 9.72177C13.2524 9.35267 12.3906 8.48536 11.0292 9.10111C9.66784 9.71686 9.45159 11.698 11.5108 11.9085C12.4416 12.0036 13.0484 11.7981 13.6039 12.3794C14.1595 12.9607 14.2627 14.5774 12.8425 15.013C11.4222 15.4487 10.502 14.7292 10.2545 14.5041M11.9078 8.01953V8.81056M11.9078 15.1471V16.0195',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -235969,6 +236697,81 @@ class HugeIconsStrokeRounded {
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
         'strokeLinejoin': 'round'
+      }
+    ],
+  ];
+
+  /// JSON structure for the 'strokeRoundedTruckSearch' icon.
+  static const List<List<dynamic>> strokeRoundedTruckSearch = [
+    [
+      'path',
+      {
+        'key': '0',
+        'd':
+            'M9 19C9 20.1046 8.10457 21 7 21C5.89543 21 5 20.1046 5 19C5 17.8954 5.89543 17 7 17C8.10457 17 9 17.8954 9 19Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '1',
+        'd':
+            'M20 19C20 20.1046 19.1046 21 18 21C16.8954 21 16 20.1046 16 19C16 17.8954 16.8954 17 18 17C19.1046 17 20 17.8954 20 19Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '2',
+        'd':
+            'M16 19H11V14H19.5C20.4346 14 20.9019 14 21.25 14.201C21.478 14.3326 21.6674 14.522 21.799 14.75C22 15.0981 22 15.5654 22 16.5V17C22 17.465 22 17.6975 21.9489 17.8882C21.8102 18.4059 21.4059 18.8102 20.8882 18.9489C20.6975 19 20.465 19 20 19',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '3',
+        'd':
+            'M5 19C3.58579 19 2.87868 19 2.43934 18.5607C2 18.1213 2 17.4142 2 16V14.8007C2 14.1558 2 13.8334 2.09803 13.5319C2.19607 13.2304 2.38573 12.9696 2.76506 12.448L4.81073 9.63525C5.38955 8.83937 5.67895 8.44144 6.09862 8.22408L6.12321 8.21155C6.54584 8 7.03788 8 8.02198 8C9.41481 8 10.1112 8 10.5484 8.42721C10.5566 8.43525 10.5648 8.44338 10.5728 8.45161C11 8.88877 11 9.58519 11 10.978V19H9',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '4',
+        'd': 'M2.5 13H7',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
+      }
+    ],
+    [
+      'path',
+      {
+        'key': '5',
+        'd':
+            'M20 9L22 11M20.5 6.25C20.5 8.04493 19.0449 9.5 17.25 9.5C15.4551 9.5 14 8.04493 14 6.25C14 4.45507 15.4551 3 17.25 3C19.0449 3 20.5 4.45507 20.5 6.25Z',
+        'strokeWidth': '1.5',
+        'strokeLinecap': 'round',
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -242646,11 +243449,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M20 21.0002C19.713 17.2691 16.7289 14.3153 12.995 14.0663L12 14C11.6446 14.0097 11.3133 14.0226 11.0008 14.0379C7.29998 14.2193 4.28416 17.3058 3.99998 21.0002',
-        'stroke': 'currentColor',
+            'M20 21.0002C19.713 17.2691 16.7289 14.3153 12.995 14.0663L12 14C11.6446 14.0097 11.3134 14.0226 11.0008 14.0379C7.3 14.2193 4.28417 17.3058 4 21.0002',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -242660,10 +243463,10 @@ class HugeIconsStrokeRounded {
         'cx': '12',
         'cy': '7',
         'r': '4',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -242671,10 +243474,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M20 6V10M20 13V13.01',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -244667,22 +245470,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
-        'stroke': 'currentColor',
+            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M9 3V21',
-        'stroke': 'currentColor',
+        'd': 'M9 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -244690,10 +245493,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M9 9H3',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -244701,10 +245504,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd': 'M9 15H3',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -244716,22 +245519,22 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M13 3H11C7.22876 3 5.34315 3 4.17157 4.17157C3 5.34315 3 7.22876 3 11V13C3 16.7712 3 18.6569 4.17157 19.8284C5.34315 21 7.22876 21 11 21H13C16.7712 21 18.6569 21 19.8284 19.8284C21 18.6569 21 16.7712 21 13V11C21 7.22876 21 5.34315 19.8284 4.17157C18.6569 3 16.7712 3 13 3Z',
-        'stroke': 'currentColor',
+            'M11 3H13C16.7712 3 18.6569 3 19.8284 4.17157C21 5.34315 21 7.22876 21 11V13C21 16.7712 21 18.6569 19.8284 19.8284C18.6569 21 16.7712 21 13 21H11C7.22876 21 5.34315 21 4.17157 19.8284C3 18.6569 3 16.7712 3 13V11C3 7.22876 3 5.34315 4.17157 4.17157C5.34315 3 7.22876 3 11 3Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
       'path',
       {
         'key': '1',
-        'd': 'M15 3V21',
-        'stroke': 'currentColor',
+        'd': 'M15 3.5V20.5',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -244739,10 +245542,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd': 'M15 9H21',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -244750,10 +245553,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '3',
         'd': 'M15 15H21',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -253431,11 +254234,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M6.5 19H5C3.89543 19 3 18.1046 3 17C3 15.8954 3.89543 15 5 15H7.5C7.96466 15 8.19698 15 8.39018 14.9616C9.18356 14.8038 9.80376 14.1836 9.96157 13.3902C10 13.197 10 12.9647 10 12.5C10 11.106 10 10.4091 10.1153 9.82946C10.5887 7.44931 12.4493 5.58873 14.8295 5.11529C15.4091 5 16.106 5 17.5 5H19C20.1046 5 21 5.89543 21 7C21 8.10457 20.1046 9 19 9H16.5C16.0353 9 15.803 9 15.6098 9.03843C14.8164 9.19624 14.1962 9.81644 14.0384 10.6098C14 10.803 14 11.0353 14 11.5C14 12.894 14 13.5909 13.8847 14.1705C13.4113 16.5507 11.5507 18.4113 9.17054 18.8847C8.59095 19 7.89397 19 6.5 19Z',
-        'stroke': 'currentColor',
+            'M5 19H6.5C7.89397 19 8.59095 19 9.17054 18.8847C11.5507 18.4113 13.4113 16.5507 13.8847 14.1705C14 13.5909 14 12.894 14 11.5C14 11.0353 14 10.803 14.0384 10.6098C14.1962 9.81644 14.8164 9.19624 15.6098 9.03843C15.803 9 16.0353 9 16.5 9H19C20.1046 9 21 8.10457 21 7C21 5.89543 20.1046 5 19 5H17.5C16.106 5 15.4091 5 14.8295 5.11529C12.4493 5.58873 10.5887 7.44931 10.1153 9.82946C10 10.4091 10 11.106 10 12.5C10 12.9647 10 13.197 9.96157 13.3902C9.80376 14.1836 9.18356 14.8038 8.39018 14.9616C8.19698 15 7.96466 15 7.5 15H5C3.89543 15 3 15.8954 3 17C3 18.1046 3.89543 19 5 19Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -253444,10 +254247,10 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M17 9V5M14 12C12.4379 12 11.5621 12 10 12M7 15V19M9.5 14.5L12 17M14.5 9.5L12 7',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -253638,15 +254441,13 @@ class HugeIconsStrokeRounded {
   /// JSON structure for the 'strokeRoundedXRay' icon.
   static const List<List<dynamic>> strokeRoundedXRay = [
     [
-      'rect',
+      'path',
       {
         'key': '0',
-        'width': '20',
-        'height': '18',
-        'rx': '5',
-        'transform': 'matrix(4.37114e-08 -1 -1 -4.37114e-08 21 22)',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+        'd':
+            'M3 13L3 11C3 7.25027 3 5.3754 3.95492 4.06107C4.26331 3.6366 4.6366 3.26331 5.06107 2.95491C6.3754 2 8.25027 2 12 2V2C15.7497 2 17.6246 2 18.9389 2.95491C19.3634 3.26331 19.7367 3.6366 20.0451 4.06107C21 5.3754 21 7.25027 21 11L21 13C21 16.7497 21 18.6246 20.0451 19.9389C19.7367 20.3634 19.3634 20.7367 18.9389 21.0451C17.6246 22 15.7497 22 12 22V22C8.25027 22 6.3754 22 5.06107 21.0451C4.6366 20.7367 4.26331 20.3634 3.95492 19.9389C3 18.6246 3 16.7497 3 13Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -253654,10 +254455,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd': 'M12 5L12 14',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -253665,10 +254466,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '2',
         'd':
-            'M12 14.3321C11.047 14.3321 10.1425 14.2268 9.329 14.0377C8.45448 13.8345 7.5 14.4753 7.5 15.4049C7.5 15.8904 7.76615 16.3401 8.20673 16.5039C8.53045 16.6243 8.87716 16.7297 9.24287 16.8181C9.83466 16.961 10.3551 17.3472 10.6124 17.9182L10.7188 18.1543C10.9514 18.6703 11.4509 19 12 19C12.5491 19 13.0486 18.6703 13.2812 18.1543L13.3876 17.9182C13.6449 17.3472 14.1653 16.961 14.7571 16.8181C15.1228 16.7297 15.4695 16.6243 15.7933 16.5039C16.2338 16.3401 16.5 15.8904 16.5 15.4049C16.5 14.4753 15.5455 13.8345 14.671 14.0377C13.8575 14.2268 12.953 14.3321 12 14.3321Z',
-        'stroke': 'currentColor',
+            'M9.329 14.0377C10.1425 14.2268 11.047 14.3321 12 14.3321C12.953 14.3321 13.8575 14.2268 14.671 14.0377C15.5455 13.8345 16.5 14.4753 16.5 15.4049C16.5 15.8904 16.2338 16.3401 15.7933 16.5039C15.4695 16.6243 15.1228 16.7297 14.7571 16.8181C14.1653 16.961 13.6449 17.3472 13.3876 17.9182L13.2812 18.1543C13.0486 18.6703 12.5491 19 12 19C11.4509 19 10.9514 18.6703 10.7188 18.1543L10.6124 17.9182C10.3551 17.3472 9.83466 16.961 9.24287 16.8181C8.87716 16.7297 8.53045 16.6243 8.20673 16.5039C7.76615 16.3401 7.5 15.8904 7.5 15.4049C7.5 14.4753 8.45448 13.8345 9.329 14.0377Z',
         'strokeWidth': '1.5',
-        'strokeLinecap': 'round'
+        'strokeLinecap': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -253677,10 +254478,10 @@ class HugeIconsStrokeRounded {
         'key': '3',
         'd':
             'M15 7C14.6134 7.61859 14.084 8 13.5 8C12.916 8 12.3866 7.61859 12 7C11.6134 7.61859 11.084 8 10.5 8C9.91601 8 9.38657 7.61859 9 7',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -253689,10 +254490,10 @@ class HugeIconsStrokeRounded {
         'key': '4',
         'd':
             'M7 10C7.64429 10.6186 8.52668 11 9.5 11C10.4733 11 11.3557 10.6186 12 10C12.6443 10.6186 13.5267 11 14.5 11C15.4733 11 16.3557 10.6186 17 10',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -254680,9 +255481,9 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M18.9682 10.3551C18.6036 8.33276 17.4684 6.82687 16.4816 5.94236C16.1945 5.68497 16.0509 5.55628 15.7338 5.43717C15.4166 5.31807 15.144 5.31807 14.5988 5.31807H13.4012C12.856 5.31807 12.5834 5.31807 12.2662 5.43717C11.9491 5.55628 11.8055 5.68497 11.5184 5.94236C10.5316 6.82687 9.39645 8.33276 9.03182 10.3551C8.76052 11.8597 10.2663 13 11.9491 13H16.0509C17.7337 13 19.2395 11.8597 18.9682 10.3551Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5'
+            'M16.4816 5.94236C17.4684 6.82687 18.6036 8.33276 18.9682 10.3551C19.2395 11.8597 17.7337 13 16.0509 13H11.9491C10.2663 13 8.76052 11.8597 9.03182 10.3551C9.39645 8.33276 10.5316 6.82687 11.5184 5.94236C11.8055 5.68497 11.9491 5.55628 12.2662 5.43717C12.5834 5.31807 12.856 5.31807 13.4012 5.31807H14.5988C15.144 5.31807 15.4166 5.31807 15.7338 5.43717C16.0509 5.55628 16.1945 5.68497 16.4816 5.94236ZM13.554 5.31807H14.446C15.0808 5.31807 15.3982 5.31807 15.6438 5.21004C15.8894 5.10201 16.0068 4.91079 16.2415 4.52835C16.5815 3.85368 16.7516 3.51634 16.6625 3.15794C16.6435 3.08171 16.6026 2.97867 16.5641 2.91017C16.3831 2.58807 16.0873 2.48007 15.4957 2.26407C14.4945 1.89856 13.6051 1.91273 12.526 2.30505C11.9588 2.51126 11.6752 2.61436 11.4933 2.89019C11.4251 2.99348 11.3649 3.14479 11.3436 3.26659C11.2865 3.59184 11.4438 3.90401 11.7585 4.52835C11.9932 4.91079 12.1106 5.10201 12.3562 5.21004C12.6018 5.31807 12.9192 5.31807 13.554 5.31807Z',
+        'strokeWidth': '1.5',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -254691,10 +255492,10 @@ class HugeIconsStrokeRounded {
         'key': '1',
         'd':
             'M4 14H6.39482C6.68897 14 6.97908 14.0663 7.24217 14.1936L9.28415 15.1816C9.54724 15.3089 9.83735 15.3751 10.1315 15.3751H11.1741C12.1825 15.3751 13 16.1662 13 17.142C13 17.1814 12.973 17.2161 12.9338 17.2269L10.3929 17.9295C9.93707 18.0555 9.449 18.0116 9.025 17.8064L6.84211 16.7503M13 16.5L17.5928 15.0889C18.407 14.8352 19.2871 15.136 19.7971 15.8423C20.1659 16.3529 20.0157 17.0842 19.4785 17.3942L11.9629 21.7305C11.4849 22.0063 10.9209 22.0736 10.3952 21.9176L4 20.0199',
-        'stroke': 'currentColor',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -255622,10 +256423,10 @@ class HugeIconsStrokeRounded {
       {
         'key': '0',
         'd':
-            'M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z',
-        'stroke': 'currentColor',
+            'M12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5Z',
         'strokeWidth': '1.5',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
     [
@@ -255633,23 +256434,11 @@ class HugeIconsStrokeRounded {
       {
         'key': '1',
         'd':
-            'M6.5 11V10C6.5 9.5286 6.5 9.29289 6.64645 9.14645C6.79289 9 7.0286 9 7.5 9H9C10.8856 9 11.8284 9 12.4142 9.58579C13 10.1716 13 11.1144 13 13V14C13 14.4714 13 14.7071 12.8536 14.8536C12.7071 15 12.4714 15 12 15H10.5C8.61438 15 7.67157 15 7.08579 14.4142C6.5 13.8284 6.5 12.8856 6.5 11Z',
-        'stroke': 'currentColor',
+            'M6.5 10V11C6.5 12.8856 6.5 13.8284 7.08579 14.4142C7.67157 15 8.61438 15 10.5 15H12C12.4714 15 12.7071 15 12.8536 14.8536C13 14.7071 13 14.4714 13 14V13C13 11.1144 13 10.1716 12.4142 9.58579C11.8284 9 10.8856 9 9 9H7.5C7.0286 9 6.79289 9 6.64645 9.14645C6.5 9.29289 6.5 9.5286 6.5 10ZM15.7998 10.1976L15.4498 10.5352C15.0061 10.9631 15 10.9774 15 11.5885V12.4115C15 13.0226 15.0061 13.0369 15.4498 13.4648L15.7998 13.8024C16.5247 14.5015 16.8872 14.851 17.1936 14.7245C17.5 14.5979 17.5 14.0987 17.5 13.1002V10.8998C17.5 9.90131 17.5 9.40207 17.1936 9.27553C16.8872 9.14899 16.5247 9.49854 15.7998 10.1976Z',
         'strokeWidth': '1.5',
         'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
-      }
-    ],
-    [
-      'path',
-      {
-        'key': '2',
-        'd':
-            'M15.4498 10.5352L15.7998 10.1976C16.5247 9.49854 16.8872 9.14899 17.1936 9.27553C17.5 9.40207 17.5 9.90131 17.5 10.8998V13.1002C17.5 14.0987 17.5 14.5979 17.1936 14.7245C16.8872 14.851 16.5247 14.5015 15.7998 13.8024L15.4498 13.4648C15.0061 13.0369 15 13.0226 15 12.4115V11.5885C15 10.9774 15.0061 10.9631 15.4498 10.5352Z',
-        'stroke': 'currentColor',
-        'strokeWidth': '1.5',
-        'strokeLinecap': 'round',
-        'strokeLinejoin': 'round'
+        'strokeLinejoin': 'round',
+        'stroke': 'currentColor'
       }
     ],
   ];
@@ -255719,6 +256508,8 @@ class HugeIconsStrokeRounded {
   ];
 
   /// Alias for 'strokeRoundedFourK' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded4K instead.')
   static const List<List<dynamic>> fourK = strokeRoundedFourK;
 
   /// Alias for 'strokeRoundedAArrowDown' icon.
@@ -257418,6 +258209,8 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> baseline = strokeRoundedBaseline;
 
   /// Alias for 'strokeRoundedBash' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCommandLine instead.')
   static const List<List<dynamic>> bash = strokeRoundedBash;
 
   /// Alias for 'strokeRoundedBasketball01' icon.
@@ -258529,6 +259322,8 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> busFront = strokeRoundedBusFront;
 
   /// Alias for 'strokeRoundedC' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedCpp instead.')
   static const List<List<dynamic>> c = strokeRoundedC;
 
   /// Alias for 'strokeRoundedCProgramming' icon.
@@ -259059,14 +259854,29 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedCarAlert' icon.
   static const List<List<dynamic>> carAlert = strokeRoundedCarAlert;
 
+  /// Alias for 'strokeRoundedCarCardSearch' icon.
+  static const List<List<dynamic>> carCardSearch = strokeRoundedCarCardSearch;
+
   /// Alias for 'strokeRoundedCarFront' icon.
   static const List<List<dynamic>> carFront = strokeRoundedCarFront;
+
+  /// Alias for 'strokeRoundedCarLocation' icon.
+  static const List<List<dynamic>> carLocation = strokeRoundedCarLocation;
 
   /// Alias for 'strokeRoundedCarParking01' icon.
   static const List<List<dynamic>> carParking01 = strokeRoundedCarParking01;
 
   /// Alias for 'strokeRoundedCarParking02' icon.
   static const List<List<dynamic>> carParking02 = strokeRoundedCarParking02;
+
+  /// Alias for 'strokeRoundedCarSearch' icon.
+  static const List<List<dynamic>> carSearch = strokeRoundedCarSearch;
+
+  /// Alias for 'strokeRoundedCarSearch01' icon.
+  static const List<List<dynamic>> carSearch01 = strokeRoundedCarSearch01;
+
+  /// Alias for 'strokeRoundedCarSearch02' icon.
+  static const List<List<dynamic>> carSearch02 = strokeRoundedCarSearch02;
 
   /// Alias for 'strokeRoundedCarSignal' icon.
   static const List<List<dynamic>> carSignal = strokeRoundedCarSignal;
@@ -263327,6 +264137,8 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> fuel01 = strokeRoundedFuel01;
 
   /// Alias for 'strokeRoundedFuel02' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedFuel01 instead.')
   static const List<List<dynamic>> fuel02 = strokeRoundedFuel02;
 
   /// Alias for 'strokeRoundedFuelStation' icon.
@@ -264671,6 +265483,9 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedInfo' icon.
   static const List<List<dynamic>> info = strokeRoundedInfo;
 
+  /// Alias for 'strokeRoundedInfographic' icon.
+  static const List<List<dynamic>> infographic = strokeRoundedInfographic;
+
   /// Alias for 'strokeRoundedInformationCircle' icon.
   static const List<List<dynamic>> informationCircle =
       strokeRoundedInformationCircle;
@@ -265487,6 +266302,9 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedLifebuoy' icon.
   static const List<List<dynamic>> lifebuoy = strokeRoundedLifebuoy;
 
+  /// Alias for 'strokeRoundedLifebuoy01' icon.
+  static const List<List<dynamic>> lifebuoy01 = strokeRoundedLifebuoy01;
+
   /// Alias for 'strokeRoundedLiftTruck' icon.
   static const List<List<dynamic>> liftTruck = strokeRoundedLiftTruck;
 
@@ -265520,6 +266338,13 @@ class HugeIconsStrokeRounded {
 
   /// Alias for 'strokeRoundedLineStyle' icon.
   static const List<List<dynamic>> lineStyle = strokeRoundedLineStyle;
+
+  /// Alias for 'strokeRoundedLineWrap' icon.
+  static const List<List<dynamic>> lineWrap = strokeRoundedLineWrap;
+
+  /// Alias for 'strokeRoundedLineWrapDisable' icon.
+  static const List<List<dynamic>> lineWrapDisable =
+      strokeRoundedLineWrapDisable;
 
   /// Alias for 'strokeRoundedLiner' icon.
   static const List<List<dynamic>> liner = strokeRoundedLiner;
@@ -265679,6 +266504,10 @@ class HugeIconsStrokeRounded {
 
   /// Alias for 'strokeRoundedLoading04' icon.
   static const List<List<dynamic>> loading04 = strokeRoundedLoading04;
+
+  /// Alias for 'strokeRoundedLoadsTruckSearch' icon.
+  static const List<List<dynamic>> loadsTruckSearch =
+      strokeRoundedLoadsTruckSearch;
 
   /// Alias for 'strokeRoundedLocate' icon.
   static const List<List<dynamic>> locate = strokeRoundedLocate;
@@ -267501,9 +268330,6 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedMoveVertical' icon.
   static const List<List<dynamic>> moveVertical = strokeRoundedMoveVertical;
 
-  /// Alias for 'strokeRoundedMp301' icon.
-  static const List<List<dynamic>> mp301 = strokeRoundedMp301;
-
   /// Alias for 'strokeRoundedMp302' icon.
   static const List<List<dynamic>> mp302 = strokeRoundedMp302;
 
@@ -267512,6 +268338,9 @@ class HugeIconsStrokeRounded {
 
   /// Alias for 'strokeRoundedMp402' icon.
   static const List<List<dynamic>> mp402 = strokeRoundedMp402;
+
+  /// Alias for 'strokeRoundedMp301' icon.
+  static const List<List<dynamic>> mp301 = strokeRoundedMp301;
 
   /// Alias for 'strokeRoundedMuhammad' icon.
   static const List<List<dynamic>> muhammad = strokeRoundedMuhammad;
@@ -269084,6 +269913,8 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> printer = strokeRoundedPrinter;
 
   /// Alias for 'strokeRoundedPrinter3d' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRounded3dPrinter instead.')
   static const List<List<dynamic>> printer3d = strokeRoundedPrinter3d;
 
   /// Alias for 'strokeRoundedPrinterCheck' icon.
@@ -269695,6 +270526,8 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> restaurant02 = strokeRoundedRestaurant02;
 
   /// Alias for 'strokeRoundedRestaurant03' icon.
+  @Deprecated(
+      'Deprecated in 4.5.0; will be removed in the next major version. Use strokeRoundedRestaurant02 instead.')
   static const List<List<dynamic>> restaurant03 = strokeRoundedRestaurant03;
 
   /// Alias for 'strokeRoundedRestaurantTable' icon.
@@ -270306,6 +271139,10 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedSearchArea' icon.
   static const List<List<dynamic>> searchArea = strokeRoundedSearchArea;
 
+  /// Alias for 'strokeRoundedSearchCarLocation' icon.
+  static const List<List<dynamic>> searchCarLocation =
+      strokeRoundedSearchCarLocation;
+
   /// Alias for 'strokeRoundedSearchCheck' icon.
   static const List<List<dynamic>> searchCheck = strokeRoundedSearchCheck;
 
@@ -270327,6 +271164,9 @@ class HugeIconsStrokeRounded {
   /// Alias for 'strokeRoundedSearchList02' icon.
   static const List<List<dynamic>> searchList02 = strokeRoundedSearchList02;
 
+  /// Alias for 'strokeRoundedSearchLoads' icon.
+  static const List<List<dynamic>> searchLoads = strokeRoundedSearchLoads;
+
   /// Alias for 'strokeRoundedSearchMinus' icon.
   static const List<List<dynamic>> searchMinus = strokeRoundedSearchMinus;
 
@@ -270341,6 +271181,9 @@ class HugeIconsStrokeRounded {
 
   /// Alias for 'strokeRoundedSearchSquare' icon.
   static const List<List<dynamic>> searchSquare = strokeRoundedSearchSquare;
+
+  /// Alias for 'strokeRoundedSearchTruck' icon.
+  static const List<List<dynamic>> searchTruck = strokeRoundedSearchTruck;
 
   /// Alias for 'strokeRoundedSearchVisual' icon.
   static const List<List<dynamic>> searchVisual = strokeRoundedSearchVisual;
@@ -273266,9 +274109,11 @@ class HugeIconsStrokeRounded {
   static const List<List<dynamic>> timerReset = strokeRoundedTimerReset;
 
   /// Alias for 'strokeRoundedTinder' icon.
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> tinder = strokeRoundedTinder;
 
   /// Alias for 'strokeRoundedTinderSquare' icon.
+  @Deprecated('Deprecated in 4.5.0; will be removed in the next major version.')
   static const List<List<dynamic>> tinderSquare = strokeRoundedTinderSquare;
 
   /// Alias for 'strokeRoundedTips' icon.
@@ -273647,6 +274492,9 @@ class HugeIconsStrokeRounded {
 
   /// Alias for 'strokeRoundedTruckReturn' icon.
   static const List<List<dynamic>> truckReturn = strokeRoundedTruckReturn;
+
+  /// Alias for 'strokeRoundedTruckSearch' icon.
+  static const List<List<dynamic>> truckSearch = strokeRoundedTruckSearch;
 
   /// Alias for 'strokeRoundedTrulli' icon.
   static const List<List<dynamic>> trulli = strokeRoundedTrulli;

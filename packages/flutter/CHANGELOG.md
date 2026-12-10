@@ -1,5 +1,26 @@
 # Changelog
 
+## [4.5.0] - 2026-12-10
+
+### Added
+- **14 New Icons** from Hugeicons 4.5.0 (`strokeRounded` prefix): `carCardSearch`, `carLocation`, `carSearch`, `carSearch01`, `carSearch02`, `infographic`, `lifebuoy01`, `lineWrap`, `lineWrapDisable`, `loadsTruckSearch`, `searchCarLocation`, `searchLoads`, `searchTruck`, `truckSearch`
+- **`matchTextDirection`** on `HugeIcon`: mirror directional icons (arrows, chevrons) horizontally when the ambient `Directionality` is right-to-left, like `IconData.matchTextDirection` for Flutter's `Icon`. Opt-in and `false` by default, so existing icons render exactly as before. Contributed by @Muhammadbarznji in [#53](https://github.com/hugeicons/hugeicons/pull/53)
+
+### Changed
+- **Updated Icons**: 112 icons redrawn in Hugeicons 4.5.0 and 57 outline fixes now ship their new drawings
+- **Theme colors for near-black shapes**: shapes drawn in a near-black ink other than `#141B34` (for example parts of `archive02`, `moon01` and `qrCode01`) now follow `color` and `secondaryColor` like the rest of the icon, instead of staying black in dark themes
+
+### Fixed
+- **Overlapping faded shapes**: when a faded (secondary) layer is made of several overlapping shapes, they are now drawn as one layer at the layer's opacity, as in the original drawing. Before, each shape was faded on its own and the overlap showed darker
+
+### Deprecated
+- Duplicate spellings now point at one icon: `3DMove` → `3dMove`, `3DRotate` → `3dRotate`, `3DScale` → `3dScale`, `Printer3d` → `3dPrinter` (with each style's prefix). `Ds3Tool` and `Mp301` keep their names and now use the current drawings
+- `Bash` → `CommandLine`, `C` → `Cpp`, `Fuel02` → `Fuel01`, `Restaurant03` → `Restaurant02`
+- `Tinder` and `TinderSquare` are no longer in the icon set
+- All of these stay `@Deprecated` until the next major version
+
+---
+
 ## [4.4.0] - 2026-10-30
 
 ### Versioning
