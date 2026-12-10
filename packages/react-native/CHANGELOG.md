@@ -1,5 +1,12 @@
 # @hugeicons/react-native
 
+## 1.0.18
+
+### Patch Changes
+
+- Updated the README: 66,000+ Pro icons in 11 styles, including the new Bulk Standard style
+
+
 ## 1.0.17
 
 ### Patch Changes

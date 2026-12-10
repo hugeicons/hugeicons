@@ -1,5 +1,17 @@
 # @hugeicons/vue
 
+## 1.0.9
+
+### Patch Changes
+
+- Updated the README: 66,000+ Pro icons in 11 styles, including the new Bulk Standard style
+
+
+## 1.0.8
+
+### Patch Changes
+
+- Updated icon counts to 6,000+ free / 60,000+ pro
 
 ## 1.0.5
 

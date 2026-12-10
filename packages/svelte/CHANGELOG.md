@@ -1,5 +1,17 @@
 # @hugeicons/svelte
 
+## 1.1.6
+
+### Patch Changes
+
+- Updated the README: 66,000+ Pro icons in 11 styles, including the new Bulk Standard style
+
+
+## 1.1.5
+
+### Patch Changes
+
+- Updated icon counts to 6,000+ free / 60,000+ pro
 
 ## 1.1.2
 
