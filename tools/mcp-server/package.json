@@ -1,6 +1,6 @@
 {
   "name": "@hugeicons/mcp-server",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "MCP server for Hugeicons search and usage documentation",
   "type": "module",
   "bin": {
@@ -43,7 +43,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hugeicons/hugeicons.git",
+    "url": "git+https://github.com/hugeicons/hugeicons.git",
     "directory": "tools/mcp-server"
   }
 }
