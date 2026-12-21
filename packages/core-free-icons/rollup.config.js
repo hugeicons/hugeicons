@@ -5,6 +5,7 @@ import dts from 'rollup-plugin-dts';
 import terser from '@rollup/plugin-terser';
 import fs from 'fs';
 import path from 'path';
+import { pathToFileURL } from 'url';
 
 const packageName = '@hugeicons/core-free-icons';
 const outputDir = 'dist';
@@ -60,12 +61,14 @@ const indexConfig = {
       exports: 'named',
       plugins: [terser()]
     },
+    // One flat file with every icon inlined (hugeicons/hugeicons#30, #55). A barrel over the
+    // per-icon modules makes Angular's esbuild builder process thousands of files and turns
+    // a one-minute build into tens of minutes. Webpack gets the barrel instead (see below).
+    // No source map: it would add about 10 MB per package and only map generated icon data.
     {
-      dir: `${outputDir}/esm`,
+      file: `${outputDir}/esm/index.js`,
       format: 'esm',
-      sourcemap: true,
-      preserveModules: true,        // Enable tree-shaking
-      preserveModulesRoot: 'src'    // Preserve module structure
+      sourcemap: false
     },
     {
       file: `${outputDir}/esm/index.min.js`,
@@ -248,20 +251,35 @@ const loaderNativeTypesConfig = {
   plugins: [dts()]
 };
 
-// Deep-import stubs for deprecated names (`${packageName}/HtmlFiveIcon`). src/index.ts
-// re-exports the old names from the new files, so these modules are unreachable from the
-// index entry and preserveModules never emits them; build them as their own entries.
-const deprecatedStubs = ["BookUpTwoIcon","CalendarDateOneIcon","CircleSlashTwoIcon","ClockHourEightIcon","ClockHourFiveIcon","ClockHourFourIcon","ClockHourNineIcon","ClockHourOneIcon","ClockHourSevenIcon","ClockHourSixIcon","ClockHourThreeIcon","ClockHourTwoIcon","ColumnsThreeCogIcon","CssThreeIcon","DiscThreeIcon","DiscTwoIcon","FolderGitTwoIcon","FolderSearchTwoIcon","GoBackwardFiveSecIcon","GoForwardFiveSecIcon","HtmlFiveIcon","LayoutThreeColumnIcon","LayoutThreeRowIcon","LayoutTwoColumnIcon","LayoutTwoRowIcon","MpFour01Icon","MpFour02Icon","MpFourIcon","MpThree02Icon","MusicThreeIcon","NavigationTwoIcon","NavigationTwoOffIcon","RowsFourIcon","RowsThreeIcon","RowsTwoIcon","TallyFiveIcon","TallyFourIcon","TallyOneIcon","TallyThreeIcon","TallyTwoIcon","WThreeSchoolsIcon"];
-const deprecatedStubsConfig = deprecatedStubs.length > 0 ? {
-  input: Object.fromEntries(deprecatedStubs.map(name => [name, `src/${name}.ts`])),
+// dist/esm/index.barrel.js: the root entry as re-exports over the per-icon modules, served
+// to webpack through the `webpack` export condition (hugeicons/hugeicons#34). Webpack then
+// parses only the icons it uses, named and deep imports share one module per icon, and
+// Next's optimizePackageImports can rewrite named imports. src/index.ts is already that
+// barrel, so copy it with ESM-resolvable specifiers.
+const barrelPlugin = () => ({
+  name: 'barrel',
+  writeBundle() {
+    const src = fs.readFileSync(path.join(srcDir, 'index.ts'), 'utf8');
+    fs.writeFileSync(
+      path.join(outputDir, 'esm', 'index.barrel.js'),
+      src.replace(/from '\.\/([^']+)';/g, "from './$1.js';")
+    );
+  }
+});
+
+// Per-icon ES modules for deep imports (`${packageName}/Car01Icon`), the loaders and the
+// barrel above. Every src/*Icon.ts is an entry, the deprecated-name stubs included, which
+// the root index never reaches.
+const iconEsmConfig = {
+  input: Object.fromEntries(iconFiles.map(name => [name, `src/${name}.ts`])),
   output: {
     dir: `${outputDir}/esm`,
     format: 'esm',
     sourcemap: true,
     entryFileNames: '[name].js'
   },
-  plugins: plugins(false)
-} : null;
+  plugins: [...plugins(false), barrelPlugin()]
+};
 
 // Per-icon CommonJS modules for consumers that resolve the `require` condition of
 // exports["./*"] (Jest, webpack require()): dist/cjs/<Icon>.js with module.exports = <Icon>,
@@ -281,13 +299,13 @@ const cjsScopePlugin = () => ({
 // which is case-insensitive on macOS and would hide exactly this bug.
 const verifyDistPlugin = () => ({
   name: 'verify-dist',
-  closeBundle() {
+  async closeBundle() {
     const onDisk = (dir) => new Set(fs.existsSync(dir) ? fs.readdirSync(dir) : []);
     const esm = onDisk(path.join(outputDir, 'esm'));
     const cjs = onDisk(path.join(outputDir, 'cjs'));
     const types = onDisk(path.join(outputDir, 'types'));
     const failures = [];
-    for (const entry of ['index.js', 'loader.web.js', 'loader.node.js', 'loader.native.js']) {
+    for (const entry of ['index.js', 'index.barrel.js', 'loader.web.js', 'loader.node.js', 'loader.native.js']) {
       const file = path.join(outputDir, 'esm', entry);
       if (!fs.existsSync(file)) { failures.push(`dist/esm/${entry} was not built`); continue; }
       const specs = new Set([...fs.readFileSync(file, 'utf8').matchAll(/(?:from|import\()\s*['"]\.\/([^'"]+)['"]/g)].map(m => m[1]));
@@ -295,13 +313,31 @@ const verifyDistPlugin = () => ({
         if (!esm.has(spec)) failures.push(`dist/esm/${entry} imports './${spec}' but dist/esm has no such file (case-exact)`);
       }
     }
-    // dist/esm/index.js must stay a re-export barrel over the per-icon modules (hugeicons/hugeicons#34;
-    // 4.2.3 shipped it with every icon inlined). Named and deep imports then share one module per
-    // icon instead of bundling it twice, and Next's optimizePackageImports can rewrite named imports.
-    const indexFile = path.join(outputDir, 'esm', 'index.js');
-    const notReExports = (fs.existsSync(indexFile) ? fs.readFileSync(indexFile, 'utf8').split('\n') : [])
-      .filter(line => line.trim() && !/^export \{[^}]*\} from '\.\/[^']+\.js';$/.test(line) && !line.startsWith('//# sourceMappingURL='));
-    if (notReExports.length) failures.push(`dist/esm/index.js is not a pure re-export barrel (${notReExports.length} other lines, first: ${notReExports[0].slice(0, 80)})`);
+    // The two root entries must keep their shapes; each one reverting has already broken a release.
+    // dist/esm/index.js stays flat, with no imports at all: as a barrel it made Angular/esbuild
+    // builds take tens of minutes (hugeicons/hugeicons#30, #55).
+    const read = (entry) => { const f = path.join(outputDir, 'esm', entry); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : ''; };
+    if (/^\s*(?:import|export)\b[^;]*\bfrom\s*['"]/m.test(read('index.js'))) {
+      failures.push('dist/esm/index.js imports other modules; it must inline every icon (hugeicons/hugeicons#55)');
+    }
+    // dist/esm/index.barrel.js, which webpack resolves, stays pure re-exports over the per-icon
+    // modules (hugeicons/hugeicons#34). JSDoc @deprecated notes and comments are allowed.
+    const notReExports = read('index.barrel.js').split('\n')
+      .filter(line => line.trim() && !/^export \{[^}]*\} from '\.\/[^']+\.js';$/.test(line) && !/^\s*(?:\/\/|\/\*\*?|\*)/.test(line));
+    if (notReExports.length) failures.push(`dist/esm/index.barrel.js is not a pure re-export barrel (${notReExports.length} other lines, first: ${notReExports[0].slice(0, 80)})`);
+    // Webpack and everything else must see the same root API: same names, same icon data.
+    if (fs.existsSync(path.join(outputDir, 'esm', 'index.js')) && fs.existsSync(path.join(outputDir, 'esm', 'index.barrel.js'))) {
+      const load = (entry) => import(pathToFileURL(path.resolve(outputDir, 'esm', entry)).href);
+      const [flat, barrel] = await Promise.all([load('index.js'), load('index.barrel.js')]);
+      const flatNames = Object.keys(flat).sort();
+      const barrelNames = new Set(Object.keys(barrel));
+      const onlyFlat = flatNames.filter(n => !barrelNames.has(n));
+      const onlyBarrel = [...barrelNames].filter(n => !(n in flat));
+      if (onlyFlat.length) failures.push(`${onlyFlat.length} exports only in dist/esm/index.js: ${onlyFlat.slice(0, 5).join(', ')}`);
+      if (onlyBarrel.length) failures.push(`${onlyBarrel.length} exports only in dist/esm/index.barrel.js: ${onlyBarrel.slice(0, 5).join(', ')}`);
+      const differ = flatNames.filter(n => barrelNames.has(n) && JSON.stringify(flat[n]) !== JSON.stringify(barrel[n]));
+      if (differ.length) failures.push(`${differ.length} exports differ between index.js and index.barrel.js: ${differ.slice(0, 5).join(', ')}`);
+    }
     for (const name of iconFiles) {
       if (!esm.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/esm/${name}.js`);
       if (!cjs.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/cjs/${name}.js`);
@@ -403,7 +439,7 @@ if (shouldBuildIndividualIcons) {
     loaderNodeTypesConfig,
     loaderNativeConfig,
     loaderNativeTypesConfig,
-    ...(deprecatedStubsConfig ? [deprecatedStubsConfig] : []),
+    iconEsmConfig,
     iconCjsConfig,
     ...iconConfigs, 
     ...iconTypeConfigs
@@ -422,7 +458,7 @@ if (shouldBuildIndividualIcons) {
     loaderNodeTypesConfig,
     loaderNativeConfig,
     loaderNativeTypesConfig,
-    ...(deprecatedStubsConfig ? [deprecatedStubsConfig] : []),
+    iconEsmConfig,
     iconCjsConfig
   ];
 }
