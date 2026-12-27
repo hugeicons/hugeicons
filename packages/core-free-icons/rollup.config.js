@@ -129,6 +129,16 @@ const deprecatedTypesPlugin = () => ({
   }
 });
 
+// Types for `${packageName}/index.barrel` (hugeicons/hugeicons#62): the same root API, served
+// over the per-icon modules so Rollup/Vite can keep an icon in the lazy chunk that uses it.
+// exports["./*"].types and typesVersions resolve it to dist/types/index.barrel.d.ts.
+const barrelTypesPlugin = () => ({
+  name: 'barrel-types',
+  writeBundle() {
+    fs.writeFileSync(path.join(outputDir, 'types', 'index.barrel.d.ts'), "export * from './index.js';\n");
+  }
+});
+
 // Types configuration for main index
 const typesConfig = {
   input: 'src/index.ts',
@@ -138,7 +148,7 @@ const typesConfig = {
       format: 'es'
     }
   ],
-  plugins: [dts(), deprecatedTypesPlugin()]
+  plugins: [dts(), deprecatedTypesPlugin(), barrelTypesPlugin()]
 };
 
 // Per-icon declaration files so deep imports (`${packageName}/Html5Icon`) are typed:
@@ -338,6 +348,7 @@ const verifyDistPlugin = () => ({
       const differ = flatNames.filter(n => barrelNames.has(n) && JSON.stringify(flat[n]) !== JSON.stringify(barrel[n]));
       if (differ.length) failures.push(`${differ.length} exports differ between index.js and index.barrel.js: ${differ.slice(0, 5).join(', ')}`);
     }
+    if (!types.has('index.barrel.d.ts')) failures.push('dist/types/index.barrel.d.ts was not built; `/index.barrel` imports would be untyped (hugeicons/hugeicons#62)');
     for (const name of iconFiles) {
       if (!esm.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/esm/${name}.js`);
       if (!cjs.has(`${name}.js`)) failures.push(`src/${name}.ts has no case-exact dist/cjs/${name}.js`);

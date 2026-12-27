@@ -96,6 +96,16 @@ import { UserIcon, HomeIcon } from '@hugeicons/core-free-icons';
 - Ensure your bundler has tree-shaking enabled
 - The package automatically sets `sideEffects: false` for optimal tree-shaking
 
+### Code splitting with Vite and Rollup
+
+The root entry is a single file with every icon, which keeps esbuild and Angular builds fast. Vite and Rollup split chunks by module, so icons used only in a lazily loaded route end up in the chunk that imports the package first. To keep each icon in the chunk that uses it, import from the `index.barrel` entry, which re-exports the per-icon modules with the same names and types:
+
+```javascript
+import { Camera01Icon } from '@hugeicons/core-free-icons/index.barrel';
+```
+
+Per-icon default imports work too: `import Camera01Icon from '@hugeicons/core-free-icons/Camera01Icon'`. Webpack picks the per-icon modules automatically.
+
 ## Features
 
 - 🎯 **Individual Icon Imports**: Load only what you need with 99% bundle size reduction
